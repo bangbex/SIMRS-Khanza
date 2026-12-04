@@ -991,7 +991,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                     dokter=rsresep.getString("nm_dokter");
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rsresep!=null){
                                     rsresep.close();
@@ -1024,7 +1024,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rsbarang!=null){
                     rsbarang.close();

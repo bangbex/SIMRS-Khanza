@@ -746,7 +746,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs!=null){
                             rs.close();
@@ -756,7 +756,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                         }
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 }
             }
         }else{
@@ -1951,7 +1951,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                     
                 LTotal.setText(Valid.SetAngka(totaltagihan));
              } catch (Exception e) {
-                 System.out.println("Notif : "+e);
+                 fungsi.LogManager.logError(e);
              } finally{
                  if(rs!=null){
                      rs.close();

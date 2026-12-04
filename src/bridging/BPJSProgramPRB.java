@@ -1132,7 +1132,7 @@ private void ChkInputActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                     }
                 }  
             } catch (Exception ex) {
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
                 if(ex.toString().contains("UnknownHostException")){
                     JOptionPane.showMessageDialog(rootPane,"Koneksi ke server BPJS terputus...!");
                 }
@@ -1243,7 +1243,7 @@ private void ChkInputActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                         }
                     }  
                 } catch (Exception ex) {
-                    System.out.println("Notifikasi : "+ex);
+                    fungsi.LogManager.logError(ex);
                     if(ex.toString().contains("UnknownHostException")){
                         JOptionPane.showMessageDialog(rootPane,"Koneksi ke server BPJS terputus...!");
                     }
@@ -1393,7 +1393,7 @@ private void ChkInputActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                                 }
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -1409,7 +1409,7 @@ private void ChkInputActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                 rs.last();
                 LCount.setText(""+rs.getRow());
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1563,7 +1563,7 @@ private void ChkInputActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1606,7 +1606,7 @@ private void ChkInputActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                         });
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -1727,7 +1727,7 @@ private void ChkInputActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                 JOptionPane.showMessageDialog(null,nameNode.path("message").asText());                
             }   
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
             if(ex.toString().contains("UnknownHostException")){
                 JOptionPane.showMessageDialog(rootPane,"Koneksi ke server BPJS terputus...!");
             }
@@ -1794,7 +1794,7 @@ private void ChkInputActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                 runBackground(() ->tampil());
             }
         } catch (Exception e) {   
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
             if(e.toString().contains("UnknownHostException")){
                 JOptionPane.showMessageDialog(null,"Koneksi ke server BPJS terputus...!");
             }

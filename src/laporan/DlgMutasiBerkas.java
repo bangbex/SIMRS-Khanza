@@ -192,7 +192,7 @@ public class DlgMutasiBerkas extends javax.swing.JDialog {
                                     }  
                                 }
                             } catch (Exception ex) {
-                                System.out.println("Notifikasi : "+ex);
+                                fungsi.LogManager.logError(ex);
                             }
                         } 
                     }

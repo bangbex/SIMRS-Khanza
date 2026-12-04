@@ -430,7 +430,7 @@ private void btnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_b
                       "</table>"+
                     "</html>");
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         } 
         this.setCursor(Cursor.getDefaultCursor());
     }//GEN-LAST:event_formWindowOpened
@@ -703,7 +703,7 @@ private void btnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_b
                       "</table>"+
                     "</html>");
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         } 
         this.setCursor(Cursor.getDefaultCursor());
     }
@@ -835,7 +835,7 @@ private void btnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_b
                     );
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -851,7 +851,7 @@ private void btnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_b
                       "</table>"+
                     "</html>");
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         } 
         this.setCursor(Cursor.getDefaultCursor());   
     }
@@ -1048,7 +1048,7 @@ private void btnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_b
                       "</table>"+
                     "</html>");
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         } 
         this.setCursor(Cursor.getDefaultCursor());   
     }
@@ -1239,7 +1239,7 @@ private void btnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_b
                       "</table>"+
                     "</html>");
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         } 
         this.setCursor(Cursor.getDefaultCursor());   
     }
@@ -1371,7 +1371,7 @@ private void btnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_b
                     );
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1387,7 +1387,7 @@ private void btnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_b
                       "</table>"+
                     "</html>");
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         } 
         this.setCursor(Cursor.getDefaultCursor());
     }
@@ -1765,7 +1765,7 @@ private void btnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_b
                       "</table>"+
                     "</html>");
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         } 
         this.setCursor(Cursor.getDefaultCursor());
     }

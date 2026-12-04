@@ -1474,7 +1474,7 @@ private void TanggalKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_T
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1552,7 +1552,7 @@ private void TanggalKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_T
                     PertamaDaftar.setText(rs.getString("tgl_daftar"));
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1562,7 +1562,7 @@ private void TanggalKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_T
                 }
             }
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
     }
     

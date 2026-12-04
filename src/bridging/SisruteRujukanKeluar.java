@@ -2264,7 +2264,7 @@ public final class SisruteRujukanKeluar extends javax.swing.JDialog {
                     }
                 }
             } catch (Exception ex) {
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
                 if(ex.toString().contains("UnknownHostException")){
                     JOptionPane.showMessageDialog(rootPane,"Koneksi ke server Kemenkes terputus....!");
                 }else if(ex.toString().contains("404")){
@@ -2326,7 +2326,7 @@ public final class SisruteRujukanKeluar extends javax.swing.JDialog {
                         tampil();
                     }
                 } catch (Exception ex) {
-                    System.out.println("Notifikasi : "+ex);
+                    fungsi.LogManager.logError(ex);
                     if(ex.toString().contains("UnknownHostException")){
                         JOptionPane.showMessageDialog(rootPane,"Koneksi ke server Kemenkes terputus....!");
                     }else if(ex.toString().contains("404")){
@@ -2469,7 +2469,7 @@ public final class SisruteRujukanKeluar extends javax.swing.JDialog {
                         }
                     }
                 } catch (Exception ex) {
-                    System.out.println("Notifikasi : "+ex);
+                    fungsi.LogManager.logError(ex);
                     if(ex.toString().contains("UnknownHostException")){
                         JOptionPane.showMessageDialog(rootPane,"Koneksi ke server Kemenkes terputus....!");
                     }else if(ex.toString().contains("404")){
@@ -2857,7 +2857,7 @@ public final class SisruteRujukanKeluar extends javax.swing.JDialog {
                         }
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -3457,7 +3457,7 @@ public final class SisruteRujukanKeluar extends javax.swing.JDialog {
                             }    
                         }  
                     } catch (Exception ex) {
-                        System.out.println("Notifikasi : "+ex);
+                        fungsi.LogManager.logError(ex);
                     }
                     tabMode2.addRow(new Object[]{
                         rs.getString("no_rujuk"),rs.getString("no_rkm_medis"),rs.getString("nm_pasien"),rs.getString("nm_faskes_tujuan"),StatusDirespon,StatusDiterima
@@ -3608,7 +3608,7 @@ public final class SisruteRujukanKeluar extends javax.swing.JDialog {
                             NmDiagnosa.setText(rs2.getString("nm_penyakit"));
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -3634,7 +3634,7 @@ public final class SisruteRujukanKeluar extends javax.swing.JDialog {
                             KeadaanUmum.setText(rs2.getString("keluhan"));
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -3658,7 +3658,7 @@ public final class SisruteRujukanKeluar extends javax.swing.JDialog {
                         
                         Laborat.setText(cari);
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -3680,7 +3680,7 @@ public final class SisruteRujukanKeluar extends javax.swing.JDialog {
                         
                         Radiologi.setText(cari);
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -3705,7 +3705,7 @@ public final class SisruteRujukanKeluar extends javax.swing.JDialog {
                             cari="TRP:"+cari;
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -3726,7 +3726,7 @@ public final class SisruteRujukanKeluar extends javax.swing.JDialog {
                             cari2=cari2+rs2.getString("nm_perawatan")+";";
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -3746,7 +3746,7 @@ public final class SisruteRujukanKeluar extends javax.swing.JDialog {
                             cari2=cari2+rs2.getString("nm_perawatan")+";";
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -3766,7 +3766,7 @@ public final class SisruteRujukanKeluar extends javax.swing.JDialog {
                             cari2=cari2+rs2.getString("nm_perawatan")+";";
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -3841,7 +3841,7 @@ public final class SisruteRujukanKeluar extends javax.swing.JDialog {
                             NmDiagnosa.setText(rs2.getString("nm_penyakit"));
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -3867,7 +3867,7 @@ public final class SisruteRujukanKeluar extends javax.swing.JDialog {
                             KeadaanUmum.setText(rs2.getString("keluhan"));
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -3891,7 +3891,7 @@ public final class SisruteRujukanKeluar extends javax.swing.JDialog {
                         
                         Laborat.setText(cari);
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -3913,7 +3913,7 @@ public final class SisruteRujukanKeluar extends javax.swing.JDialog {
                         
                         Radiologi.setText(cari);
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -3937,7 +3937,7 @@ public final class SisruteRujukanKeluar extends javax.swing.JDialog {
                             cari="TRP:"+cari;
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -3958,7 +3958,7 @@ public final class SisruteRujukanKeluar extends javax.swing.JDialog {
                             cari2=cari2+rs2.getString("nm_perawatan")+";";
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -3978,7 +3978,7 @@ public final class SisruteRujukanKeluar extends javax.swing.JDialog {
                             cari2=cari2+rs2.getString("nm_perawatan")+";";
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -3998,7 +3998,7 @@ public final class SisruteRujukanKeluar extends javax.swing.JDialog {
                             cari2=cari2+rs2.getString("nm_perawatan")+";";
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();

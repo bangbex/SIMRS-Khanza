@@ -1435,7 +1435,7 @@ public class PerpustakaanBayarDenda extends javax.swing.JDialog {
                     besardenda=besardenda+rs.getDouble("besar_denda");
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1447,7 +1447,7 @@ public class PerpustakaanBayarDenda extends javax.swing.JDialog {
             LCount.setText(""+tabMode.getRowCount());
             LCount1.setText(Valid.SetAngka(besardenda));
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
     
@@ -1490,7 +1490,7 @@ public class PerpustakaanBayarDenda extends javax.swing.JDialog {
                     besardenda=besardenda+rs.getDouble("besar_denda");
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1502,7 +1502,7 @@ public class PerpustakaanBayarDenda extends javax.swing.JDialog {
             LCount.setText(""+tabMode2.getRowCount());
             LCount1.setText(Valid.SetAngka(besardenda));
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
 
@@ -1570,7 +1570,7 @@ public class PerpustakaanBayarDenda extends javax.swing.JDialog {
                     Harga.setText("");
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1580,7 +1580,7 @@ public class PerpustakaanBayarDenda extends javax.swing.JDialog {
                 }
             }
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
     }
 

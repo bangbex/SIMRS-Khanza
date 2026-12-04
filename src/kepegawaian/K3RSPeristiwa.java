@@ -3531,7 +3531,7 @@ public final class K3RSPeristiwa extends javax.swing.JDialog {
                         TglLahir.setDate(rs.getDate("tgl_lahir"));
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -3551,7 +3551,7 @@ public final class K3RSPeristiwa extends javax.swing.JDialog {
                         DepartemenPelapor.setText(rs.getString("departemen"));
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -3561,7 +3561,7 @@ public final class K3RSPeristiwa extends javax.swing.JDialog {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             }
         }
     }

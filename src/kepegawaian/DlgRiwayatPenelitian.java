@@ -161,7 +161,7 @@ public class DlgRiwayatPenelitian extends javax.swing.JDialog {
                                     setCursor(Cursor.getDefaultCursor());
                                 }
                             } catch (Exception ex) {
-                                System.out.println("Notifikasi : "+ex);
+                                fungsi.LogManager.logError(ex);
                             }
                         } 
                     }
@@ -373,7 +373,7 @@ public class DlgRiwayatPenelitian extends javax.swing.JDialog {
                 runBackground(() ->loadURL("http://" +koneksiDB.HOSTHYBRIDWEB()+":"+prop.getProperty("PORTWEB")+"/"+prop.getProperty("HYBRIDWEB")+"/"+"penggajian/index.php?act=ListRiwayatPenelitian&action=LIHAT&keyword="+TCari.getText().replaceAll(" ","_")));
             }                
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }        
     }//GEN-LAST:event_BtnCariActionPerformed
 

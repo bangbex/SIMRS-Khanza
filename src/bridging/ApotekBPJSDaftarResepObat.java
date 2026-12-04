@@ -1040,7 +1040,7 @@ public final class ApotekBPJSDaftarResepObat extends javax.swing.JDialog {
                                                }
                                            } catch (Exception e) {
                                                sukses=false;
-                                               System.out.println("Notif : "+e);
+                                               fungsi.LogManager.logError(e);
                                            } finally{
                                                if(rs2!=null){
                                                    rs2.close();
@@ -1075,7 +1075,7 @@ public final class ApotekBPJSDaftarResepObat extends javax.swing.JDialog {
                                            Sequel.AutoComitTrue();
                                        } 
                                     } catch (Exception e) {
-                                        System.out.println("Notif : "+e);
+                                        fungsi.LogManager.logError(e);
                                     } finally{
                                         if(rs!=null){
                                             rs.close();
@@ -1320,7 +1320,7 @@ public final class ApotekBPJSDaftarResepObat extends javax.swing.JDialog {
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1376,7 +1376,7 @@ public final class ApotekBPJSDaftarResepObat extends javax.swing.JDialog {
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1423,7 +1423,7 @@ public final class ApotekBPJSDaftarResepObat extends javax.swing.JDialog {
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1511,7 +1511,7 @@ public final class ApotekBPJSDaftarResepObat extends javax.swing.JDialog {
             }
         } catch (Exception e) {   
             sukses=false;
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
             if(e.toString().contains("UnknownHostException")){
                 JOptionPane.showMessageDialog(null,"Koneksi ke server BPJS terputus...!");
             }
@@ -1577,7 +1577,7 @@ public final class ApotekBPJSDaftarResepObat extends javax.swing.JDialog {
                             Sequel.meghapus("resep_obat","no_resep",rs.getString("no_resep"));
                         } 
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs!=null){
                             rs.close();
@@ -1593,7 +1593,7 @@ public final class ApotekBPJSDaftarResepObat extends javax.swing.JDialog {
             }
         } catch (Exception e) {   
             sukses=false;
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
             if(e.toString().contains("UnknownHostException")){
                 JOptionPane.showMessageDialog(null,"Koneksi ke server BPJS terputus...!");
             }

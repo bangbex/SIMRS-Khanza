@@ -1247,7 +1247,7 @@ private void btnJenisActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1311,7 +1311,7 @@ private void btnJenisActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                         IdJenis.setText(rs.getString("id_jenis"));
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -1321,7 +1321,7 @@ private void btnJenisActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                     }
                 }
             } catch (SQLException ex) {
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
             }
         }
     }

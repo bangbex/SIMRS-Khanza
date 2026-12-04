@@ -1809,7 +1809,7 @@ public final class RMSkriningHipertensi extends javax.swing.JDialog {
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1888,7 +1888,7 @@ public final class RMSkriningHipertensi extends javax.swing.JDialog {
                     TanggalRegistrasi.setText(rs.getString("tgl_registrasi")+" "+rs.getString("jam_reg"));
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1898,7 +1898,7 @@ public final class RMSkriningHipertensi extends javax.swing.JDialog {
                 }
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
  
@@ -2118,7 +2118,7 @@ public final class RMSkriningHipertensi extends javax.swing.JDialog {
                     Klasifikasi.setText("Tidak Diketahui");
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
                 Klasifikasi.setBackground(Color.WHITE);
                 Klasifikasi.setForeground(new Color(50,50,50));
                 Klasifikasi.setText("");

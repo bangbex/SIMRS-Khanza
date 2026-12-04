@@ -877,7 +877,7 @@ public final class KeuanganBayarPemesananFarmasi extends javax.swing.JDialog {
                                     BankTujuan.setText(rs.getString("nama_bank"));
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rs!=null){
                                     rs.close();
@@ -1787,7 +1787,7 @@ private void BtnPetugasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FI
             if(ex.toString().contains("java.io.FileNotFoundException")){
                 tampilAkunBayar();
             }else{
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
             }
         } finally {
             if (myObj != null) try { myObj.close(); } catch (Exception e) {}

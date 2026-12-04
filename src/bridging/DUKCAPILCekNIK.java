@@ -44,7 +44,7 @@ public class DUKCAPILCekNIK {
             prop.loadFromXML(new FileInputStream("setting/database.xml"));
             URL = prop.getProperty("URLDUKCAPIL");
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
     
@@ -111,7 +111,7 @@ public class DUKCAPILCekNIK {
                 }
             }
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
             if(ex.toString().contains("UnknownHostException")){
                 JOptionPane.showMessageDialog(null,"Koneksi ke server Dukcapil terputus...!");
             }

@@ -17,10 +17,10 @@
     <entry key="PAS">125610043</entry>
 	<!-- setting untuk DEV -->
     <entry key="HOSTFORDEVELOPMENT">192.168.0.245</entry>
-    <entry key="DATABASEFORDEVELOPMENT">sandbox4</entry>
+    <entry key="DATABASEFORDEVELOPMENT">sandbox</entry>
     <entry key="PORTFORDEVELOPMENT">3306</entry>
-    <entry key="USERFORDEVELOPMENT">sandbox4</entry>
-    <entry key="PASFORDEVELOPMENT">sandbox4</entry>
+    <entry key="USERFORDEVELOPMENT">sandbox</entry>
+    <entry key="PASFORDEVELOPMENT">sandbox12345</entry>
 	
     <entry key="HOSTHYBRIDWEB">192.168.0.245</entry>
     <entry key="USERHYBRIDWEB">yanghack</entry>

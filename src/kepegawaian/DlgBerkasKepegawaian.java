@@ -253,7 +253,7 @@ public final class DlgBerkasKepegawaian extends javax.swing.JDialog {
                                     dispose();    
                                 }
                             } catch (Exception ex) {
-                                System.out.println("Notifikasi : "+ex);
+                                fungsi.LogManager.logError(ex);
                             }
                         } 
                     }
@@ -774,7 +774,7 @@ public final class DlgBerkasKepegawaian extends javax.swing.JDialog {
                     try {
                         runBackground(() ->loadURL("http://" +koneksiDB.HOSTHYBRIDWEB()+":"+koneksiDB.PORTWEB()+"/"+koneksiDB.HYBRIDWEB()+"/"+"penggajian/index.php?act=DetailBerkasPegawai&action=TAMBAH&nik="+TKd.getText().replaceAll(" ","_")+"&kategori="+CmbKategori.getSelectedItem().toString().replaceAll(" ","_")+"&keyword="+TCari.getText().replaceAll(" ","_")));
                     } catch (Exception ex) {
-                        System.out.println("Notifikasi : "+ex);
+                        fungsi.LogManager.logError(ex);
                     }
                 } 
                 break;
@@ -828,7 +828,7 @@ public final class DlgBerkasKepegawaian extends javax.swing.JDialog {
                     try {
                         runBackground(() ->loadURL("http://" +koneksiDB.HOSTHYBRIDWEB()+":"+koneksiDB.PORTWEB()+"/"+koneksiDB.HYBRIDWEB()+"/"+"penggajian/loginberkaspegawai.php?act=login&usere="+koneksiDB.USERHYBRIDWEB()+"&passwordte="+koneksiDB.PASHYBRIDWEB()+"&nik="+TKd.getText().replaceAll(" ","_")+"&kategori="+CmbKategori.getSelectedItem().toString().replaceAll(" ","_")+""));
                     } catch (Exception ex) {
-                        System.out.println("Notifikasi : "+ex);
+                        fungsi.LogManager.logError(ex);
                     }
                 }   
                 TKd.requestFocus();
@@ -907,7 +907,7 @@ public final class DlgBerkasKepegawaian extends javax.swing.JDialog {
             try {
                 runBackground(() ->loadURL("http://" +koneksiDB.HOSTHYBRIDWEB()+":"+koneksiDB.PORTWEB()+"/"+koneksiDB.HYBRIDWEB()+"/"+"penggajian/loginberkaspegawai.php?act=login&usere="+koneksiDB.USERHYBRIDWEB()+"&passwordte="+koneksiDB.PASHYBRIDWEB()+"&nik="+TKd.getText().replaceAll(" ","_")+"&kategori="+CmbKategori.getSelectedItem().toString().replaceAll(" ","_")+""));
             } catch (Exception ex) {
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
             }
         }            
     }//GEN-LAST:event_CmbKategoriItemStateChanged
@@ -1097,7 +1097,7 @@ public final class DlgBerkasKepegawaian extends javax.swing.JDialog {
                     i++;
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1113,7 +1113,7 @@ public final class DlgBerkasKepegawaian extends javax.swing.JDialog {
                       "</table>"+
                     "</html>");
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         } 
         this.setCursor(Cursor.getDefaultCursor());
     }
@@ -1215,7 +1215,7 @@ public final class DlgBerkasKepegawaian extends javax.swing.JDialog {
                     i++;
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1231,7 +1231,7 @@ public final class DlgBerkasKepegawaian extends javax.swing.JDialog {
                       "</table>"+
                     "</html>");
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         } 
         this.setCursor(Cursor.getDefaultCursor());
     }
@@ -1333,7 +1333,7 @@ public final class DlgBerkasKepegawaian extends javax.swing.JDialog {
                     i++;
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1349,7 +1349,7 @@ public final class DlgBerkasKepegawaian extends javax.swing.JDialog {
                       "</table>"+
                     "</html>");
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         } 
         this.setCursor(Cursor.getDefaultCursor());
     }
@@ -1451,7 +1451,7 @@ public final class DlgBerkasKepegawaian extends javax.swing.JDialog {
                     i++;
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1467,7 +1467,7 @@ public final class DlgBerkasKepegawaian extends javax.swing.JDialog {
                       "</table>"+
                     "</html>");
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         } 
         this.setCursor(Cursor.getDefaultCursor());
     }
@@ -1569,7 +1569,7 @@ public final class DlgBerkasKepegawaian extends javax.swing.JDialog {
                     i++;
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1585,7 +1585,7 @@ public final class DlgBerkasKepegawaian extends javax.swing.JDialog {
                       "</table>"+
                     "</html>");
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         } 
         this.setCursor(Cursor.getDefaultCursor());
     }

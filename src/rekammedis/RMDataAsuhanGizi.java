@@ -2044,7 +2044,7 @@ public final class RMDataAsuhanGizi extends javax.swing.JDialog {
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -2174,7 +2174,7 @@ public final class RMDataAsuhanGizi extends javax.swing.JDialog {
                     DiagnosaMasukRanap.setText(Sequel.cariIsi("select kamar_inap.diagnosa_awal from kamar_inap where kamar_inap.no_rawat='"+TNoRw.getText()+"' order by kamar_inap.tgl_masuk asc,kamar_inap.jam_masuk asc limit 1"));
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -2184,7 +2184,7 @@ public final class RMDataAsuhanGizi extends javax.swing.JDialog {
                 }
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
     

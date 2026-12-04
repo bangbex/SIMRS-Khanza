@@ -2245,7 +2245,7 @@ private void ppPetugasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
                                     pg=true;
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rstindakan!=null){
                                     rstindakan.close();
@@ -2268,7 +2268,7 @@ private void ppPetugasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
                                     sg=true;
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rstindakan!=null){
                                     rstindakan.close();
@@ -2291,7 +2291,7 @@ private void ppPetugasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
                                     sr=true;
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rstindakan!=null){
                                     rstindakan.close();
@@ -2314,7 +2314,7 @@ private void ppPetugasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
                                     mlm=true;
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rstindakan!=null){
                                     rstindakan.close();
@@ -2339,7 +2339,7 @@ private void ppPetugasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
                                     pg=true;
                                 }
                             }catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rstindakan!=null){
                                     rstindakan.close();
@@ -2362,7 +2362,7 @@ private void ppPetugasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
                                     sg=true;
                                 }
                             }catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rstindakan!=null){
                                     rstindakan.close();
@@ -2385,7 +2385,7 @@ private void ppPetugasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
                                     sr=true;
                                 }
                             }catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rstindakan!=null){
                                     rstindakan.close();
@@ -2408,7 +2408,7 @@ private void ppPetugasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
                                     mlm=true;
                                 }
                             }catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rstindakan!=null){
                                     rstindakan.close();
@@ -2433,7 +2433,7 @@ private void ppPetugasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
                                     pg=true;
                                 }
                             }catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rstindakan!=null){
                                     rstindakan.close();
@@ -2456,7 +2456,7 @@ private void ppPetugasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
                                     sg=true;
                                 }
                             }catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rstindakan!=null){
                                     rstindakan.close();
@@ -2479,7 +2479,7 @@ private void ppPetugasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
                                     sr=true;
                                 }
                             }catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rstindakan!=null){
                                     rstindakan.close();
@@ -2502,7 +2502,7 @@ private void ppPetugasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
                                     mlm=true;
                                 }
                             }catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rstindakan!=null){
                                     rstindakan.close();
@@ -2721,7 +2721,7 @@ private void ppPetugasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
                                     pg=true;
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rstindakan!=null){
                                     rstindakan.close();
@@ -2744,7 +2744,7 @@ private void ppPetugasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
                                     sg=true;
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rstindakan!=null){
                                     rstindakan.close();
@@ -2768,7 +2768,7 @@ private void ppPetugasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
                                     sr=true;
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rstindakan!=null){
                                     rstindakan.close();
@@ -2792,7 +2792,7 @@ private void ppPetugasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
                                     mlm=true;
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rstindakan!=null){
                                     rstindakan.close();
@@ -2817,7 +2817,7 @@ private void ppPetugasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
                                     pg=true;
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rstindakan!=null){
                                     rstindakan.close();
@@ -2840,7 +2840,7 @@ private void ppPetugasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
                                     sg=true;
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rstindakan!=null){
                                     rstindakan.close();
@@ -2863,7 +2863,7 @@ private void ppPetugasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
                                     sr=true;
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rstindakan!=null){
                                     rstindakan.close();
@@ -2886,7 +2886,7 @@ private void ppPetugasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
                                     mlm=true;
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rstindakan!=null){
                                     rstindakan.close();
@@ -2911,7 +2911,7 @@ private void ppPetugasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
                                     pg=true;
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rstindakan!=null){
                                     rstindakan.close();
@@ -2934,7 +2934,7 @@ private void ppPetugasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
                                     sg=true;
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rstindakan!=null){
                                     rstindakan.close();
@@ -2957,7 +2957,7 @@ private void ppPetugasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
                                     sr=true;
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rstindakan!=null){
                                     rstindakan.close();
@@ -2980,7 +2980,7 @@ private void ppPetugasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
                                     mlm=true;
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rstindakan!=null){
                                     rstindakan.close();

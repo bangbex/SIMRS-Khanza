@@ -175,6 +175,8 @@ public class DlgCariPeriksaLabPA extends javax.swing.JDialog {
      
         ChkAccor.setSelected(false);
         isPhoto();
+        
+        tampil();
     }
 
     /** This method is called from within the constructor to
@@ -1290,7 +1292,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 Valid.MyReport("rptPeriksaLabPA.jasper","report","::[ Pemeriksaan Laboratorium ]::",param);   
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rspermintaan!=null){
                                 rspermintaan.close();
@@ -1554,7 +1556,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 Valid.MyReportPDF("rptPeriksaLabPA.jasper","report","::[ Pemeriksaan Laboratorium ]::",param);   
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rspermintaan!=null){
                                 rspermintaan.close();
@@ -1599,7 +1601,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     berkas.loadURL("http://"+koneksiDB.HOSTHYBRIDWEB()+":"+koneksiDB.PORTWEB()+"/"+koneksiDB.HYBRIDWEB()+"/"+"berkasrawat/login2nonhapus.php?act=login&usere="+koneksiDB.USERHYBRIDWEB()+"&passwordte="+koneksiDB.PASHYBRIDWEB()+"&no_rawat="+tbDokter.getValueAt(tbDokter.getSelectedRow(),0).toString());
                 }   
             } catch (Exception ex) {
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
             }
 
             berkas.setSize(internalFrame1.getWidth()-20,internalFrame1.getHeight()-20);
@@ -2510,7 +2512,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                             jmlsubpemeriksaan++;
                                         }
                                     } catch (Exception e) {
-                                        System.out.println("Notif : "+e);
+                                        fungsi.LogManager.logError(e);
                                     } finally{
                                         if(rs5!=null){
                                             rs5.close();
@@ -2526,7 +2528,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                     jmlpemeriksaan++;                                    
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rs3!=null){
                                     rs3.close();
@@ -2542,7 +2544,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                             jmlkunjungan++;
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -2558,7 +2560,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     i++;
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -2585,7 +2587,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                       "</table>"+datapasien+
                     "</html>");
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         } 
         this.setCursor(Cursor.getDefaultCursor());
     }
@@ -2656,7 +2658,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                             LoadHTML.setText("<html><body><center><br><br><font face='tahoma' size='2' color='#434343'>Kosong</font></center></body></html>");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs!=null){
                             rs.close();
@@ -2666,7 +2668,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                         }
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } 
             }
         }

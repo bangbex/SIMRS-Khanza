@@ -4333,7 +4333,7 @@ public final class RMPenilaianAwalKeperawatanKebidanan extends javax.swing.JDial
                     bw.close();                         
                     Desktop.getDesktop().browse(f.toURI());
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -4494,7 +4494,7 @@ public final class RMPenilaianAwalKeperawatanKebidanan extends javax.swing.JDial
                         i++;
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -4504,7 +4504,7 @@ public final class RMPenilaianAwalKeperawatanKebidanan extends javax.swing.JDial
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             }
             
             Valid.MyReportqry("rptCetakPenilaianAwalKebidananRalan.jasper","report","::[ Laporan Pengkajian Awal Ralan Kebidanan & Kandungan ]::",
@@ -5650,7 +5650,7 @@ public final class RMPenilaianAwalKeperawatanKebidanan extends javax.swing.JDial
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -5951,7 +5951,7 @@ public final class RMPenilaianAwalKeperawatanKebidanan extends javax.swing.JDial
                     TanggalRegistrasi.setText(rs.getString("tgl_registrasi")+" "+rs.getString("jam_reg"));
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -5961,7 +5961,7 @@ public final class RMPenilaianAwalKeperawatanKebidanan extends javax.swing.JDial
                 }
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
     
@@ -6039,7 +6039,7 @@ public final class RMPenilaianAwalKeperawatanKebidanan extends javax.swing.JDial
                         i++;
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -6049,7 +6049,7 @@ public final class RMPenilaianAwalKeperawatanKebidanan extends javax.swing.JDial
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             }
         }
     }
@@ -6093,7 +6093,7 @@ public final class RMPenilaianAwalKeperawatanKebidanan extends javax.swing.JDial
                     i++;
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -6103,7 +6103,7 @@ public final class RMPenilaianAwalKeperawatanKebidanan extends javax.swing.JDial
                 }
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
 

@@ -892,7 +892,7 @@ public final class DlgPetugas extends javax.swing.JDialog {
                 }
             }
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         } 
 }//GEN-LAST:event_BtnHapusActionPerformed
 

@@ -413,7 +413,7 @@ public final class BPJSDataSEP extends javax.swing.JDialog {
             ADDANTRIANAPIMOBILEJKN=koneksiDB.ADDANTRIANAPIMOBILEJKN();
         } catch (Exception e) {
             ADDANTRIANAPIMOBILEJKN="";
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
 
@@ -5174,7 +5174,7 @@ public final class BPJSDataSEP extends javax.swing.JDialog {
                                 TCari.requestFocus();
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -5184,7 +5184,7 @@ public final class BPJSDataSEP extends javax.swing.JDialog {
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     }
                 }
             }else if(TabRawat.getSelectedIndex()==2){
@@ -5210,7 +5210,7 @@ public final class BPJSDataSEP extends javax.swing.JDialog {
                                 TCari.requestFocus();
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -5220,7 +5220,7 @@ public final class BPJSDataSEP extends javax.swing.JDialog {
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     }
                 }
             }
@@ -6766,7 +6766,7 @@ public final class BPJSDataSEP extends javax.swing.JDialog {
                 emptTeks();
             }
         } catch (Exception e) {   
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
             if(e.toString().contains("UnknownHostException")){
                 JOptionPane.showMessageDialog(null,"Koneksi ke server BPJS terputus...!");
             }
@@ -6836,7 +6836,7 @@ public final class BPJSDataSEP extends javax.swing.JDialog {
                 emptTeks();
             }
         } catch (Exception e) {   
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
             if(e.toString().contains("UnknownHostException")){
                 JOptionPane.showMessageDialog(null,"Koneksi ke server BPJS terputus...!");
             }
@@ -7073,7 +7073,7 @@ public final class BPJSDataSEP extends javax.swing.JDialog {
                         }
                     } catch (Exception e) {
                         statusantrean=false;
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs!=null){
                             rs.close();
@@ -7187,7 +7187,7 @@ public final class BPJSDataSEP extends javax.swing.JDialog {
                     }
                 } catch (Exception e) {
                     statusantrean=false;
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 }
             }
         }

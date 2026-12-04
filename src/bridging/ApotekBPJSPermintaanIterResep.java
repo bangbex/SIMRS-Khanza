@@ -938,7 +938,7 @@ private void BtnSimpanActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
             }
         } catch (Exception e) {
             sukses=false;
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         } 
     }
     

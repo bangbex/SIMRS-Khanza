@@ -632,7 +632,7 @@ public final class InventarisCariKoleksi extends javax.swing.JDialog {
             iyembuilder=null;
             LCount.setText(tabMode.getRowCount()+"");
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         } finally {
             if (fileWriter != null) try { fileWriter.close(); } catch (Exception e) {}
         }        
@@ -702,7 +702,7 @@ public final class InventarisCariKoleksi extends javax.swing.JDialog {
             if(ex.toString().contains("java.io.FileNotFoundException")){
                 tampil();
             }else{
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
             }
         }finally {
             if (myObj != null) try { myObj.close(); } catch (Exception e) {}
@@ -772,7 +772,7 @@ public final class InventarisCariKoleksi extends javax.swing.JDialog {
                         LoadHTML.setText("<html><body><center><br><br><font face='tahoma' size='2' color='#434343'>Kosong</font></center></body></html>");
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -782,7 +782,7 @@ public final class InventarisCariKoleksi extends javax.swing.JDialog {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } 
         }
     }

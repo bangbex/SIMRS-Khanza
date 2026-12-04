@@ -319,7 +319,7 @@ public final class ICareRiwayatPerawatan extends javax.swing.JDialog {
                 try {
                     loadURL(response.path("url").asText());
                 } catch (Exception ex) {
-                    System.out.println("Notifikasi : "+ex);
+                    fungsi.LogManager.logError(ex);
                 }
             }else {
                 JOptionPane.showMessageDialog(null,nameNode.path("message").asText());                
@@ -403,7 +403,7 @@ public final class ICareRiwayatPerawatan extends javax.swing.JDialog {
                             try {
                                 System.out.println("URL : "+engine.getLocation());
                             } catch (Exception ex) {
-                                System.out.println("Notifikasi : "+ex);
+                                fungsi.LogManager.logError(ex);
                             }
                         } 
                     }

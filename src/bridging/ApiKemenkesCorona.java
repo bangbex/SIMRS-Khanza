@@ -19,7 +19,7 @@ public class ApiKemenkesCorona {
         try {             
             pass = koneksiDB.PASSCORONA();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
     }
     public String getHmac() {        

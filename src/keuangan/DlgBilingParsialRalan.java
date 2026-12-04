@@ -3592,7 +3592,7 @@ public class DlgBilingParsialRalan extends javax.swing.JDialog {
                     } 
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             }
         }else{
             try{           
@@ -3651,7 +3651,7 @@ public class DlgBilingParsialRalan extends javax.swing.JDialog {
                     } 
                 }
             }catch (Exception ex) {
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
             }
         }            
     }
@@ -6374,7 +6374,7 @@ public class DlgBilingParsialRalan extends javax.swing.JDialog {
 
                 Sequel.AutoComitTrue();
             }catch (Exception ex) {
-                System.out.println("Notifikasi : "+ex);            
+                fungsi.LogManager.logError(ex);            
                 JOptionPane.showMessageDialog(null,"Maaf, gagal menyimpan data. Data yang sama dimasukkan sebelumnya...!");
             }               
         } 
@@ -6659,7 +6659,7 @@ public class DlgBilingParsialRalan extends javax.swing.JDialog {
                                     } 
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             }
                         }else{
                             sukses=false;
@@ -6709,7 +6709,7 @@ public class DlgBilingParsialRalan extends javax.swing.JDialog {
                                         } 
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 }
                             }else{
                                 sukses=false;
@@ -6754,7 +6754,7 @@ public class DlgBilingParsialRalan extends javax.swing.JDialog {
                                         } 
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 }
                             }else{
                                 sukses=false;
@@ -6805,7 +6805,7 @@ public class DlgBilingParsialRalan extends javax.swing.JDialog {
                                         } 
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 }
                             }else{
                                 sukses=false;
@@ -6850,7 +6850,7 @@ public class DlgBilingParsialRalan extends javax.swing.JDialog {
                                         } 
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 }
                             }else{
                                 sukses=false;
@@ -6901,7 +6901,7 @@ public class DlgBilingParsialRalan extends javax.swing.JDialog {
                                         } 
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 }
                             }else{
                                 sukses=false;
@@ -6946,7 +6946,7 @@ public class DlgBilingParsialRalan extends javax.swing.JDialog {
                                         } 
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 }
                             }else{
                                 sukses=false;
@@ -6996,7 +6996,7 @@ public class DlgBilingParsialRalan extends javax.swing.JDialog {
                                     } 
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             }
                             if(Sequel.cariInteger("select count(*) from permintaan_pemeriksaan_radiologi where noorder=?",tbRadiologiBayar.getValueAt(i,13).toString())==0){
                                 Sequel.meghapus3("permintaan_radiologi","noorder",tbRadiologiBayar.getValueAt(i,13).toString());
@@ -7048,7 +7048,7 @@ public class DlgBilingParsialRalan extends javax.swing.JDialog {
                                     } 
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             }
                             if((Sequel.cariInteger("select count(*) from permintaan_pemeriksaan_lab where noorder=?",tbLaboratBayar.getValueAt(i,13).toString())==0)&&
                                     (Sequel.cariInteger("select count(*) from permintaan_detail_permintaan_lab where noorder=?",tbLaboratBayar.getValueAt(i,13).toString())==0)){
@@ -7101,7 +7101,7 @@ public class DlgBilingParsialRalan extends javax.swing.JDialog {
                                     } 
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             }
                             if((Sequel.cariInteger("select count(*) from permintaan_detail_permintaan_lab where noorder=?",tbDetailLaboratBayar.getValueAt(i,13).toString())==0)&&
                                     (Sequel.cariInteger("select count(*) from permintaan_detail_permintaan_lab where noorder=?",tbDetailLaboratBayar.getValueAt(i,13).toString())==0)){
@@ -7154,7 +7154,7 @@ public class DlgBilingParsialRalan extends javax.swing.JDialog {
                                     } 
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             }
                         }else{
                             sukses=false;
@@ -7200,7 +7200,7 @@ public class DlgBilingParsialRalan extends javax.swing.JDialog {
                                 } 
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         }
                     }                        
                 }
@@ -7516,7 +7516,7 @@ public class DlgBilingParsialRalan extends javax.swing.JDialog {
 
                 Sequel.AutoComitTrue();
             }catch (Exception ex) {
-                System.out.println("Notifikasi : "+ex);            
+                fungsi.LogManager.logError(ex);            
                 JOptionPane.showMessageDialog(null,"Maaf, gagal menghapus data. Data yang sama dimasukkan sebelumnya...!");
             } 
         }        
@@ -7635,7 +7635,7 @@ public class DlgBilingParsialRalan extends javax.swing.JDialog {
                 }
             }
         }catch(Exception ex){
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }    
     }
     
@@ -7669,7 +7669,7 @@ public class DlgBilingParsialRalan extends javax.swing.JDialog {
                 }
             }
         }catch(Exception ex){
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }  
     }
     

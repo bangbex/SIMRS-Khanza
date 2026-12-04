@@ -56,7 +56,7 @@ public class frmUtama extends javax.swing.JFrame {
         try {
             link=koneksiDB.URLFHIRSATUSEHAT();
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
         
         this.setSize(490,340);
@@ -841,7 +841,7 @@ public class frmUtama extends javax.swing.JFrame {
                 }
             }
         }catch(Exception ex){
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
 
         try{
@@ -1035,7 +1035,7 @@ public class frmUtama extends javax.swing.JFrame {
                 }
             }
         }catch(Exception ex){
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
 
         try{
@@ -1119,7 +1119,7 @@ public class frmUtama extends javax.swing.JFrame {
                                 TeksArea.append("Notifikasi Bridging : "+ef);
                             }
                         } catch (Exception ex) {
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }
                     }
                 }
@@ -1214,7 +1214,7 @@ public class frmUtama extends javax.swing.JFrame {
                                 TeksArea.append("Notifikasi Bridging : "+ef);
                             }
                         } catch (Exception ex) {
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }
                     }
                 }
@@ -1229,7 +1229,7 @@ public class frmUtama extends javax.swing.JFrame {
                 }
             }
         }catch(Exception ex){
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
 
         try{
@@ -1421,7 +1421,7 @@ public class frmUtama extends javax.swing.JFrame {
                 }
             }
         }catch(Exception ex){
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
 
         try{
@@ -1609,7 +1609,7 @@ public class frmUtama extends javax.swing.JFrame {
                 }
             }
         }catch(Exception ex){
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
 
         try{
@@ -1899,7 +1899,7 @@ public class frmUtama extends javax.swing.JFrame {
                 }
             }
         }catch(Exception ex){
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
 
         try{
@@ -2093,7 +2093,7 @@ public class frmUtama extends javax.swing.JFrame {
                 }
             }
         }catch(Exception ex){
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
 
         try{
@@ -2182,7 +2182,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -2277,7 +2277,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -2376,7 +2376,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -2488,7 +2488,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -2592,7 +2592,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -2737,7 +2737,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -2876,7 +2876,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -2968,7 +2968,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -3054,7 +3054,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -3151,7 +3151,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -3242,7 +3242,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -3369,7 +3369,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -3490,7 +3490,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -3581,7 +3581,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -3751,7 +3751,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -3915,7 +3915,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -4081,7 +4081,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -4247,7 +4247,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -4435,7 +4435,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -4617,7 +4617,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -4733,7 +4733,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -4824,7 +4824,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -4913,7 +4913,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -5031,7 +5031,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -5147,7 +5147,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -5280,7 +5280,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -5411,7 +5411,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -5528,7 +5528,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -5643,7 +5643,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -5760,7 +5760,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -5875,7 +5875,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -5969,7 +5969,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -6061,7 +6061,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -6155,7 +6155,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -6247,7 +6247,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -6368,7 +6368,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -6487,7 +6487,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -6608,7 +6608,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -6727,7 +6727,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -6864,7 +6864,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -6999,7 +6999,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -7136,7 +7136,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -7271,7 +7271,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -7368,7 +7368,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -7459,7 +7459,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -7608,7 +7608,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -7751,7 +7751,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -7896,7 +7896,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -8041,7 +8041,7 @@ public class frmUtama extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();

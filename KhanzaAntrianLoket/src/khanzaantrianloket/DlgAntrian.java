@@ -311,7 +311,7 @@ public class DlgAntrian extends javax.swing.JDialog implements ActionListener{
             try {
                 pshapus.executeUpdate();
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(pshapus!=null){
                     pshapus.close();
@@ -324,7 +324,7 @@ public class DlgAntrian extends javax.swing.JDialog implements ActionListener{
                 pssimpan.setString(2,Antrian.getText());
                 pssimpan.executeUpdate();
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(pssimpan!=null){
                     pssimpan.close();
@@ -358,7 +358,7 @@ public class DlgAntrian extends javax.swing.JDialog implements ActionListener{
             try {
                 pshapus.executeUpdate();
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(pshapus!=null){
                     pshapus.close();

@@ -3334,7 +3334,7 @@ private void ChkJlnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:
                                     sisacari=rsbatch.getDouble("stok");
                                 }                                
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rsbatch!=null){
                                     rsbatch.close();
@@ -3484,7 +3484,7 @@ private void ChkJlnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:
                                     sisacari=rsbatch.getDouble("stok");
                                 }                                
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rsbatch!=null){
                                     rsbatch.close();
@@ -3730,7 +3730,7 @@ private void ChkJlnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:
                                                 sisacari=rsbatch.getDouble("stok");
                                             }                                
                                         } catch (Exception e) {
-                                            System.out.println("Notif : "+e);
+                                            fungsi.LogManager.logError(e);
                                         } finally{
                                             if(rsbatch!=null){
                                                 rsbatch.close();
@@ -3884,7 +3884,7 @@ private void ChkJlnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:
                                                 sisacari=rsbatch.getDouble("stok");
                                             }                                
                                         } catch (Exception e) {
-                                            System.out.println("Notif : "+e);
+                                            fungsi.LogManager.logError(e);
                                         } finally{
                                             if(rsbatch!=null){
                                                 rsbatch.close();
@@ -4226,7 +4226,7 @@ private void ChkJlnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -4298,7 +4298,7 @@ private void ChkJlnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:
                     tbObat.setValueAt(0,tbObat.getSelectedRow(),10);
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             }
         }else if(TabRawat.getSelectedIndex()==1){
             try {
@@ -4333,7 +4333,7 @@ private void ChkJlnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -4405,7 +4405,7 @@ private void ChkJlnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:
                     tbDetailObatRacikan.setValueAt(0,tbDetailObatRacikan.getSelectedRow(),7);
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             }
         }            
     }

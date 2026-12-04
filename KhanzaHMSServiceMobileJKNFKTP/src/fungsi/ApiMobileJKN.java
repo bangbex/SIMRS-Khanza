@@ -41,7 +41,7 @@ public class ApiMobileJKN {
             Key = koneksiDB.SECRETKEYMOBILEJKNFKTP();
             Consid = koneksiDB.CONSIDMOBILEJKNFKTP();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }        
     }
     

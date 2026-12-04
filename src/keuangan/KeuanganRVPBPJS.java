@@ -849,7 +849,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                 }
                 myObj.close();
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally {
                 if (myObj != null) try { myObj.close(); } catch (Exception e) {}
                 response = null;
@@ -2449,7 +2449,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                                             }
                                         }
                                     } catch (Exception e) {
-                                        System.out.println("Notif : "+e);
+                                        fungsi.LogManager.logError(e);
                                     } finally {
                                         if(rs2!=null){
                                             rs2.close();
@@ -2460,7 +2460,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                                     }
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally {
                                 if(rs!=null){
                                     rs.close();
@@ -2498,7 +2498,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                     LCount3.setText(Valid.SetAngka(lebih));
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             }
             this.setCursor(Cursor.getDefaultCursor());
         }
@@ -2536,7 +2536,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                 tampilkan_administrasi_di_billingranap="No";
                 tampilkan_ppnobat_ralan="No";
                 tampilkan_ppnobat_ranap="No";
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -2546,7 +2546,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                 }
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
         
         try {
@@ -3077,7 +3077,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                                 });
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -3119,7 +3119,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                                 });
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -3161,7 +3161,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                                 });
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -3232,7 +3232,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                         biaya_rawatralan=rs.getDouble("biaya_rawat");
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -3256,7 +3256,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                         biaya_rawatralan=biaya_rawatralan+rs.getDouble("biaya_rawat");
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -3280,7 +3280,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                         biaya_rawatralan=biaya_rawatralan+rs.getDouble("biaya_rawat");
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -3308,7 +3308,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                         biayalabralan=rs.getDouble("biaya");
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -3337,7 +3337,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                         biayalabralan=biayalabralan+rs.getDouble("biaya_item");
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -3365,7 +3365,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                         biayaradiologiralan=rs.getDouble("biaya");
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -3389,7 +3389,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                         pendapatanoperasiralan=rs.getDouble("pendapatan");
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -3409,7 +3409,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                         hppobatralan=rs.getDouble("hpp");
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -3436,7 +3436,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                             biaya_rawatranap=rs.getDouble("biaya_rawat");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs!=null){
                             rs.close();
@@ -3460,7 +3460,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                             biaya_rawatranap=biaya_rawatranap+rs.getDouble("biaya_rawat");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs!=null){
                             rs.close();
@@ -3484,7 +3484,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                             biaya_rawatranap=biaya_rawatranap+rs.getDouble("biaya_rawat");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs!=null){
                             rs.close();
@@ -3512,7 +3512,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                             biayalabranap=rs.getDouble("biaya");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs!=null){
                             rs.close();
@@ -3541,7 +3541,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                             biayalabranap=biayalabranap+rs.getDouble("biaya_item");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs!=null){
                             rs.close();
@@ -3569,7 +3569,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                             biayaradiologiranap=rs.getDouble("biaya");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs!=null){
                             rs.close();
@@ -3593,7 +3593,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                             pendapatanoperasiranap=rs.getDouble("pendapatan");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs!=null){
                             rs.close();
@@ -3613,7 +3613,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                             hppobatranap=rs.getDouble("hpp");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs!=null){
                             rs.close();
@@ -3657,7 +3657,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                                 biaya_rawatralan=biaya_rawatralan+rs.getDouble("biaya_rawat");
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -3681,7 +3681,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                                 biaya_rawatralan=biaya_rawatralan+rs.getDouble("biaya_rawat");
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -3705,7 +3705,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                                 biaya_rawatralan=biaya_rawatralan+rs.getDouble("biaya_rawat");
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -3733,7 +3733,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                                 biayalabralan=biayalabralan+rs.getDouble("biaya");
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -3762,7 +3762,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                                 biayalabralan=biayalabralan+rs.getDouble("biaya_item");
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -3790,7 +3790,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                                 biayaradiologiralan=biayaradiologiralan+rs.getDouble("biaya");
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -3814,7 +3814,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                                 pendapatanoperasiralan=pendapatanoperasiralan+rs.getDouble("pendapatan");
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -3834,7 +3834,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                                 hppobatralan=hppobatralan+rs.getDouble("hpp");
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -3860,7 +3860,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                                 biaya_rawatranap=biaya_rawatranap+rs.getDouble("biaya_rawat");
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -3884,7 +3884,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                                 biaya_rawatranap=biaya_rawatranap+rs.getDouble("biaya_rawat");
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -3908,7 +3908,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                                 biaya_rawatranap=biaya_rawatranap+rs.getDouble("biaya_rawat");
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -3936,7 +3936,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                                 biayalabranap=biayalabranap+rs.getDouble("biaya");
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -3965,7 +3965,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                                 biayalabranap=biayalabranap+rs.getDouble("biaya_item");
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -3993,7 +3993,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                                 biayaradiologiranap=biayaradiologiranap+rs.getDouble("biaya");
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -4017,7 +4017,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                                 pendapatanoperasiranap=pendapatanoperasiranap+rs.getDouble("pendapatan");
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -4037,7 +4037,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                                 hppobatranap=hppobatranap+rs.getDouble("hpp");
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -4304,7 +4304,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                 tbBangsal.setValueAt(0,pilih,83);
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
     
@@ -4364,7 +4364,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                     biaya_rawatralan=rs2.getDouble("biaya_rawat");
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs2!=null){
                     rs2.close();
@@ -4388,7 +4388,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                     biaya_rawatralan=biaya_rawatralan+rs2.getDouble("biaya_rawat");
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs2!=null){
                     rs2.close();
@@ -4412,7 +4412,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                     biaya_rawatralan=biaya_rawatralan+rs2.getDouble("biaya_rawat");
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs2!=null){
                     rs2.close();
@@ -4440,7 +4440,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                     biayalabralan=rs2.getDouble("biaya");
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs2!=null){
                     rs2.close();
@@ -4469,7 +4469,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                     biayalabralan=biayalabralan+rs2.getDouble("biaya_item");
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs2!=null){
                     rs2.close();
@@ -4497,7 +4497,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                     biayaradiologiralan=rs2.getDouble("biaya");
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs2!=null){
                     rs2.close();
@@ -4521,7 +4521,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                     pendapatanoperasiralan=rs2.getDouble("pendapatan");
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs2!=null){
                     rs2.close();
@@ -4541,7 +4541,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                     hppobatralan=rs2.getDouble("hpp");
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs2!=null){
                     rs2.close();
@@ -4568,7 +4568,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                         biaya_rawatranap=rs2.getDouble("biaya_rawat");
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs2!=null){
                         rs2.close();
@@ -4592,7 +4592,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                         biaya_rawatranap=biaya_rawatranap+rs2.getDouble("biaya_rawat");
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs2!=null){
                         rs2.close();
@@ -4616,7 +4616,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                         biaya_rawatranap=biaya_rawatranap+rs2.getDouble("biaya_rawat");
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs2!=null){
                         rs2.close();
@@ -4644,7 +4644,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                         biayalabranap=rs2.getDouble("biaya");
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs2!=null){
                         rs2.close();
@@ -4673,7 +4673,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                         biayalabranap=biayalabranap+rs2.getDouble("biaya_item");
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs2!=null){
                         rs2.close();
@@ -4701,7 +4701,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                         biayaradiologiranap=rs2.getDouble("biaya");
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs2!=null){
                         rs2.close();
@@ -4725,7 +4725,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                         pendapatanoperasiranap=rs2.getDouble("pendapatan");
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs2!=null){
                         rs2.close();
@@ -4745,7 +4745,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                         hppobatranap=rs2.getDouble("hpp");
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs2!=null){
                         rs2.close();
@@ -4789,7 +4789,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                             biaya_rawatralan=biaya_rawatralan+rs2.getDouble("biaya_rawat");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -4813,7 +4813,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                             biaya_rawatralan=biaya_rawatralan+rs2.getDouble("biaya_rawat");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -4837,7 +4837,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                             biaya_rawatralan=biaya_rawatralan+rs2.getDouble("biaya_rawat");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -4865,7 +4865,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                             biayalabralan=biayalabralan+rs2.getDouble("biaya");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -4894,7 +4894,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                             biayalabralan=biayalabralan+rs2.getDouble("biaya_item");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -4922,7 +4922,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                             biayaradiologiralan=biayaradiologiralan+rs2.getDouble("biaya");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -4946,7 +4946,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                             pendapatanoperasiralan=pendapatanoperasiralan+rs2.getDouble("pendapatan");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -4966,7 +4966,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                             hppobatralan=hppobatralan+rs2.getDouble("hpp");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -4992,7 +4992,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                             biaya_rawatranap=biaya_rawatranap+rs2.getDouble("biaya_rawat");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -5016,7 +5016,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                             biaya_rawatranap=biaya_rawatranap+rs2.getDouble("biaya_rawat");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -5040,7 +5040,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                             biaya_rawatranap=biaya_rawatranap+rs2.getDouble("biaya_rawat");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -5068,7 +5068,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                             biayalabranap=biayalabranap+rs2.getDouble("biaya");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -5097,7 +5097,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                             biayalabranap=biayalabranap+rs2.getDouble("biaya_item");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -5125,7 +5125,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                             biayaradiologiranap=biayaradiologiranap+rs2.getDouble("biaya");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -5149,7 +5149,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                             pendapatanoperasiranap=pendapatanoperasiranap+rs2.getDouble("pendapatan");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -5169,7 +5169,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                             hppobatranap=hppobatranap+rs2.getDouble("hpp");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -5197,7 +5197,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
                 }
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
     
@@ -5256,7 +5256,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
             if(ex.toString().contains("java.io.FileNotFoundException")){
                 tampilAkunBayar();
             }else{
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
             }
         } finally {
             if (myObj != null) try { myObj.close(); } catch (Exception e) {}

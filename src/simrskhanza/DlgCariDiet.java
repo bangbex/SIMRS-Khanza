@@ -380,7 +380,7 @@ public final class DlgCariDiet extends javax.swing.JDialog {
                     iyembuilder.append("{\"KodeDiet\":\"").append(rs.getString(1)).append("\",\"NamaDiet\":\"").append(rs.getString(2)).append("\"},");
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -434,7 +434,7 @@ public final class DlgCariDiet extends javax.swing.JDialog {
             if(ex.toString().contains("java.io.FileNotFoundException")){
                 tampil();
             }else{
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
             }
         } finally {
             if (myObj != null) try { myObj.close(); } catch (Exception e) {}

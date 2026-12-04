@@ -74,7 +74,7 @@ public class riwayatdapur {
                 }
             }          
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);  
+            fungsi.LogManager.logError(ex);  
         }            
    }
 }

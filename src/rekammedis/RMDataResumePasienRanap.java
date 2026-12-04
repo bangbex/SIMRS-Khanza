@@ -2293,7 +2293,7 @@ public final class RMDataResumePasienRanap extends javax.swing.JDialog {
                        i++;
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -2303,7 +2303,7 @@ public final class RMDataResumePasienRanap extends javax.swing.JDialog {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             }
             param.put("ruang",KdRuang.getText()+" "+NmRuang.getText());
             param.put("tanggalkeluar",Valid.SetTgl3(Keluar.getText()));
@@ -2474,7 +2474,7 @@ public final class RMDataResumePasienRanap extends javax.swing.JDialog {
                             berkas.loadURL("http://"+koneksiDB.HOSTHYBRIDWEB()+":"+koneksiDB.PORTWEB()+"/"+koneksiDB.HYBRIDWEB()+"/"+"berkasrawat/login2nonhapus.php?act=login&usere="+koneksiDB.USERHYBRIDWEB()+"&passwordte="+koneksiDB.PASHYBRIDWEB()+"&no_rawat="+tbObat.getValueAt(tbObat.getSelectedRow(),0).toString());
                         }   
                     } catch (Exception ex) {
-                        System.out.println("Notifikasi : "+ex);
+                        fungsi.LogManager.logError(ex);
                     }
 
                     berkas.setSize(internalFrame1.getWidth()-20,internalFrame1.getHeight()-20);
@@ -2819,7 +2819,7 @@ public final class RMDataResumePasienRanap extends javax.swing.JDialog {
                        i++;
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -2829,7 +2829,7 @@ public final class RMDataResumePasienRanap extends javax.swing.JDialog {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             }
             param.put("ruang",KdRuang.getText()+" "+NmRuang.getText());
             param.put("tanggalkeluar",Valid.SetTgl3(Keluar.getText()));
@@ -2960,7 +2960,7 @@ public final class RMDataResumePasienRanap extends javax.swing.JDialog {
                            i++;
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs!=null){
                             rs.close();
@@ -2970,7 +2970,7 @@ public final class RMDataResumePasienRanap extends javax.swing.JDialog {
                         }
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 }
                 param.put("ruang",KdRuang.getText()+" "+NmRuang.getText());
                 param.put("tanggalkeluar",Valid.SetTgl3(Keluar.getText()));
@@ -3298,7 +3298,7 @@ public final class RMDataResumePasienRanap extends javax.swing.JDialog {
                             jamkeluar=rs2.getString("jam_keluar");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -3324,7 +3324,7 @@ public final class RMDataResumePasienRanap extends javax.swing.JDialog {
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -3473,7 +3473,7 @@ public final class RMDataResumePasienRanap extends javax.swing.JDialog {
                     NamaDokterPengirim.setText(rs.getString("nm_dokter"));
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -3483,7 +3483,7 @@ public final class RMDataResumePasienRanap extends javax.swing.JDialog {
                 }
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
     
@@ -3530,7 +3530,7 @@ public final class RMDataResumePasienRanap extends javax.swing.JDialog {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -3540,7 +3540,7 @@ public final class RMDataResumePasienRanap extends javax.swing.JDialog {
                 }
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         } 
         
         try {
@@ -3573,7 +3573,7 @@ public final class RMDataResumePasienRanap extends javax.swing.JDialog {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -3583,7 +3583,7 @@ public final class RMDataResumePasienRanap extends javax.swing.JDialog {
                 }
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         } 
         runBackground(() ->tampil());
     }

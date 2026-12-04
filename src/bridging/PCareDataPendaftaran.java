@@ -3482,7 +3482,7 @@ public final class PCareDataPendaftaran extends javax.swing.JDialog {
                         dispose();
                     }  
                 } catch (Exception ex) {
-                    System.out.println("Notifikasi : "+ex);
+                    fungsi.LogManager.logError(ex);
                     if(ex.toString().contains("UnknownHostException")){
                         JOptionPane.showMessageDialog(null,"Koneksi ke server PCare terputus...!");
                     }else if(ex.toString().contains("500")){
@@ -4453,7 +4453,7 @@ public final class PCareDataPendaftaran extends javax.swing.JDialog {
                             dispose();
                         }  
                     } catch (Exception ex) {
-                        System.out.println("Notifikasi : "+ex);
+                        fungsi.LogManager.logError(ex);
                         if(ex.toString().contains("UnknownHostException")){
                             JOptionPane.showMessageDialog(null,"Koneksi ke server PCare terputus...!");
                         }else if(ex.toString().contains("500")){
@@ -5224,7 +5224,7 @@ public final class PCareDataPendaftaran extends javax.swing.JDialog {
                             System.out.println("Mapping obat No.Kunjungan "+tbKunjungan.getValueAt(i,1).toString()+" / No.Rawat "+tbKunjungan.getValueAt(i,1).toString()+" / No.RM "+tbKunjungan.getValueAt(i,3).toString()+" / Pasien "+tbKunjungan.getValueAt(i,3).toString()+" tidak ditemukan...!!");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rscari!=null){
                             rscari.close();
@@ -5301,7 +5301,7 @@ public final class PCareDataPendaftaran extends javax.swing.JDialog {
                             System.out.println("Mapping tindakan dokter rawat jalan, No.Kunjungan "+tbKunjungan.getValueAt(i,1).toString()+" / No.Rawat "+tbKunjungan.getValueAt(i,1).toString()+" / No.RM "+tbKunjungan.getValueAt(i,3).toString()+" / Pasien "+tbKunjungan.getValueAt(i,3).toString()+" tidak ditemukan...!!");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rscari!=null){
                             rscari.close();
@@ -5378,7 +5378,7 @@ public final class PCareDataPendaftaran extends javax.swing.JDialog {
                             System.out.println("Mapping tindakan paramedis rawat jalan, No.Kunjungan "+tbKunjungan.getValueAt(i,1).toString()+" / No.Rawat "+tbKunjungan.getValueAt(i,1).toString()+" / No.RM "+tbKunjungan.getValueAt(i,3).toString()+" / Pasien "+tbKunjungan.getValueAt(i,3).toString()+" tidak ditemukan...!!");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rscari!=null){
                             rscari.close();
@@ -5455,7 +5455,7 @@ public final class PCareDataPendaftaran extends javax.swing.JDialog {
                             System.out.println("Mapping tindakan dokter & paramedis rawat jalan, No.Kunjungan "+tbKunjungan.getValueAt(i,1).toString()+" / No.Rawat "+tbKunjungan.getValueAt(i,1).toString()+" / No.RM "+tbKunjungan.getValueAt(i,3).toString()+" / Pasien "+tbKunjungan.getValueAt(i,3).toString()+" tidak ditemukan...!!");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rscari!=null){
                             rscari.close();
@@ -5532,7 +5532,7 @@ public final class PCareDataPendaftaran extends javax.swing.JDialog {
                             System.out.println("Mapping tindakan dokter rawat inap, No.Kunjungan "+tbKunjungan.getValueAt(i,1).toString()+" / No.Rawat "+tbKunjungan.getValueAt(i,1).toString()+" / No.RM "+tbKunjungan.getValueAt(i,3).toString()+" / Pasien "+tbKunjungan.getValueAt(i,3).toString()+" tidak ditemukan...!!");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rscari!=null){
                             rscari.close();
@@ -5609,7 +5609,7 @@ public final class PCareDataPendaftaran extends javax.swing.JDialog {
                             System.out.println("Mapping tindakan paramedis rawat inap, No.Kunjungan "+tbKunjungan.getValueAt(i,1).toString()+" / No.Rawat "+tbKunjungan.getValueAt(i,1).toString()+" / No.RM "+tbKunjungan.getValueAt(i,3).toString()+" / Pasien "+tbKunjungan.getValueAt(i,3).toString()+" tidak ditemukan...!!");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rscari!=null){
                             rscari.close();
@@ -5686,7 +5686,7 @@ public final class PCareDataPendaftaran extends javax.swing.JDialog {
                             System.out.println("Mapping tindakan dokter & paramedis rawat inap, No.Kunjungan "+tbKunjungan.getValueAt(i,1).toString()+" / No.Rawat "+tbKunjungan.getValueAt(i,1).toString()+" / No.RM "+tbKunjungan.getValueAt(i,3).toString()+" / Pasien "+tbKunjungan.getValueAt(i,3).toString()+" tidak ditemukan...!!");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rscari!=null){
                             rscari.close();
@@ -5696,7 +5696,7 @@ public final class PCareDataPendaftaran extends javax.swing.JDialog {
                         }
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 }
             }
         }
@@ -6357,7 +6357,7 @@ public final class PCareDataPendaftaran extends javax.swing.JDialog {
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -6368,7 +6368,7 @@ public final class PCareDataPendaftaran extends javax.swing.JDialog {
             }
             LCountPendaftaran.setText(""+tabMode.getRowCount());
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
     
@@ -6426,7 +6426,7 @@ public final class PCareDataPendaftaran extends javax.swing.JDialog {
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -6437,7 +6437,7 @@ public final class PCareDataPendaftaran extends javax.swing.JDialog {
             }
             LCountKunjungan.setText(""+tabMode2.getRowCount());
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
     
@@ -6501,7 +6501,7 @@ public final class PCareDataPendaftaran extends javax.swing.JDialog {
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -6512,7 +6512,7 @@ public final class PCareDataPendaftaran extends javax.swing.JDialog {
             }
             LCountSpesialis.setText(""+tabMode3.getRowCount());
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
 
@@ -6701,7 +6701,7 @@ public final class PCareDataPendaftaran extends javax.swing.JDialog {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -6732,7 +6732,7 @@ public final class PCareDataPendaftaran extends javax.swing.JDialog {
                 TerapiObat.setText(terapiobat.equals("")?"Tidak Ada Obat":terapiobat);
                 BMHP.setText(bmhp.equals("")?"Tidak Ada BHP":bmhp);
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -7206,7 +7206,7 @@ public final class PCareDataPendaftaran extends javax.swing.JDialog {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -7237,7 +7237,7 @@ public final class PCareDataPendaftaran extends javax.swing.JDialog {
                 TerapiObat.setText(terapiobat.equals("")?"Tidak Ada Obat":terapiobat);
                 BMHP.setText(bmhp.equals("")?"Tidak Ada BHP":bmhp);
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -8439,7 +8439,7 @@ public final class PCareDataPendaftaran extends javax.swing.JDialog {
                 JOptionPane.showMessageDialog(null,nameNode.path("message").asText());
             }
         } catch (Exception e) {   
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
             if(e.toString().contains("UnknownHostException")){
                 JOptionPane.showMessageDialog(null,"Koneksi ke server PCare terputus...!");
             }else if(e.toString().contains("500")){
@@ -8507,7 +8507,7 @@ public final class PCareDataPendaftaran extends javax.swing.JDialog {
                 JOptionPane.showMessageDialog(null,nameNode.path("message").asText());
             }
         } catch (Exception e) {   
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
             if(e.toString().contains("UnknownHostException")){
                 JOptionPane.showMessageDialog(null,"Koneksi ke server PCare terputus...!");
             }else if(e.toString().contains("500")){
@@ -8575,7 +8575,7 @@ public final class PCareDataPendaftaran extends javax.swing.JDialog {
                 JOptionPane.showMessageDialog(null,nameNode.path("message").asText());
             }
         } catch (Exception e) {   
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
             if(e.toString().contains("UnknownHostException")){
                 JOptionPane.showMessageDialog(null,"Koneksi ke server PCare terputus...!");
             }else if(e.toString().contains("500")){
@@ -8643,7 +8643,7 @@ public final class PCareDataPendaftaran extends javax.swing.JDialog {
                 JOptionPane.showMessageDialog(null,nameNode.path("message").asText());
             }
         } catch (Exception e) {   
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
             if(e.toString().contains("UnknownHostException")){
                 JOptionPane.showMessageDialog(null,"Koneksi ke server PCare terputus...!");
             }else if(e.toString().contains("500")){

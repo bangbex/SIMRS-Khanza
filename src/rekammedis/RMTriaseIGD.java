@@ -2439,7 +2439,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                                         );
                                                     }
                                                 } catch (Exception e) {
-                                                    System.out.println("Notif : "+e);
+                                                    fungsi.LogManager.logError(e);
                                                 } finally{
                                                     if(rs3!=null){
                                                         rs3.close();
@@ -2460,7 +2460,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                             );
                                         }
                                     } catch (Exception e) {
-                                        System.out.println("Notif : "+e);
+                                        fungsi.LogManager.logError(e);
                                     } finally{
                                         if(rs2!=null){
                                             rs2.close();
@@ -2510,7 +2510,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                                         );
                                                     }
                                                 } catch (Exception e) {
-                                                    System.out.println("Notif : "+e);
+                                                    fungsi.LogManager.logError(e);
                                                 } finally{
                                                     if(rs3!=null){
                                                         rs3.close();
@@ -2531,7 +2531,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                             );
                                         }
                                     } catch (Exception e) {
-                                        System.out.println("Notif : "+e);
+                                        fungsi.LogManager.logError(e);
                                     } finally{
                                         if(rs2!=null){
                                             rs2.close();
@@ -2560,7 +2560,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                     );
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rs!=null){
                                     rs.close();
@@ -2624,7 +2624,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                                         );
                                                     }
                                                 } catch (Exception e) {
-                                                    System.out.println("Notif : "+e);
+                                                    fungsi.LogManager.logError(e);
                                                 } finally{
                                                     if(rs3!=null){
                                                         rs3.close();
@@ -2645,7 +2645,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                             );
                                         }
                                     } catch (Exception e) {
-                                        System.out.println("Notif : "+e);
+                                        fungsi.LogManager.logError(e);
                                     } finally{
                                         if(rs2!=null){
                                             rs2.close();
@@ -2695,7 +2695,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                                         );
                                                     }
                                                 } catch (Exception e) {
-                                                    System.out.println("Notif : "+e);
+                                                    fungsi.LogManager.logError(e);
                                                 } finally{
                                                     if(rs3!=null){
                                                         rs3.close();
@@ -2716,7 +2716,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                             );
                                         }
                                     } catch (Exception e) {
-                                        System.out.println("Notif : "+e);
+                                        fungsi.LogManager.logError(e);
                                     } finally{
                                         if(rs2!=null){
                                             rs2.close();
@@ -2766,7 +2766,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                                         );
                                                     }
                                                 } catch (Exception e) {
-                                                    System.out.println("Notif : "+e);
+                                                    fungsi.LogManager.logError(e);
                                                 } finally{
                                                     if(rs3!=null){
                                                         rs3.close();
@@ -2787,7 +2787,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                             );
                                         }
                                     } catch (Exception e) {
-                                        System.out.println("Notif : "+e);
+                                        fungsi.LogManager.logError(e);
                                     } finally{
                                         if(rs2!=null){
                                             rs2.close();
@@ -2816,7 +2816,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                     );
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rs!=null){
                                     rs.close();
@@ -3015,7 +3015,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                                     tabModeSkala1.addRow(new Object[]{true,rs3.getString("kode_skala1"),rs3.getString("pengkajian_skala1")});
                                                 }
                                             } catch (Exception e) {
-                                                System.out.println("Notif : "+e);
+                                                fungsi.LogManager.logError(e);
                                             } finally{
                                                 if(rs3!=null){
                                                     rs3.close();
@@ -3027,7 +3027,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                         }
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs2!=null){
                                         rs2.close();
@@ -3066,7 +3066,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                                     tabModeSkala2.addRow(new Object[]{true,rs3.getString("kode_skala2"),rs3.getString("pengkajian_skala2")});
                                                 }
                                             } catch (Exception e) {
-                                                System.out.println("Notif : "+e);
+                                                fungsi.LogManager.logError(e);
                                             } finally{
                                                 if(rs3!=null){
                                                     rs3.close();
@@ -3078,7 +3078,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                         }
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs2!=null){
                                         rs2.close();
@@ -3157,7 +3157,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                                     tabModeSkala3.addRow(new Object[]{true,rs3.getString("kode_skala3"),rs3.getString("pengkajian_skala3")});
                                                 }
                                             } catch (Exception e) {
-                                                System.out.println("Notif : "+e);
+                                                fungsi.LogManager.logError(e);
                                             } finally{
                                                 if(rs3!=null){
                                                     rs3.close();
@@ -3169,7 +3169,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                         }
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs2!=null){
                                         rs2.close();
@@ -3208,7 +3208,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                                     tabModeSkala4.addRow(new Object[]{true,rs3.getString("kode_skala4"),rs3.getString("pengkajian_skala4")});
                                                 }
                                             } catch (Exception e) {
-                                                System.out.println("Notif : "+e);
+                                                fungsi.LogManager.logError(e);
                                             } finally{
                                                 if(rs3!=null){
                                                     rs3.close();
@@ -3220,7 +3220,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                         }
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs2!=null){
                                         rs2.close();
@@ -3259,7 +3259,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                                     tabModeSkala5.addRow(new Object[]{true,rs3.getString("kode_skala5"),rs3.getString("pengkajian_skala5")});
                                                 }
                                             } catch (Exception e) {
-                                                System.out.println("Notif : "+e);
+                                                fungsi.LogManager.logError(e);
                                             } finally{
                                                 if(rs3!=null){
                                                     rs3.close();
@@ -3271,7 +3271,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                         }
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs2!=null){
                                         rs2.close();
@@ -3301,7 +3301,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     }
                     TNoRM1.setText("");
                     TPasien1.setText("");
@@ -3975,7 +3975,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                                 datatriase=rs3.getString("pengkajian_skala1")+", "+datatriase;
                                             }
                                         } catch (Exception e) {
-                                            System.out.println("Notif : "+e);
+                                            fungsi.LogManager.logError(e);
                                         } finally{
                                             if(rs3!=null){
                                                 rs3.close();
@@ -3992,7 +3992,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs2!=null){
                                         rs2.close();
@@ -4003,7 +4003,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                 }
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -4013,7 +4013,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     }
                       
                     try {
@@ -4096,7 +4096,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                                 datatriase=rs3.getString("pengkajian_skala2")+", "+datatriase;
                                             }
                                         } catch (Exception e) {
-                                            System.out.println("Notif : "+e);
+                                            fungsi.LogManager.logError(e);
                                         } finally{
                                             if(rs3!=null){
                                                 rs3.close();
@@ -4113,7 +4113,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs2!=null){
                                         rs2.close();
@@ -4124,7 +4124,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                 }
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -4134,7 +4134,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     }
                       
                     try {
@@ -4216,7 +4216,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                                 datatriase=rs3.getString("pengkajian_skala3")+", "+datatriase;
                                             }
                                         } catch (Exception e) {
-                                            System.out.println("Notif : "+e);
+                                            fungsi.LogManager.logError(e);
                                         } finally{
                                             if(rs3!=null){
                                                 rs3.close();
@@ -4233,7 +4233,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs2!=null){
                                         rs2.close();
@@ -4244,7 +4244,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                 }
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -4254,7 +4254,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     }
                        
                     try {
@@ -4336,7 +4336,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                                 datatriase=rs3.getString("pengkajian_skala4")+", "+datatriase;
                                             }
                                         } catch (Exception e) {
-                                            System.out.println("Notif : "+e);
+                                            fungsi.LogManager.logError(e);
                                         } finally{
                                             if(rs3!=null){
                                                 rs3.close();
@@ -4353,7 +4353,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs2!=null){
                                         rs2.close();
@@ -4364,7 +4364,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                 }
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -4374,7 +4374,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     }
                       
                     try {
@@ -4456,7 +4456,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                                 datatriase=rs3.getString("pengkajian_skala5")+", "+datatriase;
                                             }
                                         } catch (Exception e) {
-                                            System.out.println("Notif : "+e);
+                                            fungsi.LogManager.logError(e);
                                         } finally{
                                             if(rs3!=null){
                                                 rs3.close();
@@ -4473,7 +4473,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs2!=null){
                                         rs2.close();
@@ -4484,7 +4484,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                 }
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -4494,7 +4494,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     }
                         
                     try {
@@ -4748,7 +4748,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -4826,7 +4826,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                     tabModePemeriksaan.addRow(new Object[]{rs.getString(1),rs.getString(2)});
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -4852,7 +4852,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                     tabModePemeriksaan2.addRow(new Object[]{rs.getString(1),rs.getString(2)});
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -4911,7 +4911,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                         tabModeSkala1.addRow(new Object[]{false,rs.getString("kode_skala1"),rs.getString("pengkajian_skala1")});
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -4971,7 +4971,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                         tabModeSkala2.addRow(new Object[]{false,rs.getString("kode_skala2"),rs.getString("pengkajian_skala2")});
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -5031,7 +5031,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                         tabModeSkala3.addRow(new Object[]{false,rs.getString("kode_skala3"),rs.getString("pengkajian_skala3")});
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -5091,7 +5091,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                         tabModeSkala4.addRow(new Object[]{false,rs.getString("kode_skala4"),rs.getString("pengkajian_skala4")});
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -5151,7 +5151,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                         tabModeSkala5.addRow(new Object[]{false,rs.getString("kode_skala5"),rs.getString("pengkajian_skala5")});
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -5262,7 +5262,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                             );
                                         }
                                     } catch (Exception e) {
-                                        System.out.println("Notif : "+e);
+                                        fungsi.LogManager.logError(e);
                                     } finally{
                                         if(rs3!=null){
                                             rs3.close();
@@ -5280,7 +5280,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                 keputusan="#AA0000";
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -5330,7 +5330,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                             );
                                         }
                                     } catch (Exception e) {
-                                        System.out.println("Notif : "+e);
+                                        fungsi.LogManager.logError(e);
                                     } finally{
                                         if(rs3!=null){
                                             rs3.close();
@@ -5348,7 +5348,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                 keputusan="#FF0000";
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -5466,7 +5466,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                             );
                                         }
                                     } catch (Exception e) {
-                                        System.out.println("Notif : "+e);
+                                        fungsi.LogManager.logError(e);
                                     } finally{
                                         if(rs3!=null){
                                             rs3.close();
@@ -5484,7 +5484,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                 keputusan="#C8C800";
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -5534,7 +5534,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                             );
                                         }
                                     } catch (Exception e) {
-                                        System.out.println("Notif : "+e);
+                                        fungsi.LogManager.logError(e);
                                     } finally{
                                         if(rs3!=null){
                                             rs3.close();
@@ -5552,7 +5552,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                 keputusan="#00AA00";
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -5602,7 +5602,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                             );
                                         }
                                     } catch (Exception e) {
-                                        System.out.println("Notif : "+e);
+                                        fungsi.LogManager.logError(e);
                                     } finally{
                                         if(rs3!=null){
                                             rs3.close();
@@ -5620,7 +5620,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                                 keputusan="#969696";
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -5673,7 +5673,7 @@ public final class RMTriaseIGD extends javax.swing.JDialog {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } 
         }
     }

@@ -1358,7 +1358,7 @@ private void BtnPeminjamActionPerformed(java.awt.event.ActionEvent evt) {//GEN-F
             if(ex.toString().contains("java.io.FileNotFoundException")){
                 tampilAkunBayar();
             }else{
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
             }
         } finally {
             if (myObj != null) try { myObj.close(); } catch (Exception e) {}

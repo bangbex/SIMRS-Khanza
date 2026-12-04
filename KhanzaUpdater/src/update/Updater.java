@@ -26,7 +26,7 @@ public class Updater {
             propServ.loadFromXML(new FileInputStream("settingupdate/config.xml"));
             URLSERVER=propServ.getProperty("URLSERVERUPDATE");
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
         versionURL= "http://"+URLSERVER+"/version.html";
         String data = getData(versionURL);
@@ -38,7 +38,7 @@ public class Updater {
             propServ.loadFromXML(new FileInputStream("settingupdate/config.xml"));
             URLSERVER=propServ.getProperty("URLSERVERUPDATE");
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
       historyURL  = "http://"+URLSERVER+"/version.html";
         String data = getData(historyURL);

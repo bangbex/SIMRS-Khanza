@@ -449,10 +449,10 @@ public final class DlgKasirRalan extends javax.swing.JDialog {
                     DlgCatatan.setOpacity(0.77f);
                 }
             } catch (Exception e) {
-                System.out.println("Notif Tansparant : "+e);
+                fungsi.LogManager.logError(e);
             }
         } catch (Exception ex) {
-            System.out.println("Notif Load XML : "+ex);
+            fungsi.LogManager.logError(ex);
         }
         
         if(catatanpasien.getTampilkanCatatan().equals("")){
@@ -7695,7 +7695,7 @@ private void MnBillingActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
                             billing.setVisible(true);
                         }
                     }catch(Exception ex){
-                        System.out.println("Notifikasi : "+ex);
+                        fungsi.LogManager.logError(ex);
                     } finally{
                         if(rskasir!=null){
                             rskasir.close();
@@ -9770,7 +9770,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                                 billing.setVisible(true);
                             }
                         }catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         } finally{
                             if(rskasir!=null){
                                 rskasir.close();
@@ -9889,7 +9889,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                             billingparsial();
                         }
                     }catch(Exception ex){
-                        System.out.println("Notifikasi : "+ex);
+                        fungsi.LogManager.logError(ex);
                     } finally{
                         if(rskasir!=null){
                             rskasir.close();
@@ -9923,7 +9923,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                     berkas.loadURL("http://"+koneksiDB.HOSTHYBRIDWEB()+":"+koneksiDB.PORTWEB()+"/"+koneksiDB.HYBRIDWEB()+"/"+"berkasrawat/login2nonhapus.php?act=login&usere="+koneksiDB.USERHYBRIDWEB()+"&passwordte="+koneksiDB.PASHYBRIDWEB()+"&no_rawat="+TNoRw.getText());
                 }   
             } catch (Exception ex) {
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
             }
 
             berkas.setSize(internalFrame1.getWidth()-20,internalFrame1.getHeight()-20);
@@ -9950,7 +9950,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                         berkas.loadURL("http://"+koneksiDB.HOSTHYBRIDWEB()+":"+koneksiDB.PORTWEB()+"/"+koneksiDB.HYBRIDWEB()+"/"+"berkasrawat/login2nonhapus.php?act=login&usere="+koneksiDB.USERHYBRIDWEB()+"&passwordte="+koneksiDB.PASHYBRIDWEB()+"&no_rawat="+tbKasirRalan2.getValueAt(tbKasirRalan2.getSelectedRow(),10).toString());
                     }   
                 } catch (Exception ex) {
-                    System.out.println("Notifikasi : "+ex);
+                    fungsi.LogManager.logError(ex);
                 }
 
                 berkas.setSize(internalFrame1.getWidth()-20,internalFrame1.getHeight()-20);
@@ -11483,7 +11483,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                             TCari.requestFocus();
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rskasir!=null){
                             rskasir.close();
@@ -11493,7 +11493,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                         }
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 }
             }
         }
@@ -11547,7 +11547,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rskasir!=null){
                             rskasir.close();
@@ -11557,7 +11557,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                         }
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 }
             }
         }
@@ -11807,7 +11807,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                             TCari.requestFocus();
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rskasir!=null){
                             rskasir.close();
@@ -11817,7 +11817,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                         }
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 }
             }
         }
@@ -11855,7 +11855,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                             TCari.requestFocus();
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rskasir!=null){
                             rskasir.close();
@@ -11865,7 +11865,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                         }
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 }
             }
         }
@@ -11898,7 +11898,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                             TCari.requestFocus();
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rskasir!=null){
                             rskasir.close();
@@ -11908,7 +11908,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                         }
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 }
             }
         }
@@ -16499,7 +16499,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                                 });
                             }               
                         } catch(Exception e){
-                            System.out.println("Notifikasi : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                            if(rskasir!=null){
                                rskasir.close();
@@ -16509,7 +16509,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                            } 
                         }            
                     }catch(Exception e){
-                        System.out.println("Notifikasi : "+e);
+                        fungsi.LogManager.logError(e);
                     } 
                     return null;
                 }
@@ -16585,7 +16585,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                                 });
                             }                
                         } catch(Exception e){
-                            System.out.println("Notifikasi : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                            if(rskasir!=null){
                                rskasir.close();
@@ -16595,7 +16595,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                            } 
                         }            
                     }catch(Exception e){
-                        System.out.println("Notifikasi : "+e);
+                        fungsi.LogManager.logError(e);
                     } 
                     return null;
                 }
@@ -17019,7 +17019,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                                 psotomatis2.executeUpdate();
                             } catch (Exception e) {
                                 sukses=false;
-                                System.out.println("proses input data "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(psotomatis2!=null){
                                     psotomatis2.close();
@@ -17036,7 +17036,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                         }
                     }   
                 } catch (Exception e) {
-                    System.out.println("Notifikasi : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally {
                     if(rskasir!=null){
                         rskasir.close();
@@ -17075,7 +17075,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                                     psotomatis2.executeUpdate();
                                 } catch (Exception e) {
                                     sukses=false;
-                                    System.out.println("proses input data "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(psotomatis2!=null){
                                         psotomatis2.close();
@@ -17092,7 +17092,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                             }
                         }   
                     } catch (Exception e) {
-                        System.out.println("Notifikasi : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally {
                         if(rskasir!=null){
                             rskasir.close();
@@ -17136,7 +17136,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                                     psotomatis2.executeUpdate();
                                 } catch (Exception e) {
                                     sukses=false;
-                                    System.out.println("proses input data "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(psotomatis2!=null){
                                         psotomatis2.close();
@@ -17154,7 +17154,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                             }
                         }   
                     } catch (Exception e) {
-                        System.out.println("Notifikasi : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally {
                         if(rskasir!=null){
                             rskasir.close();
@@ -17231,13 +17231,14 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                 if(sukses==true){
                     Sequel.Commit();
                 }else{
+                    
                     System.out.println("Terjadi kesalahan saat pemrosesan data, transaksi tindakan otomatis dibatalkan!!");
                     Sequel.RollBack();
                 }
 
                 Sequel.AutoComitTrue();
             } catch (Exception e) {
-                System.out.println("Notifikasi : "+e);
+                fungsi.LogManager.logError(e);
             }
         }            
     }
@@ -17276,7 +17277,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                             psotomatis2.executeUpdate();
                         } catch (Exception e) {
                             sukses=false;
-                            System.out.println("proses input data "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(psotomatis2!=null){
                                 psotomatis2.close();
@@ -17293,7 +17294,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                     }
                 }   
             } catch (Exception e) {
-                System.out.println("Notifikasi : "+e);
+                fungsi.LogManager.logError(e);
             } finally {
                 if(rskasir!=null){
                     rskasir.close();
@@ -17332,7 +17333,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                                 psotomatis2.executeUpdate();
                             } catch (Exception e) {
                                 sukses=false;
-                                System.out.println("proses input data "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(psotomatis2!=null){
                                     psotomatis2.close();
@@ -17349,7 +17350,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                         }
                     }   
                 } catch (Exception e) {
-                    System.out.println("Notifikasi : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally {
                     if(rskasir!=null){
                         rskasir.close();
@@ -17393,7 +17394,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                                 psotomatis2.executeUpdate();
                             } catch (Exception e) {
                                 sukses=false;
-                                System.out.println("proses input data "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(psotomatis2!=null){
                                     psotomatis2.close();
@@ -17411,7 +17412,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
                         }
                     }   
                 } catch (Exception e) {
-                    System.out.println("Notifikasi : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally {
                     if(rskasir!=null){
                         rskasir.close();
@@ -17493,7 +17494,7 @@ private void MnDataPemberianObatActionPerformed(java.awt.event.ActionEvent evt) 
 
             Sequel.AutoComitTrue();
         } catch (Exception e) {
-            System.out.println("Notifikasi : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
     

@@ -22,7 +22,7 @@ public class ApiKemenkesSirs {
         try {              
             pass = koneksiDB.PASSSIRS();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
     }
     public String getHmac() {        
@@ -36,7 +36,7 @@ public class ApiKemenkesSirs {
             }
             Key=sb.toString();            
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
 	return Key;
     }

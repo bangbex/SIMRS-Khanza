@@ -176,7 +176,7 @@ public class DlgPenggajian extends javax.swing.JDialog {
                                     dispose();    
                                 }
                             } catch (Exception ex) {
-                                System.out.println("Notifikasi : "+ex);
+                                fungsi.LogManager.logError(ex);
                             }
                         } 
                     }

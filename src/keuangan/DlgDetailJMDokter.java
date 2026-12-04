@@ -1246,10 +1246,10 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                    //jmralan
                    if(chkRalan.isSelected()==true){
                         pspasienralan=koneksi.prepareStatement(
-                            "select rawat_jl_dr.no_rawat,reg_periksa.no_rkm_medis,reg_periksa.tgl_registrasi,pasien.nm_pasien,penjab.png_jawab,poliklinik.nm_poli "+
+                            "select rawat_jl_dr.no_rawat,reg_periksa.no_rkm_medis,rawat_jl_dr.tgl_perawatan,pasien.nm_pasien,penjab.png_jawab,poliklinik.nm_poli "+
                             "from rawat_jl_dr inner join reg_periksa on rawat_jl_dr.no_rawat=reg_periksa.no_rawat inner join pasien on reg_periksa.no_rkm_medis=pasien.no_rkm_medis "+
                             "inner join poliklinik on reg_periksa.kd_poli=poliklinik.kd_poli inner join penjab on reg_periksa.kd_pj=penjab.kd_pj "+
-                            "where rawat_jl_dr.kd_dokter=? and reg_periksa.tgl_registrasi between ? and ? and reg_periksa.kd_pj like ? group by rawat_jl_dr.no_rawat");
+                            "where rawat_jl_dr.kd_dokter=? and rawat_jl_dr.tgl_perawatan between ? and ? and reg_periksa.kd_pj like ? group by rawat_jl_dr.no_rawat");
                         try {
                             pspasienralan.setString(1,rs.getString("kd_dokter"));
                             pspasienralan.setString(2,Valid.SetTgl(Tgl1.getSelectedItem()+""));
@@ -1263,7 +1263,7 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                                     "rawat_jl_dr.biaya_rawat as total_byrdr,sum(rawat_jl_dr.tarif_tindakandr)as tarif_tindakandr,"+
                                     "sum(rawat_jl_dr.biaya_rawat) as total from rawat_jl_dr inner join jns_perawatan on jns_perawatan.kd_jenis_prw=rawat_jl_dr.kd_jenis_prw "+
                                     "inner join reg_periksa on rawat_jl_dr.no_rawat=reg_periksa.no_rawat where "+
-                                    "rawat_jl_dr.tarif_tindakandr>0 and rawat_jl_dr.kd_dokter=? and reg_periksa.tgl_registrasi between ? and ? and rawat_jl_dr.no_rawat=? "+
+                                    "rawat_jl_dr.tarif_tindakandr>0 and rawat_jl_dr.kd_dokter=? and rawat_jl_dr.tgl_perawatan between ? and ? and rawat_jl_dr.no_rawat=? "+
                                     "group by rawat_jl_dr.kd_jenis_prw order by jns_perawatan.nm_perawatan");   
                                 try {
                                     a=1;
@@ -1279,7 +1279,7 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                                         ttluangrs=ttluangrs+rstindakan.getDouble("material");
                                         ttlbhp=ttlbhp+rstindakan.getDouble("bhp");
                                         if(a==1){
-                                            tabMode.addRow(new Object[]{"",c+". "+rspasien.getString("tgl_registrasi"),rspasien.getString("no_rkm_medis")+" "+rspasien.getString("nm_pasien"),rspasien.getString("nm_poli"),rspasien.getString("png_jawab"),rstindakan.getString("nm_perawatan"),rstindakan.getDouble("total_byrdr"),rstindakan.getDouble("jml"),rstindakan.getDouble("total"),rstindakan.getDouble("bhp"),rstindakan.getDouble("tarif_tindakandr"),rstindakan.getDouble("material")}); 
+                                            tabMode.addRow(new Object[]{"",c+". "+rspasien.getString("tgl_perawatan"),rspasien.getString("no_rkm_medis")+" "+rspasien.getString("nm_pasien"),rspasien.getString("nm_poli"),rspasien.getString("png_jawab"),rstindakan.getString("nm_perawatan"),rstindakan.getDouble("total_byrdr"),rstindakan.getDouble("jml"),rstindakan.getDouble("total"),rstindakan.getDouble("bhp"),rstindakan.getDouble("tarif_tindakandr"),rstindakan.getDouble("material")}); 
                                             c++;
                                         }else{
                                             tabMode.addRow(new Object[]{"","","","","",rstindakan.getString("nm_perawatan"),rstindakan.getDouble("total_byrdr"),rstindakan.getDouble("jml"),rstindakan.getDouble("total"),rstindakan.getDouble("bhp"),rstindakan.getDouble("tarif_tindakandr"),rstindakan.getDouble("material")}); 
@@ -1309,10 +1309,10 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                         }
 
                         pspasienralandrpr=koneksi.prepareStatement(
-                            "select rawat_jl_drpr.no_rawat,reg_periksa.no_rkm_medis,reg_periksa.tgl_registrasi,pasien.nm_pasien,penjab.png_jawab,poliklinik.nm_poli "+
+                            "select rawat_jl_drpr.no_rawat,reg_periksa.no_rkm_medis,tgl_perawatan,pasien.nm_pasien,penjab.png_jawab,poliklinik.nm_poli "+
                             "from rawat_jl_drpr inner join reg_periksa on rawat_jl_drpr.no_rawat=reg_periksa.no_rawat inner join pasien on reg_periksa.no_rkm_medis=pasien.no_rkm_medis "+
                             "inner join poliklinik on reg_periksa.kd_poli=poliklinik.kd_poli inner join penjab on reg_periksa.kd_pj=penjab.kd_pj "+
-                            "where rawat_jl_drpr.kd_dokter=? and reg_periksa.tgl_registrasi between ? and ? and reg_periksa.kd_pj like ? group by rawat_jl_drpr.no_rawat");
+                            "where rawat_jl_drpr.kd_dokter=? and rawat_jl_dr.tgl_perawatan between ? and ? and reg_periksa.kd_pj like ? group by rawat_jl_drpr.no_rawat");
                         try {
                             pspasienralandrpr.setString(1,rs.getString("kd_dokter"));
                             pspasienralandrpr.setString(2,Valid.SetTgl(Tgl1.getSelectedItem()+""));
@@ -1328,7 +1328,7 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                                         "sum(rawat_jl_drpr.biaya_rawat) as total "+
                                         "from rawat_jl_drpr inner join jns_perawatan on jns_perawatan.kd_jenis_prw=rawat_jl_drpr.kd_jenis_prw "+
                                         "inner join reg_periksa on rawat_jl_drpr.no_rawat=reg_periksa.no_rawat where "+
-                                        "rawat_jl_drpr.tarif_tindakandr>0 and rawat_jl_drpr.kd_dokter=? and reg_periksa.tgl_registrasi between ? and ? and rawat_jl_drpr.no_rawat=? "+
+                                        "rawat_jl_drpr.tarif_tindakandr>0 and rawat_jl_drpr.kd_dokter=? and rawat_jl_dr.tgl_perawatan between ? and ? and rawat_jl_drpr.no_rawat=? "+
                                         "group by rawat_jl_drpr.kd_jenis_prw order by jns_perawatan.nm_perawatan");   
                                 try {
                                     pstindakanralandrpr.setString(1,rs.getString("kd_dokter"));
@@ -1343,7 +1343,7 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                                         ttluangrs=ttluangrs+rstindakan.getDouble("material");
                                         ttlbhp=ttlbhp+rstindakan.getDouble("bhp");
                                         if(a==1){
-                                            tabMode.addRow(new Object[]{"",c+". "+rspasien.getString("tgl_registrasi"),rspasien.getString("no_rkm_medis")+" "+rspasien.getString("nm_pasien"),rspasien.getString("nm_poli"),rspasien.getString("png_jawab"),rstindakan.getString("nm_perawatan"),rstindakan.getDouble("total_byrdr"),rstindakan.getDouble("jml"),rstindakan.getDouble("total"),rstindakan.getDouble("bhp"),rstindakan.getDouble("tarif_tindakandr"),rstindakan.getDouble("material")}); 
+                                            tabMode.addRow(new Object[]{"",c+". "+rspasien.getString("tgl_perawatan"),rspasien.getString("no_rkm_medis")+" "+rspasien.getString("nm_pasien"),rspasien.getString("nm_poli"),rspasien.getString("png_jawab"),rstindakan.getString("nm_perawatan"),rstindakan.getDouble("total_byrdr"),rstindakan.getDouble("jml"),rstindakan.getDouble("total"),rstindakan.getDouble("bhp"),rstindakan.getDouble("tarif_tindakandr"),rstindakan.getDouble("material")}); 
                                             c++;
                                         }else{
                                             tabMode.addRow(new Object[]{"","","","","",rspasien.getString("no_rkm_medis")+" "+rstindakan.getString("nm_perawatan"),rstindakan.getDouble("total_byrdr"),rstindakan.getDouble("jml"),rstindakan.getDouble("total"),rstindakan.getDouble("bhp"),rstindakan.getDouble("tarif_tindakandr"),rstindakan.getDouble("material")}); 
@@ -2856,10 +2856,10 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                     //jmralan
                     if(chkRalan.isSelected()==true){
                         pspasienralan=koneksi.prepareStatement(
-                            "select rawat_jl_dr.no_rawat,reg_periksa.no_rkm_medis,date_format(reg_periksa.tgl_registrasi,'%d-%m-%Y')as tgl_registrasi,pasien.nm_pasien,penjab.png_jawab,poliklinik.nm_poli "+
+                            "select rawat_jl_dr.no_rawat,reg_periksa.no_rkm_medis,date_format(rawat_jl_dr.tgl_perawatan,'%d-%m-%Y')as tgl_perawatan,pasien.nm_pasien,penjab.png_jawab,poliklinik.nm_poli "+
                             "from rawat_jl_dr inner join reg_periksa on rawat_jl_dr.no_rawat=reg_periksa.no_rawat inner join pasien on reg_periksa.no_rkm_medis=pasien.no_rkm_medis "+
                             "inner join poliklinik on reg_periksa.kd_poli=poliklinik.kd_poli inner join penjab on reg_periksa.kd_pj=penjab.kd_pj "+
-                            "where rawat_jl_dr.kd_dokter=? and reg_periksa.tgl_registrasi between ? and ? and reg_periksa.kd_pj like ? group by rawat_jl_dr.no_rawat");
+                            "where rawat_jl_dr.kd_dokter=? and rawat_jl_dr.tgl_perawatan between ? and ? and reg_periksa.kd_pj like ? group by rawat_jl_dr.no_rawat");
                         try {
                             pspasienralan.setString(1,rs.getString("kd_dokter"));
                             pspasienralan.setString(2,Valid.SetTgl(Tgl1.getSelectedItem()+""));
@@ -2873,7 +2873,7 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                                     "rawat_jl_dr.biaya_rawat as total_byrdr,sum(rawat_jl_dr.tarif_tindakandr)as tarif_tindakandr,"+
                                     "sum(rawat_jl_dr.biaya_rawat) as total from rawat_jl_dr inner join jns_perawatan on jns_perawatan.kd_jenis_prw=rawat_jl_dr.kd_jenis_prw "+
                                     "inner join reg_periksa on rawat_jl_dr.no_rawat=reg_periksa.no_rawat where "+
-                                    "rawat_jl_dr.tarif_tindakandr>0 and rawat_jl_dr.kd_dokter=? and reg_periksa.tgl_registrasi between ? and ? and rawat_jl_dr.no_rawat=? "+
+                                    "rawat_jl_dr.tarif_tindakandr>0 and rawat_jl_dr.kd_dokter=? and rawat_jl_dr.tgl_perawatan between ? and ? and rawat_jl_dr.no_rawat=? "+
                                     "group by rawat_jl_dr.kd_jenis_prw order by jns_perawatan.nm_perawatan");   
                                 try {
                                     a=1;
@@ -2892,7 +2892,7 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                                             htmlContent.append(
                                                "<tr class='isi'>").append(
                                                     "<td valign='middle' align='left'>").append(c).append("</td>").append(
-                                                    "<td valign='middle' align='left'>").append(rspasien.getString("tgl_registrasi")).append("</td>").append(
+                                                    "<td valign='middle' align='left'>").append(rspasien.getString("tgl_perawatan")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("no_rkm_medis")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("nm_pasien")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("nm_poli")).append("</td>").append(
@@ -2911,7 +2911,7 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                                             htmlContent.append(
                                                "<tr class='isi'>").append(
                                                     "<td valign='middle' align='left'></td>").append(
-                                                    "<td valign='middle' align='left'>").append(rspasien.getString("tgl_registrasi")).append("</td>").append(
+                                                    "<td valign='middle' align='left'>").append(rspasien.getString("tgl_perawatan")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("no_rkm_medis")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("nm_pasien")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("nm_poli")).append("</td>").append(
@@ -2951,10 +2951,10 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                         }
 
                         pspasienralandrpr=koneksi.prepareStatement(
-                            "select rawat_jl_drpr.no_rawat,reg_periksa.no_rkm_medis,date_format(reg_periksa.tgl_registrasi,'%d-%m-%Y')as tgl_registrasi,pasien.nm_pasien,penjab.png_jawab,poliklinik.nm_poli "+
+                            "select rawat_jl_drpr.no_rawat,reg_periksa.no_rkm_medis,date_format(rawat_jl_drpr.tgl_perawatan,'%d-%m-%Y')as tgl_registrasi,pasien.nm_pasien,penjab.png_jawab,poliklinik.nm_poli "+
                             "from rawat_jl_drpr inner join reg_periksa on rawat_jl_drpr.no_rawat=reg_periksa.no_rawat inner join pasien on reg_periksa.no_rkm_medis=pasien.no_rkm_medis "+
                             "inner join poliklinik on reg_periksa.kd_poli=poliklinik.kd_poli inner join penjab on reg_periksa.kd_pj=penjab.kd_pj "+
-                            "where rawat_jl_drpr.kd_dokter=? and reg_periksa.tgl_registrasi between ? and ? and reg_periksa.kd_pj like ? group by rawat_jl_drpr.no_rawat");
+                            "where rawat_jl_drpr.kd_dokter=? and rawat_jl_drpr.tgl_perawatan between ? and ? and reg_periksa.kd_pj like ? group by rawat_jl_drpr.no_rawat");
                         try {
                             pspasienralandrpr.setString(1,rs.getString("kd_dokter"));
                             pspasienralandrpr.setString(2,Valid.SetTgl(Tgl1.getSelectedItem()+""));
@@ -2970,7 +2970,7 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                                         "sum(rawat_jl_drpr.biaya_rawat) as total "+
                                         "from rawat_jl_drpr inner join jns_perawatan on jns_perawatan.kd_jenis_prw=rawat_jl_drpr.kd_jenis_prw "+
                                         "inner join reg_periksa on rawat_jl_drpr.no_rawat=reg_periksa.no_rawat where "+
-                                        "rawat_jl_drpr.tarif_tindakandr>0 and rawat_jl_drpr.kd_dokter=? and reg_periksa.tgl_registrasi between ? and ? and rawat_jl_drpr.no_rawat=? "+
+                                        "rawat_jl_drpr.tarif_tindakandr>0 and rawat_jl_drpr.kd_dokter=? and rawat_jl_drpr.tgl_perawatan between ? and ? and rawat_jl_drpr.no_rawat=? "+
                                         "group by rawat_jl_drpr.kd_jenis_prw order by jns_perawatan.nm_perawatan");   
                                 try {
                                     pstindakanralandrpr.setString(1,rs.getString("kd_dokter"));
@@ -2988,7 +2988,7 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                                             htmlContent.append(
                                                "<tr class='isi'>").append(
                                                     "<td valign='middle' align='left'>").append(c).append("</td>").append(
-                                                    "<td valign='middle' align='left'>").append(rspasien.getString("tgl_registrasi")).append("</td>").append(
+                                                    "<td valign='middle' align='left'>").append(rspasien.getString("tgl_perawatan")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("no_rkm_medis")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("nm_pasien")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("nm_poli")).append("</td>").append(
@@ -3007,7 +3007,7 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                                             htmlContent.append(
                                                "<tr class='isi'>").append(
                                                     "<td valign='middle' align='left'></td>").append(
-                                                    "<td valign='middle' align='left'>").append(rspasien.getString("tgl_registrasi")).append("</td>").append(
+                                                    "<td valign='middle' align='left'>").append(rspasien.getString("tgl_perawatan")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("no_rkm_medis")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("nm_pasien")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("nm_poli")).append("</td>").append(
@@ -5114,10 +5114,10 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                     //jmralan
                     if(chkRalan.isSelected()==true){
                         pspasienralan=koneksi.prepareStatement(
-                            "select rawat_jl_dr.no_rawat,reg_periksa.no_rkm_medis,date_format(reg_periksa.tgl_registrasi,'%d-%m-%Y')as tgl_registrasi,pasien.nm_pasien,penjab.png_jawab,poliklinik.nm_poli "+
+                            "select rawat_jl_dr.no_rawat,reg_periksa.no_rkm_medis,date_format(rawat_jl_dr.tgl_perawatan,'%d-%m-%Y')as tgl_registrasi,pasien.nm_pasien,penjab.png_jawab,poliklinik.nm_poli "+
                             "from rawat_jl_dr inner join reg_periksa on rawat_jl_dr.no_rawat=reg_periksa.no_rawat inner join pasien on reg_periksa.no_rkm_medis=pasien.no_rkm_medis "+
                             "inner join poliklinik on reg_periksa.kd_poli=poliklinik.kd_poli inner join penjab on reg_periksa.kd_pj=penjab.kd_pj "+
-                            "where rawat_jl_dr.kd_dokter=? and reg_periksa.tgl_registrasi between ? and ? and reg_periksa.kd_pj like ? group by rawat_jl_dr.no_rawat");
+                            "where rawat_jl_dr.kd_dokter=? and rawat_jl_dr.tgl_perawatan between ? and ? and reg_periksa.kd_pj like ? group by rawat_jl_dr.no_rawat");
                         try {
                             pspasienralan.setString(1,rs.getString("kd_dokter"));
                             pspasienralan.setString(2,Valid.SetTgl(Tgl1.getSelectedItem()+""));
@@ -5131,7 +5131,7 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                                     "rawat_jl_dr.biaya_rawat as total_byrdr,sum(rawat_jl_dr.tarif_tindakandr)as tarif_tindakandr,"+
                                     "sum(rawat_jl_dr.biaya_rawat) as total from rawat_jl_dr inner join jns_perawatan on jns_perawatan.kd_jenis_prw=rawat_jl_dr.kd_jenis_prw "+
                                     "inner join reg_periksa on rawat_jl_dr.no_rawat=reg_periksa.no_rawat where "+
-                                    "rawat_jl_dr.tarif_tindakandr>0 and rawat_jl_dr.kd_dokter=? and reg_periksa.tgl_registrasi between ? and ? and rawat_jl_dr.no_rawat=? "+
+                                    "rawat_jl_dr.tarif_tindakandr>0 and rawat_jl_dr.kd_dokter=? and rawat_jl_dr.tgl_perawatan between ? and ? and rawat_jl_dr.no_rawat=? "+
                                     "group by rawat_jl_dr.kd_jenis_prw order by jns_perawatan.nm_perawatan");   
                                 try {
                                     a=1;
@@ -5150,7 +5150,7 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                                             htmlContent.append(
                                                "<tr class='isi'>").append(
                                                     "<td valign='middle' align='left'>").append(c).append("</td>").append(
-                                                    "<td valign='middle' align='left'>").append(rspasien.getString("tgl_registrasi")).append("</td>").append(
+                                                    "<td valign='middle' align='left'>").append(rspasien.getString("tgl_perawatan")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("no_rkm_medis")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("nm_pasien")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("nm_poli")).append("</td>").append(
@@ -5169,7 +5169,7 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                                             htmlContent.append(
                                                "<tr class='isi'>").append(
                                                     "<td valign='middle' align='left'></td>").append(
-                                                    "<td valign='middle' align='left'>").append(rspasien.getString("tgl_registrasi")).append("</td>").append(
+                                                    "<td valign='middle' align='left'>").append(rspasien.getString("tgl_perawatan")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("no_rkm_medis")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("nm_pasien")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("nm_poli")).append("</td>").append(
@@ -5209,10 +5209,10 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                         }
 
                         pspasienralandrpr=koneksi.prepareStatement(
-                            "select rawat_jl_drpr.no_rawat,reg_periksa.no_rkm_medis,date_format(reg_periksa.tgl_registrasi,'%d-%m-%Y')as tgl_registrasi,pasien.nm_pasien,penjab.png_jawab,poliklinik.nm_poli "+
+                            "select rawat_jl_drpr.no_rawat,reg_periksa.no_rkm_medis,date_format(rawat_jl_drpr.tgl_perawatan,'%d-%m-%Y')as tgl_registrasi,pasien.nm_pasien,penjab.png_jawab,poliklinik.nm_poli "+
                             "from rawat_jl_drpr inner join reg_periksa on rawat_jl_drpr.no_rawat=reg_periksa.no_rawat inner join pasien on reg_periksa.no_rkm_medis=pasien.no_rkm_medis "+
                             "inner join poliklinik on reg_periksa.kd_poli=poliklinik.kd_poli inner join penjab on reg_periksa.kd_pj=penjab.kd_pj "+
-                            "where rawat_jl_drpr.kd_dokter=? and reg_periksa.tgl_registrasi between ? and ? and reg_periksa.kd_pj like ? group by rawat_jl_drpr.no_rawat");
+                            "where rawat_jl_drpr.kd_dokter=? and rawat_jl_drpr.tgl_perawatan between ? and ? and reg_periksa.kd_pj like ? group by rawat_jl_drpr.no_rawat");
                         try {
                             pspasienralandrpr.setString(1,rs.getString("kd_dokter"));
                             pspasienralandrpr.setString(2,Valid.SetTgl(Tgl1.getSelectedItem()+""));
@@ -5228,7 +5228,7 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                                         "sum(rawat_jl_drpr.biaya_rawat) as total "+
                                         "from rawat_jl_drpr inner join jns_perawatan on jns_perawatan.kd_jenis_prw=rawat_jl_drpr.kd_jenis_prw "+
                                         "inner join reg_periksa on rawat_jl_drpr.no_rawat=reg_periksa.no_rawat where "+
-                                        "rawat_jl_drpr.tarif_tindakandr>0 and rawat_jl_drpr.kd_dokter=? and reg_periksa.tgl_registrasi between ? and ? and rawat_jl_drpr.no_rawat=? "+
+                                        "rawat_jl_drpr.tarif_tindakandr>0 and rawat_jl_drpr.kd_dokter=? and rawat_jl_drpr.tgl_perawatan between ? and ? and rawat_jl_drpr.no_rawat=? "+
                                         "group by rawat_jl_drpr.kd_jenis_prw order by jns_perawatan.nm_perawatan");   
                                 try {
                                     pstindakanralandrpr.setString(1,rs.getString("kd_dokter"));
@@ -5246,7 +5246,7 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                                             htmlContent.append(
                                                "<tr class='isi'>").append(
                                                     "<td valign='middle' align='left'>").append(c).append("</td>").append(
-                                                    "<td valign='middle' align='left'>").append(rspasien.getString("tgl_registrasi")).append("</td>").append(
+                                                    "<td valign='middle' align='left'>").append(rspasien.getString("tgl_perawatan")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("no_rkm_medis")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("nm_pasien")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("nm_poli")).append("</td>").append(
@@ -5265,7 +5265,7 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                                             htmlContent.append(
                                                "<tr class='isi'>").append(
                                                     "<td valign='middle' align='left'></td>").append(
-                                                    "<td valign='middle' align='left'>").append(rspasien.getString("tgl_registrasi")).append("</td>").append(
+                                                    "<td valign='middle' align='left'>").append(rspasien.getString("tgl_perawatan")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("no_rkm_medis")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("nm_pasien")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("nm_poli")).append("</td>").append(
@@ -7379,10 +7379,10 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                     //jmralan
                     if(chkRalan.isSelected()==true){
                         pspasienralan=koneksi.prepareStatement(
-                            "select rawat_jl_dr.no_rawat,reg_periksa.no_rkm_medis,date_format(reg_periksa.tgl_registrasi,'%d-%m-%Y')as tgl_registrasi,pasien.nm_pasien,penjab.png_jawab,poliklinik.nm_poli "+
+                            "select rawat_jl_dr.no_rawat,reg_periksa.no_rkm_medis,date_format(rawat_jl_dr.tgl_perawatan,'%d-%m-%Y')as tgl_perawatan,pasien.nm_pasien,penjab.png_jawab,poliklinik.nm_poli "+
                             "from rawat_jl_dr inner join reg_periksa on rawat_jl_dr.no_rawat=reg_periksa.no_rawat inner join pasien on reg_periksa.no_rkm_medis=pasien.no_rkm_medis "+
                             "inner join poliklinik on reg_periksa.kd_poli=poliklinik.kd_poli inner join penjab on reg_periksa.kd_pj=penjab.kd_pj "+
-                            "where rawat_jl_dr.kd_dokter=? and reg_periksa.tgl_registrasi between ? and ? and reg_periksa.kd_pj like ? group by rawat_jl_dr.no_rawat");
+                            "where rawat_jl_dr.kd_dokter=? and rawat_jl_dr.tgl_perawatan between ? and ? and reg_periksa.kd_pj like ? group by rawat_jl_dr.no_rawat");
                         try {
                             pspasienralan.setString(1,rs.getString("kd_dokter"));
                             pspasienralan.setString(2,Valid.SetTgl(Tgl1.getSelectedItem()+""));
@@ -7396,7 +7396,7 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                                     "rawat_jl_dr.biaya_rawat as total_byrdr,sum(rawat_jl_dr.tarif_tindakandr)as tarif_tindakandr,"+
                                     "sum(rawat_jl_dr.biaya_rawat) as total from rawat_jl_dr inner join jns_perawatan on jns_perawatan.kd_jenis_prw=rawat_jl_dr.kd_jenis_prw "+
                                     "inner join reg_periksa on rawat_jl_dr.no_rawat=reg_periksa.no_rawat where "+
-                                    "rawat_jl_dr.tarif_tindakandr>0 and rawat_jl_dr.kd_dokter=? and reg_periksa.tgl_registrasi between ? and ? and rawat_jl_dr.no_rawat=? "+
+                                    "rawat_jl_dr.tarif_tindakandr>0 and rawat_jl_dr.kd_dokter=? and rawat_jl_dr.tgl_perawatan between ? and ? and rawat_jl_dr.no_rawat=? "+
                                     "group by rawat_jl_dr.kd_jenis_prw order by jns_perawatan.nm_perawatan");   
                                 try {
                                     a=1;
@@ -7415,7 +7415,7 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                                             htmlContent.append(
                                                "<tr class='isi'>").append(
                                                     "<td valign='middle' align='left'>").append(c).append("</td>").append(
-                                                    "<td valign='middle' align='left'>").append(rspasien.getString("tgl_registrasi")).append("</td>").append(
+                                                    "<td valign='middle' align='left'>").append(rspasien.getString("tgl_perawatan")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("no_rkm_medis")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("nm_pasien")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("nm_poli")).append("</td>").append(
@@ -7430,7 +7430,7 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                                             htmlContent.append(
                                                "<tr class='isi'>").append(
                                                     "<td valign='middle' align='left'></td>").append(
-                                                    "<td valign='middle' align='left'>").append(rspasien.getString("tgl_registrasi")).append("</td>").append(
+                                                    "<td valign='middle' align='left'>").append(rspasien.getString("tgl_perawatan")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("no_rkm_medis")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("nm_pasien")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("nm_poli")).append("</td>").append(
@@ -7466,10 +7466,10 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                         }
 
                         pspasienralandrpr=koneksi.prepareStatement(
-                            "select rawat_jl_drpr.no_rawat,reg_periksa.no_rkm_medis,date_format(reg_periksa.tgl_registrasi,'%d-%m-%Y')as tgl_registrasi,pasien.nm_pasien,penjab.png_jawab,poliklinik.nm_poli "+
+                            "select rawat_jl_drpr.no_rawat,reg_periksa.no_rkm_medis,date_format(rawat_jl_drpr.tgl_perawatan,'%d-%m-%Y')as tgl_perawatan,pasien.nm_pasien,penjab.png_jawab,poliklinik.nm_poli "+
                             "from rawat_jl_drpr inner join reg_periksa on rawat_jl_drpr.no_rawat=reg_periksa.no_rawat inner join pasien on reg_periksa.no_rkm_medis=pasien.no_rkm_medis "+
                             "inner join poliklinik on reg_periksa.kd_poli=poliklinik.kd_poli inner join penjab on reg_periksa.kd_pj=penjab.kd_pj "+
-                            "where rawat_jl_drpr.kd_dokter=? and reg_periksa.tgl_registrasi between ? and ? and reg_periksa.kd_pj like ? group by rawat_jl_drpr.no_rawat");
+                            "where rawat_jl_drpr.kd_dokter=? and rawat_jl_drpr.tgl_perawatan between ? and ? and reg_periksa.kd_pj like ? group by rawat_jl_drpr.no_rawat");
                         try {
                             pspasienralandrpr.setString(1,rs.getString("kd_dokter"));
                             pspasienralandrpr.setString(2,Valid.SetTgl(Tgl1.getSelectedItem()+""));
@@ -7485,7 +7485,7 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                                         "sum(rawat_jl_drpr.biaya_rawat) as total "+
                                         "from rawat_jl_drpr inner join jns_perawatan on jns_perawatan.kd_jenis_prw=rawat_jl_drpr.kd_jenis_prw "+
                                         "inner join reg_periksa on rawat_jl_drpr.no_rawat=reg_periksa.no_rawat where "+
-                                        "rawat_jl_drpr.tarif_tindakandr>0 and rawat_jl_drpr.kd_dokter=? and reg_periksa.tgl_registrasi between ? and ? and rawat_jl_drpr.no_rawat=? "+
+                                        "rawat_jl_drpr.tarif_tindakandr>0 and rawat_jl_drpr.kd_dokter=? and rawat_jl_drpr.tgl_perawatan between ? and ? and rawat_jl_drpr.no_rawat=? "+
                                         "group by rawat_jl_drpr.kd_jenis_prw order by jns_perawatan.nm_perawatan");   
                                 try {
                                     pstindakanralandrpr.setString(1,rs.getString("kd_dokter"));
@@ -7503,7 +7503,7 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                                             htmlContent.append(
                                                "<tr class='isi'>").append(
                                                     "<td valign='middle' align='left'>").append(c).append("</td>").append(
-                                                    "<td valign='middle' align='left'>").append(rspasien.getString("tgl_registrasi")).append("</td>").append(
+                                                    "<td valign='middle' align='left'>").append(rspasien.getString("tgl_perawatan")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("no_rkm_medis")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("nm_pasien")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("nm_poli")).append("</td>").append(
@@ -7518,7 +7518,7 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                                             htmlContent.append(
                                                "<tr class='isi'>").append(
                                                     "<td valign='middle' align='left'></td>").append(
-                                                    "<td valign='middle' align='left'>").append(rspasien.getString("tgl_registrasi")).append("</td>").append(
+                                                    "<td valign='middle' align='left'>").append(rspasien.getString("tgl_perawatan")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("no_rkm_medis")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("nm_pasien")).append("</td>").append(
                                                     "<td valign='middle' align='left'>").append(rspasien.getString("nm_poli")).append("</td>").append(

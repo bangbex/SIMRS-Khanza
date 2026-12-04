@@ -450,7 +450,7 @@ public class GrafikPenerimaanObatPerbulan extends javax.swing.JDialog {
                     tbBangsal.setValueAt(Math.round((Double.parseDouble(tbBangsal.getValueAt(i,3).toString())/total)*100)+" %",i,2);
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();

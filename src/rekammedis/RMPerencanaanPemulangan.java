@@ -1681,7 +1681,7 @@ public final class RMPerencanaanPemulangan extends javax.swing.JDialog {
                             break; 
                     }           
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -2232,7 +2232,7 @@ public final class RMPerencanaanPemulangan extends javax.swing.JDialog {
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -2353,7 +2353,7 @@ public final class RMPerencanaanPemulangan extends javax.swing.JDialog {
                     MasukDirawat.setText(rs.getString("tgl_registrasi")+" "+rs.getString("jam_reg"));
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -2363,7 +2363,7 @@ public final class RMPerencanaanPemulangan extends javax.swing.JDialog {
                 }
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
  
@@ -2467,7 +2467,7 @@ public final class RMPerencanaanPemulangan extends javax.swing.JDialog {
                     }
                 } catch (Exception e) {
                     lokasifile="";
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -2477,7 +2477,7 @@ public final class RMPerencanaanPemulangan extends javax.swing.JDialog {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             }
         }
     }

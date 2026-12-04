@@ -3603,7 +3603,7 @@ private void MnPeriksaLabActionPerformed(java.awt.event.ActionEvent evt) {//GEN-
                         });
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rscarilab!=null){
                         rscarilab.close();
@@ -3627,7 +3627,7 @@ private void MnPeriksaLabActionPerformed(java.awt.event.ActionEvent evt) {//GEN-
                         });
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rscarilab!=null){
                         rscarilab.close();
@@ -3651,7 +3651,7 @@ private void MnPeriksaLabActionPerformed(java.awt.event.ActionEvent evt) {//GEN-
                         });
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rscarilab!=null){
                         rscarilab.close();
@@ -3676,7 +3676,7 @@ private void MnPeriksaLabActionPerformed(java.awt.event.ActionEvent evt) {//GEN-
                         });
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rscariradiologi!=null){
                         rscariradiologi.close();
@@ -3700,7 +3700,7 @@ private void MnPeriksaLabActionPerformed(java.awt.event.ActionEvent evt) {//GEN-
                         });
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rscariobat!=null){
                         rscariobat.close();
@@ -3710,7 +3710,7 @@ private void MnPeriksaLabActionPerformed(java.awt.event.ActionEvent evt) {//GEN-
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             }
         }
     }//GEN-LAST:event_TabRawatMouseClicked
@@ -4185,7 +4185,7 @@ private void MnPeriksaLabActionPerformed(java.awt.event.ActionEvent evt) {//GEN-
                         }
                     }
                 } catch (SQLException ex) {
-                   System.out.println("Notifikasi : "+ex);
+                   fungsi.LogManager.logError(ex);
                 }
              }
              if(chkPotongan.isSelected()==true){                          
@@ -4216,7 +4216,7 @@ private void MnPeriksaLabActionPerformed(java.awt.event.ActionEvent evt) {//GEN-
                         } 
                     }
                 } catch (Exception ex) {
-                   System.out.println("Notifikasi : "+ex);
+                   fungsi.LogManager.logError(ex);
                 }
              }  
              TCari.setText("");
@@ -4319,7 +4319,7 @@ private void MnPeriksaLabActionPerformed(java.awt.event.ActionEvent evt) {//GEN-
                     }
                 }
             } catch (SQLException ex) {
-               System.out.println("Notifikasi : "+ex);
+               fungsi.LogManager.logError(ex);
             }
         }
         if(chkPotongan.isSelected()==true){                          
@@ -4350,7 +4350,7 @@ private void MnPeriksaLabActionPerformed(java.awt.event.ActionEvent evt) {//GEN-
                     } 
                 }
             } catch (SQLException ex) {
-               System.out.println("Notifikasi : "+ex);
+               fungsi.LogManager.logError(ex);
             }
         }  
          
@@ -5095,7 +5095,7 @@ private void MnPeriksaLabActionPerformed(java.awt.event.ActionEvent evt) {//GEN-
                  }
                     
              }catch (Exception ex) {
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
              }
     }
     
@@ -5533,7 +5533,7 @@ private void MnPeriksaLabActionPerformed(java.awt.event.ActionEvent evt) {//GEN-
              }
              myObj.close();
          }catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
          }finally {
             if (myObj != null) try { myObj.close(); } catch (Exception e) {}
             response = null;
@@ -5610,7 +5610,7 @@ private void MnPeriksaLabActionPerformed(java.awt.event.ActionEvent evt) {//GEN-
              }
 
          }catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
          }
     }
     
@@ -5784,7 +5784,7 @@ private void MnPeriksaLabActionPerformed(java.awt.event.ActionEvent evt) {//GEN-
              }
 
          }catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
          }
     }
     
@@ -6190,7 +6190,7 @@ private void MnPeriksaLabActionPerformed(java.awt.event.ActionEvent evt) {//GEN-
                     }
                 }
             }catch (Exception ex) {
-                System.out.println("Notifikasi : "+ex);            
+                fungsi.LogManager.logError(ex);            
                 JOptionPane.showMessageDialog(null,"Maaf, gagal menyimpan data. Data yang sama dimasukkan sebelumnya...!");
             }
         }

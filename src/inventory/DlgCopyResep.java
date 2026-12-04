@@ -580,7 +580,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                     }
                 }                
             } catch(Exception ex){
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
             } finally{
                 if(rs!=null){
                     rs.close();

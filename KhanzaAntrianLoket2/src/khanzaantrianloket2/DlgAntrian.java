@@ -282,7 +282,7 @@ public class DlgAntrian extends javax.swing.JDialog{
                 pshapus.setString(1,Loket.getText());
                 pshapus.executeUpdate();
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(pshapus!=null){
                     pshapus.close();
@@ -295,7 +295,7 @@ public class DlgAntrian extends javax.swing.JDialog{
                 pssimpan.setString(2,Antrian.getText());
                 pssimpan.executeUpdate();
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(pssimpan!=null){
                     pssimpan.close();
@@ -315,7 +315,7 @@ public class DlgAntrian extends javax.swing.JDialog{
             try {
                 pshapus.executeUpdate();
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(pshapus!=null){
                     pshapus.close();
@@ -344,7 +344,7 @@ public class DlgAntrian extends javax.swing.JDialog{
                 pshapus.setString(1,Loket.getText());
                 pshapus.executeUpdate();
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(pshapus!=null){
                     pshapus.close();
@@ -363,7 +363,7 @@ public class DlgAntrian extends javax.swing.JDialog{
                     pshapus.setString(1,Loket.getText());
                     pshapus.executeUpdate();
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(pshapus!=null){
                         pshapus.close();
@@ -376,7 +376,7 @@ public class DlgAntrian extends javax.swing.JDialog{
                     pssimpan.setString(2,saatini);
                     pssimpan.executeUpdate();
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(pssimpan!=null){
                         pssimpan.close();

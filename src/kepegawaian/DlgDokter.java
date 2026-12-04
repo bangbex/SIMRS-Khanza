@@ -909,7 +909,7 @@ public class DlgDokter extends javax.swing.JDialog {
             runBackground(() ->tampil());
             emptTeks();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         } 
 }//GEN-LAST:event_BtnHapusActionPerformed
 

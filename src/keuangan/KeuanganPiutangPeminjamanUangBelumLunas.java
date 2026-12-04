@@ -998,7 +998,7 @@ private void MnDetailPiutangActionPerformed(java.awt.event.ActionEvent evt) {//G
             if(ex.toString().contains("java.io.FileNotFoundException")){
                 tampilAkunBayar();
             }else{
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
             }
         } finally {
             if (myObj != null) try { myObj.close(); } catch (Exception e) {}

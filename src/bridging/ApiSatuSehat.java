@@ -44,7 +44,7 @@ public class ApiSatuSehat {
             clientid = koneksiDB.CLIENTIDSATUSEHAT();
             urlauth = koneksiDB.URLAUTHSATUSEHAT();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
     }
 
@@ -56,7 +56,7 @@ public class ApiSatuSehat {
             root = mapper.readTree(getRest().exchange(urlauth+"/accesstoken?grant_type=client_credentials", HttpMethod.POST, requestEntity, String.class).getBody());
             token=root.path("access_token").asText();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
         return token;
     }

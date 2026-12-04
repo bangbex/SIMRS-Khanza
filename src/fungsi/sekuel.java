@@ -1322,7 +1322,7 @@ public final class sekuel {
         try {
             connect.rollback();
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
             JOptionPane.showMessageDialog(null,"Gagal melakukan rollback..!");
         }
     }
@@ -2105,7 +2105,7 @@ public final class sekuel {
             }
             myObj.close();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }finally {
             if (myObj != null) try { myObj.close(); } catch (Exception e) {}
             response = null;
@@ -2137,7 +2137,7 @@ public final class sekuel {
             }
             myObj.close();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }finally {
             if (myObj != null) try { myObj.close(); } catch (Exception e) {}
             response = null;
@@ -2169,7 +2169,7 @@ public final class sekuel {
             }
             myObj.close();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }finally {
             if (myObj != null) try { myObj.close(); } catch (Exception e) {}
             response = null;
@@ -2201,7 +2201,7 @@ public final class sekuel {
             }
             myObj.close();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }finally {
             if (myObj != null) try { myObj.close(); } catch (Exception e) {}
             response = null;
@@ -2233,7 +2233,7 @@ public final class sekuel {
             }
             myObj.close();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }finally {
             if (myObj != null) try { myObj.close(); } catch (Exception e) {}
             response = null;
@@ -2265,7 +2265,7 @@ public final class sekuel {
             }
             myObj.close();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }finally {
             if (myObj != null) try { myObj.close(); } catch (Exception e) {}
             response = null;
@@ -2297,7 +2297,7 @@ public final class sekuel {
             }
             myObj.close();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }finally {
             if (myObj != null) try { myObj.close(); } catch (Exception e) {}
             response = null;
@@ -2329,7 +2329,7 @@ public final class sekuel {
             }
             myObj.close();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }finally {
             if (myObj != null) try { myObj.close(); } catch (Exception e) {}
             response = null;
@@ -2361,7 +2361,7 @@ public final class sekuel {
             }
             myObj.close();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }finally {
             if (myObj != null) try { myObj.close(); } catch (Exception e) {}
             response = null;
@@ -2393,7 +2393,7 @@ public final class sekuel {
             }
             myObj.close();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }finally {
             if (myObj != null) try { myObj.close(); } catch (Exception e) {}
             response = null;

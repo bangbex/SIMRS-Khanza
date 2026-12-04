@@ -1717,7 +1717,7 @@ public final class SuratPernyataanMemilihDPJP extends javax.swing.JDialog {
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1796,7 +1796,7 @@ public final class SuratPernyataanMemilihDPJP extends javax.swing.JDialog {
                     JKPembuatPernyataan.setSelectedItem(rs.getString("jk"));
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1806,7 +1806,7 @@ public final class SuratPernyataanMemilihDPJP extends javax.swing.JDialog {
                 }
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
  
@@ -1926,7 +1926,7 @@ public final class SuratPernyataanMemilihDPJP extends javax.swing.JDialog {
                     }
                 } catch (Exception e) {
                     lokasifile="";
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -1936,7 +1936,7 @@ public final class SuratPernyataanMemilihDPJP extends javax.swing.JDialog {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             }
 
             lokasifile2="";
@@ -1956,7 +1956,7 @@ public final class SuratPernyataanMemilihDPJP extends javax.swing.JDialog {
                     }
                 } catch (Exception e) {
                     lokasifile2="";
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -1966,7 +1966,7 @@ public final class SuratPernyataanMemilihDPJP extends javax.swing.JDialog {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             }
             
             if(TabData.getSelectedIndex()==0){

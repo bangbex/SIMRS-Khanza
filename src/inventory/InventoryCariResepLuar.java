@@ -992,7 +992,7 @@ public final class InventoryCariResepLuar extends javax.swing.JDialog {
                             this.setCursor(Cursor.getDefaultCursor());
                         }          
                     } catch(Exception ex){
-                        System.out.println("Notifikasi : "+ex);
+                        fungsi.LogManager.logError(ex);
                     } finally{
                         if(rs!=null){
                             rs.close();
@@ -1203,7 +1203,7 @@ public final class InventoryCariResepLuar extends javax.swing.JDialog {
                 rs.last();
                 LCount.setText(""+rs.getRow());
             } catch(Exception ex){
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1232,7 +1232,7 @@ public final class InventoryCariResepLuar extends javax.swing.JDialog {
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs2!=null){
                     rs2.close();
@@ -1242,7 +1242,7 @@ public final class InventoryCariResepLuar extends javax.swing.JDialog {
                 }
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         } 
     }
     
@@ -1260,7 +1260,7 @@ public final class InventoryCariResepLuar extends javax.swing.JDialog {
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs2!=null){
                     rs2.close();
@@ -1270,7 +1270,7 @@ public final class InventoryCariResepLuar extends javax.swing.JDialog {
                 }
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
 

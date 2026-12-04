@@ -530,7 +530,7 @@ public class DlgCacatFisik extends javax.swing.JDialog {
                     tabMode.addRow(new Object[]{rs.getString(1),rs.getString(2)});
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();

@@ -197,9 +197,9 @@ public class DlgBerkasRawat extends javax.swing.JDialog {
                                         Valid.panggilUrl2(dir+"/merge.pdf");
                                         setCursor(Cursor.getDefaultCursor());
                                     } catch (SQLException e) {
-                                        System.out.println("Notif : "+e);
+                                        fungsi.LogManager.logError(e);
                                     } catch (IOException e) {
-                                        System.out.println("Notif : "+e);
+                                        fungsi.LogManager.logError(e);
                                         JOptionPane.showMessageDialog(null,"Gagal menggabungkan file, cek kembali file apakah sudah dalam bentuk PDF.\nAtau cek kembali hak akses file di server dokumen..!!");
                                     } finally{
                                         if(rs!=null){
@@ -211,7 +211,7 @@ public class DlgBerkasRawat extends javax.swing.JDialog {
                                     }                                    
                                 }
                             } catch (Exception ex) {
-                                System.out.println("Notifikasi : "+ex);
+                                fungsi.LogManager.logError(ex);
                             }
                         } 
                     }

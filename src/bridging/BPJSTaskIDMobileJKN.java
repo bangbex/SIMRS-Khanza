@@ -449,14 +449,14 @@ public final class BPJSTaskIDMobileJKN extends javax.swing.JDialog {
                             System.out.println("Notif : "+nameNode.path("message").asText());               
                         }   
                     } catch (Exception ex) {
-                        System.out.println("Notifikasi : "+ex);
+                        fungsi.LogManager.logError(ex);
                         if(ex.toString().contains("UnknownHostException")){
                             JOptionPane.showMessageDialog(rootPane,"Koneksi ke server BPJS terputus...!");
                         }
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -532,14 +532,14 @@ public final class BPJSTaskIDMobileJKN extends javax.swing.JDialog {
                             System.out.println("Notif : "+nameNode.path("message").asText());                  
                         }   
                     } catch (Exception ex) {
-                        System.out.println("Notifikasi : "+ex);
+                        fungsi.LogManager.logError(ex);
                         if(ex.toString().contains("UnknownHostException")){
                             JOptionPane.showMessageDialog(rootPane,"Koneksi ke server BPJS terputus...!");
                         }
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();

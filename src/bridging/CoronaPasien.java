@@ -1448,7 +1448,7 @@ public class CoronaPasien extends javax.swing.JDialog {
                     }
                 } 
             } catch (Exception ex) {
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
                 if(ex.toString().contains("UnknownHostException")){
                     JOptionPane.showMessageDialog(rootPane,"Koneksi ke server Kemenkes terputus....!");
                 }else if(ex.toString().contains("404")){
@@ -1728,7 +1728,7 @@ private void ChkInputActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                         }
                     } 
                 } catch (Exception ex) {
-                    System.out.println("Notifikasi : "+ex);
+                    fungsi.LogManager.logError(ex);
                     if(ex.toString().contains("UnknownHostException")){
                         JOptionPane.showMessageDialog(rootPane,"Koneksi ke server Kemenkes terputus....!");
                     }else if(ex.toString().contains("404")){
@@ -2055,7 +2055,7 @@ private void ChkInputActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();

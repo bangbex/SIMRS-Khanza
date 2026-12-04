@@ -1443,7 +1443,7 @@ private void btnPetugasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FI
             if(ex.toString().contains("java.io.FileNotFoundException")){
                 tampilAkun();
             }else{
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
             }
         }
     } 

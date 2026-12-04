@@ -36,7 +36,7 @@ public class riwayatobat {
                     stokakhir=stokawal+masuk-keluar;
                 }
             } catch (Exception e) {
-                System.out.println("Notif Stok : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rsawal!=null){
                     rsawal.close();
@@ -78,14 +78,14 @@ public class riwayatobat {
                     ps.executeUpdate();
                 }                    
             } catch (Exception e) {
-                System.out.println("Notifikasi : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(ps!=null){
                     ps.close();
                 }
             }          
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);  
+            fungsi.LogManager.logError(ex);  
         }            
    }
 }

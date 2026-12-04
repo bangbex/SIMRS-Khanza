@@ -2879,7 +2879,7 @@ public final class RMPenilaianAwalMedisHemodialisa extends javax.swing.JDialog {
             try {
                 getData();
             } catch (java.lang.NullPointerException e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             }
             if((evt.getClickCount()==2)&&(tbObat.getSelectedColumn()==0)){
                 TabRawat.setSelectedIndex(0);
@@ -3769,7 +3769,7 @@ public final class RMPenilaianAwalMedisHemodialisa extends javax.swing.JDialog {
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -4017,7 +4017,7 @@ public final class RMPenilaianAwalMedisHemodialisa extends javax.swing.JDialog {
                     TanggalRegistrasi.setText(rs.getString("tgl_registrasi")+" "+rs.getString("jam_reg"));
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -4027,7 +4027,7 @@ public final class RMPenilaianAwalMedisHemodialisa extends javax.swing.JDialog {
                 }
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
  

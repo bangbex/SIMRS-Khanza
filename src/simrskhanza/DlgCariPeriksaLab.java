@@ -161,6 +161,8 @@ public class DlgCariPeriksaLab extends javax.swing.JDialog {
         Document doc = kit.createDefaultDocument();
         LoadHTML1.setDocument(doc);
         LoadHTML1.setEditable(false);
+        
+        TabRawatMouseClicked(null);
      
     }
 
@@ -1398,7 +1400,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                     bw.close();                         
                     Desktop.getDesktop().browse(f.toURI());
                 } catch (Exception e) {
-                    System.out.println("Notifikasi : "+e);
+                    fungsi.LogManager.logError(e);
                 }
                 this.setCursor(Cursor.getDefaultCursor());
                 break;
@@ -1520,7 +1522,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                                     }     
                                     if(Sequel.menyimpantf("tampjurnal","'"+akuntindakanlaborat.getLaborat_Ranap()+"','Pendapatan Laborat Rawat Inap','"+ttlpendapatan+"','0'","debet=debet+'"+(ttlpendapatan)+"'","kd_rek='"+akuntindakanlaborat.getLaborat_Ranap()+"'")==false){
                                         sukses=false;
-                                    }                              
+                                    } 
                                 }
                                 if(ttljmdokter>0){
                                     if(Sequel.menyimpantf("tampjurnal","'"+akuntindakanlaborat.getBeban_Jasa_Medik_Dokter_Laborat_Ranap()+"','Beban Jasa Medik Dokter Laborat Ranap','0','"+ttljmdokter+"'","kredit=kredit+'"+(ttljmdokter)+"'","kd_rek='"+akuntindakanlaborat.getBeban_Jasa_Medik_Dokter_Laborat_Ranap()+"'")==false){
@@ -1586,10 +1588,10 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                                 if(ttlpendapatan>0){
                                     if(Sequel.menyimpantf("tampjurnal","'"+akuntindakanlaborat.getSuspen_Piutang_Laborat_Ralan()+"','Suspen Piutang Laborat Ralan','0','"+ttlpendapatan+"'","kredit=kredit+'"+(ttlpendapatan)+"'","kd_rek='"+akuntindakanlaborat.getSuspen_Piutang_Laborat_Ralan()+"'")==false){
                                         sukses=false;
-                                    }     
+                                    }    
                                     if(Sequel.menyimpantf("tampjurnal","'"+akuntindakanlaborat.getLaborat_Ralan()+"','Pendapatan Laborat Rawat Jalan','"+ttlpendapatan+"','0'","debet=debet+'"+(ttlpendapatan)+"'","kd_rek='"+akuntindakanlaborat.getLaborat_Ralan()+"'")==false){
                                         sukses=false;
-                                    }                              
+                                    }   
                                 }
                                 if(ttljmdokter>0){
                                     if(Sequel.menyimpantf("tampjurnal","'"+akuntindakanlaborat.getBeban_Jasa_Medik_Dokter_Laborat_Ralan()+"','Beban Jasa Medik Dokter Laborat Ralan','0','"+ttljmdokter+"'","kredit=kredit+'"+(ttljmdokter)+"'","kd_rek='"+akuntindakanlaborat.getBeban_Jasa_Medik_Dokter_Laborat_Ralan()+"'")==false){
@@ -1662,7 +1664,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                         }
                         Sequel.AutoComitTrue();
                     }catch(Exception e){
-                        System.out.println("Notifikasi : "+e);
+                        fungsi.LogManager.logError(e);
                         JOptionPane.showMessageDialog(null,"Maaf, Silahkan anda pilih terlebih dulu data yang mau anda hapus...\n Klik data pada table untuk memilih data...!!!!");
                     }  
                 }              
@@ -1784,7 +1786,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif ps3 : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs3!=null){
                                         rs3.close();
@@ -1795,7 +1797,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 }
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif ps2 : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -1829,7 +1831,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 Valid.MyReport("rptPeriksaLab.jasper","report","::[ Pemeriksaan Laboratorium ]::",param);   
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rspermintaan!=null){
                                 rspermintaan.close();
@@ -1840,7 +1842,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                         }
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif ps4 : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -1850,7 +1852,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     }
                 }
             } catch (SQLException ex) {
-                System.out.println(ex);
+                fungsi.LogManager.logError(ex);
             }            
         }
         this.setCursor(Cursor.getDefaultCursor());
@@ -1913,7 +1915,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif ps3 : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs3!=null){
                                         rs3.close();
@@ -1924,7 +1926,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 }                                
                             }   
                         } catch (Exception e) {
-                            System.out.println("Notif ps2 : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -1942,7 +1944,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 +"&usere="+koneksiDB.USERHYBRIDWEB()+"&passwordte="+koneksiDB.PASHYBRIDWEB());
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif ps4 : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -1953,7 +1955,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                 }  
                 
             } catch (Exception ex) {
-                System.out.println(ex);
+                fungsi.LogManager.logError(ex);
             }            
         }
         this.setCursor(Cursor.getDefaultCursor());
@@ -2067,7 +2069,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif ps3 : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs3!=null){
                                         rs3.close();
@@ -2078,7 +2080,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 }
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif ps2 : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -2112,7 +2114,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 Valid.MyReport("rptPeriksaLab2.jasper","report","::[ Pemeriksaan Laboratorium ]::",param);  
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rspermintaan!=null){
                                 rspermintaan.close();
@@ -2123,7 +2125,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                         }   
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif ps4 : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -2133,7 +2135,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     }
                 }
             } catch (SQLException ex) {
-                System.out.println(ex);
+                fungsi.LogManager.logError(ex);
             }            
         }
         this.setCursor(Cursor.getDefaultCursor());
@@ -2222,7 +2224,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif ps3 : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs3!=null){
                                         rs3.close();
@@ -2233,7 +2235,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 }
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif ps2 : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -2267,7 +2269,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 Valid.MyReport("rptPeriksaLab3.jasper","report","::[ Pemeriksaan Laboratorium ]::",param);   
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rspermintaan!=null){
                                 rspermintaan.close();
@@ -2278,7 +2280,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                         }
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif ps4 : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -2288,7 +2290,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     }
                 }
             } catch (SQLException ex) {
-                System.out.println(ex);
+                fungsi.LogManager.logError(ex);
             }            
         }
         this.setCursor(Cursor.getDefaultCursor());
@@ -2379,7 +2381,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif ps3 : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs3!=null){
                                         rs3.close();
@@ -2390,7 +2392,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 }
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif ps2 : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -2424,7 +2426,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 Valid.MyReport("rptPeriksaLab4.jasper","report","::[ Pemeriksaan Laboratorium ]::",param);
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rspermintaan!=null){
                                 rspermintaan.close();
@@ -2435,7 +2437,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                         }
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif ps4 : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -2445,7 +2447,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     }
                 }
             } catch (SQLException ex) {
-                System.out.println(ex);
+                fungsi.LogManager.logError(ex);
             }            
         }
         this.setCursor(Cursor.getDefaultCursor());
@@ -2536,7 +2538,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif ps3 : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs3!=null){
                                         rs3.close();
@@ -2547,7 +2549,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 }
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif ps2 : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -2582,7 +2584,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 Valid.MyReport("rptPeriksaLab5.jasper","report","::[ Pemeriksaan Laboratorium ]::",param);   
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rspermintaan!=null){
                                 rspermintaan.close();
@@ -2593,7 +2595,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                         }
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif ps4 : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -2603,7 +2605,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     }
                 }
             } catch (SQLException ex) {
-                System.out.println(ex);
+                fungsi.LogManager.logError(ex);
             }            
         }
         this.setCursor(Cursor.getDefaultCursor());
@@ -2693,7 +2695,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif ps3 : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs3!=null){
                                         rs3.close();
@@ -2704,7 +2706,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 }
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif ps2 : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -2738,7 +2740,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 Valid.MyReport("rptPeriksaLab6.jasper","report","::[ Pemeriksaan Laboratorium ]::",param);   
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rspermintaan!=null){
                                 rspermintaan.close();
@@ -2749,7 +2751,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                         }
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif ps4 : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -2759,7 +2761,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     }
                 }                    
             } catch (SQLException ex) {
-                System.out.println(ex);
+                fungsi.LogManager.logError(ex);
             }            
         }
         this.setCursor(Cursor.getDefaultCursor());
@@ -2853,7 +2855,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif ps3 : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs3!=null){
                                         rs3.close();
@@ -2864,7 +2866,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 }
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif ps2 : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -2899,7 +2901,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 Valid.MyReport("rptPeriksaLab7.jasper","report","::[ Pemeriksaan Laboratorium ]::",param);   
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rspermintaan!=null){
                                 rspermintaan.close();
@@ -2911,7 +2913,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
 
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif ps4 : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -2921,7 +2923,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     }
                 }
             } catch (SQLException ex) {
-                System.out.println(ex);
+                fungsi.LogManager.logError(ex);
             }            
         }
         this.setCursor(Cursor.getDefaultCursor());
@@ -3013,7 +3015,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif ps3 : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs3!=null){
                                         rs3.close();
@@ -3024,7 +3026,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 }
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif ps2 : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -3059,7 +3061,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 Valid.MyReport("rptPeriksaLab8.jasper","report","::[ Pemeriksaan Laboratorium ]::",param);   
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rspermintaan!=null){
                                 rspermintaan.close();
@@ -3071,7 +3073,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
 
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif ps4 : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -3081,7 +3083,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     }
                 }
             } catch (SQLException ex) {
-                System.out.println(ex);
+                fungsi.LogManager.logError(ex);
             }            
         }
         this.setCursor(Cursor.getDefaultCursor());
@@ -3153,7 +3155,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 saran=rs2.getString("saran");
                             } 
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -3194,7 +3196,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif ps3 : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs3!=null){
                                         rs3.close();
@@ -3205,7 +3207,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 }                                
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif ps2 : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -3240,7 +3242,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 Valid.MyReport("rptPeriksaLab9.jasper","report","::[ Pemeriksaan Laboratorium ]::",param);   
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rspermintaan!=null){
                                 rspermintaan.close();
@@ -3251,7 +3253,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                         }          
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif ps4 : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -3261,7 +3263,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     }
                 }
             } catch (SQLException ex) {
-                System.out.println(ex);
+                fungsi.LogManager.logError(ex);
             }            
         }
         this.setCursor(Cursor.getDefaultCursor());
@@ -3333,7 +3335,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 saran=rs2.getString("saran");
                             } 
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -3374,7 +3376,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif ps3 : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs3!=null){
                                         rs3.close();
@@ -3385,7 +3387,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 }                                
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif ps2 : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -3420,7 +3422,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 Valid.MyReport("rptPeriksaLab10.jasper","report","::[ Pemeriksaan Laboratorium ]::",param);   
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rspermintaan!=null){
                                 rspermintaan.close();
@@ -3432,7 +3434,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
 
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif ps4 : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -3442,7 +3444,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     }
                 }
             } catch (SQLException ex) {
-                System.out.println(ex);
+                fungsi.LogManager.logError(ex);
             }            
         }
         this.setCursor(Cursor.getDefaultCursor());
@@ -3514,7 +3516,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 saran=rs2.getString("saran");
                             } 
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -3555,7 +3557,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif ps3 : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs3!=null){
                                         rs3.close();
@@ -3566,7 +3568,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 }
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif ps2 : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -3601,7 +3603,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 Valid.MyReport("rptPeriksaLab11.jasper","report","::[ Pemeriksaan Laboratorium ]::",param);   
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rspermintaan!=null){
                                 rspermintaan.close();
@@ -3613,7 +3615,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
 
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif ps4 : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -3623,7 +3625,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     }
                 }
             } catch (SQLException ex) {
-                System.out.println(ex);
+                fungsi.LogManager.logError(ex);
             }            
         }
         this.setCursor(Cursor.getDefaultCursor());
@@ -3655,7 +3657,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                             Saran.setText(rs.getString("saran"));
                         } 
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs!=null){
                             rs.close();
@@ -3668,7 +3670,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     WindowSaran.setLocationRelativeTo(internalFrame1);
                     WindowSaran.setVisible(true);
                 } catch (Exception ex) {
-                    System.out.println(ex);
+                    fungsi.LogManager.logError(ex);
                 }
             }         
         }
@@ -3817,7 +3819,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif ps3 : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs3!=null){
                                         rs3.close();
@@ -3828,7 +3830,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 }
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif ps2 : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -3863,7 +3865,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 Valid.MyReportPDF("rptPeriksaLab.jasper","report","::[ Pemeriksaan Laboratorium ]::",param); 
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rspermintaan!=null){
                                 rspermintaan.close();
@@ -3874,7 +3876,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                         }
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif ps4 : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -3884,7 +3886,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     }
                 }
             } catch (SQLException ex) {
-                System.out.println(ex);
+                fungsi.LogManager.logError(ex);
             }            
         }
         this.setCursor(Cursor.getDefaultCursor());
@@ -3974,7 +3976,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif ps3 : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs3!=null){
                                         rs3.close();
@@ -3985,7 +3987,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 }
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif ps2 : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -4020,7 +4022,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 Valid.MyReportPDF("rptPeriksaLab2.jasper","report","::[ Pemeriksaan Laboratorium ]::",param); 
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rspermintaan!=null){
                                 rspermintaan.close();
@@ -4032,7 +4034,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
 
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif ps4 : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -4042,7 +4044,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     }
                 }
             } catch (SQLException ex) {
-                System.out.println(ex);
+                fungsi.LogManager.logError(ex);
             }            
         }
         this.setCursor(Cursor.getDefaultCursor());
@@ -4132,7 +4134,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif ps3 : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs3!=null){
                                         rs3.close();
@@ -4143,7 +4145,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 }
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif ps2 : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -4178,7 +4180,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 Valid.MyReportPDF("rptPeriksaLab3.jasper","report","::[ Pemeriksaan Laboratorium ]::",param); 
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rspermintaan!=null){
                                 rspermintaan.close();
@@ -4189,7 +4191,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                         }
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif ps4 : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -4199,7 +4201,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     }
                 }
             } catch (SQLException ex) {
-                System.out.println(ex);
+                fungsi.LogManager.logError(ex);
             }            
         }
         this.setCursor(Cursor.getDefaultCursor());
@@ -4290,7 +4292,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif ps3 : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs3!=null){
                                         rs3.close();
@@ -4301,7 +4303,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 }
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif ps2 : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -4336,7 +4338,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 Valid.MyReportPDF("rptPeriksaLab4.jasper","report","::[ Pemeriksaan Laboratorium ]::",param); 
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rspermintaan!=null){
                                 rspermintaan.close();
@@ -4347,7 +4349,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                         }           
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif ps4 : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -4357,7 +4359,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     }
                 }
             } catch (SQLException ex) {
-                System.out.println(ex);
+                fungsi.LogManager.logError(ex);
             }            
         }
         this.setCursor(Cursor.getDefaultCursor());
@@ -4447,7 +4449,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif ps3 : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs3!=null){
                                         rs3.close();
@@ -4458,7 +4460,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 }
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif ps2 : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -4493,7 +4495,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 Valid.MyReportPDF("rptPeriksaLab5.jasper","report","::[ Pemeriksaan Laboratorium ]::",param); 
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rspermintaan!=null){
                                 rspermintaan.close();
@@ -4504,7 +4506,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                         }          
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif ps4 : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -4514,7 +4516,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     }
                 }
             } catch (SQLException ex) {
-                System.out.println(ex);
+                fungsi.LogManager.logError(ex);
             }            
         }
         this.setCursor(Cursor.getDefaultCursor());
@@ -4604,7 +4606,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif ps3 : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs3!=null){
                                         rs3.close();
@@ -4615,7 +4617,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 }
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif ps2 : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -4650,7 +4652,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 Valid.MyReportPDF("rptPeriksaLab6.jasper","report","::[ Pemeriksaan Laboratorium ]::",param); 
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rspermintaan!=null){
                                 rspermintaan.close();
@@ -4661,7 +4663,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                         }            
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif ps4 : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -4671,7 +4673,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     }
                 }                    
             } catch (SQLException ex) {
-                System.out.println(ex);
+                fungsi.LogManager.logError(ex);
             }            
         }
         this.setCursor(Cursor.getDefaultCursor());
@@ -4765,7 +4767,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif ps3 : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs3!=null){
                                         rs3.close();
@@ -4776,7 +4778,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 }
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif ps2 : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -4811,7 +4813,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 Valid.MyReportPDF("rptPeriksaLab7.jasper","report","::[ Pemeriksaan Laboratorium ]::",param); 
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rspermintaan!=null){
                                 rspermintaan.close();
@@ -4823,7 +4825,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
 
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif ps4 : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -4833,7 +4835,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     }
                 }
             } catch (SQLException ex) {
-                System.out.println(ex);
+                fungsi.LogManager.logError(ex);
             }            
         }
         this.setCursor(Cursor.getDefaultCursor());
@@ -4926,7 +4928,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif ps3 : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs3!=null){
                                         rs3.close();
@@ -4937,7 +4939,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 }
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif ps2 : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -4972,7 +4974,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 Valid.MyReportPDF("rptPeriksaLab8.jasper","report","::[ Pemeriksaan Laboratorium ]::",param); 
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rspermintaan!=null){
                                 rspermintaan.close();
@@ -4984,7 +4986,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
 
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif ps4 : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -4994,7 +4996,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     }
                 }
             } catch (SQLException ex) {
-                System.out.println(ex);
+                fungsi.LogManager.logError(ex);
             }            
         }
         this.setCursor(Cursor.getDefaultCursor());
@@ -5067,7 +5069,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 saran=rs2.getString("saran");
                             } 
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -5108,7 +5110,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif ps3 : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs3!=null){
                                         rs3.close();
@@ -5119,7 +5121,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 }                                
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif ps2 : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -5154,7 +5156,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 Valid.MyReportPDF("rptPeriksaLab9.jasper","report","::[ Pemeriksaan Laboratorium ]::",param); 
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rspermintaan!=null){
                                 rspermintaan.close();
@@ -5165,7 +5167,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                         }         
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif ps4 : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -5175,7 +5177,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     }
                 }
             } catch (SQLException ex) {
-                System.out.println(ex);
+                fungsi.LogManager.logError(ex);
             }            
         }
         this.setCursor(Cursor.getDefaultCursor());
@@ -5248,7 +5250,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 saran=rs2.getString("saran");
                             } 
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -5289,7 +5291,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif ps3 : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs3!=null){
                                         rs3.close();
@@ -5300,7 +5302,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 }                                
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif ps2 : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -5335,7 +5337,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 Valid.MyReportPDF("rptPeriksaLab10.jasper","report","::[ Pemeriksaan Laboratorium ]::",param); 
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rspermintaan!=null){
                                 rspermintaan.close();
@@ -5347,7 +5349,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
 
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif ps4 : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -5357,7 +5359,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     }
                 }
             } catch (SQLException ex) {
-                System.out.println(ex);
+                fungsi.LogManager.logError(ex);
             }            
         }
         this.setCursor(Cursor.getDefaultCursor());
@@ -5430,7 +5432,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 saran=rs2.getString("saran");
                             } 
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -5471,7 +5473,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif ps3 : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs3!=null){
                                         rs3.close();
@@ -5482,7 +5484,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 }
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif ps2 : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -5517,7 +5519,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 Valid.MyReportPDF("rptPeriksaLab11.jasper","report","::[ Pemeriksaan Laboratorium ]::",param); 
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rspermintaan!=null){
                                 rspermintaan.close();
@@ -5529,7 +5531,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
 
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif ps4 : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -5539,7 +5541,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     }
                 }
             } catch (SQLException ex) {
-                System.out.println(ex);
+                fungsi.LogManager.logError(ex);
             }            
         }
         this.setCursor(Cursor.getDefaultCursor());
@@ -5606,7 +5608,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     berkas.loadURL("http://"+koneksiDB.HOSTHYBRIDWEB()+":"+koneksiDB.PORTWEB()+"/"+koneksiDB.HYBRIDWEB()+"/"+"berkasrawat/login2nonhapus.php?act=login&usere="+koneksiDB.USERHYBRIDWEB()+"&passwordte="+koneksiDB.PASHYBRIDWEB()+"&no_rawat="+tbDokter.getValueAt(tbDokter.getSelectedRow(),0).toString());
                 }   
             } catch (Exception ex) {
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
             }
 
             berkas.setSize(internalFrame1.getWidth()-20,internalFrame1.getHeight()-20);
@@ -5699,7 +5701,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif ps3 : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs3!=null){
                                         rs3.close();
@@ -5710,7 +5712,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 }
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif ps2 : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -5734,7 +5736,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 saran=rs2.getString("saran");
                             } 
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -5771,7 +5773,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 Valid.MyReport("rptPeriksaLab12.jasper","report","::[ Pemeriksaan Laboratorium ]::",param);   
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rspermintaan!=null){
                                 rspermintaan.close();
@@ -5782,7 +5784,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                         }
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif ps4 : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -5792,7 +5794,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     }
                 }
             } catch (SQLException ex) {
-                System.out.println(ex);
+                fungsi.LogManager.logError(ex);
             }            
         }
         this.setCursor(Cursor.getDefaultCursor());
@@ -5880,7 +5882,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                         i++;
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif ps3 : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs3!=null){
                                         rs3.close();
@@ -5891,7 +5893,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 }
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif ps2 : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -5915,7 +5917,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 saran=rs2.getString("saran");
                             } 
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -5952,7 +5954,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                 Valid.MyReportPDF("rptPeriksaLab12.jasper","report","::[ Pemeriksaan Laboratorium ]::",param);   
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rspermintaan!=null){
                                 rspermintaan.close();
@@ -5963,7 +5965,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                         }
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif ps4 : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -5973,7 +5975,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     }
                 }
             } catch (SQLException ex) {
-                System.out.println(ex);
+                fungsi.LogManager.logError(ex);
             }            
         }
         this.setCursor(Cursor.getDefaultCursor());
@@ -6235,7 +6237,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                                                 rs3.getString("satuan"),rs3.getString("nilai_rujukan"),rs3.getString("keterangan")});
                                 }
                            } catch (Exception e) {
-                               System.out.println("Notif ps3 : "+e);
+                               fungsi.LogManager.logError(e);
                            } finally{
                                 if(rs3!=null){
                                     rs3.close();
@@ -6246,7 +6248,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                            }                                
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif ps2 : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -6268,7 +6270,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                             kesan=rs5.getString("kesan");saran=rs5.getString("saran");
                         } 
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs5!=null){
                             rs5.close();
@@ -6282,7 +6284,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif ps : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -6296,7 +6298,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                   tabMode.addRow(new Object[]{">>","Total : "+Valid.SetAngka(ttl),"","","","",""});
             }  
         } catch (Exception ex) {
-            System.out.println(ex);
+            fungsi.LogManager.logError(ex);
         }
         
     }
@@ -6389,7 +6391,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif ps : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -6399,7 +6401,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                 }
             }
         } catch (Exception ex) {
-            System.out.println(ex);
+            fungsi.LogManager.logError(ex);
         }        
     }
     
@@ -6617,7 +6619,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                             jmlsubpemeriksaan++;
                                         }
                                     } catch (Exception e) {
-                                        System.out.println("Notif : "+e);
+                                        fungsi.LogManager.logError(e);
                                     } finally{
                                         if(rs5!=null){
                                             rs5.close();
@@ -6633,7 +6635,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                                     jmlpemeriksaan++;                                    
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rs3!=null){
                                     rs3.close();
@@ -6649,7 +6651,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                             jmlkunjungan++;
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -6665,7 +6667,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                     i++;
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -6692,7 +6694,7 @@ private void tbDokterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_
                       "</table>"+datapasien+
                     "</html>");
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         } 
         this.setCursor(Cursor.getDefaultCursor());
     }

@@ -218,7 +218,7 @@ public final class CoronaReferensiJK extends javax.swing.JDialog {
                 }
             }
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
             if(ex.toString().contains("UnknownHostException")){
                 JOptionPane.showMessageDialog(rootPane,"Koneksi ke server Kemenkes terputus....!");
             }else if(ex.toString().contains("404")){

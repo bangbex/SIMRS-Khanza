@@ -157,7 +157,7 @@ public final class SmartKlaimBPJSKirimFHIR extends javax.swing.JDialog {
         try {
             link=koneksiDB.URLAPISMARTCLAIM();
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }  
         
         HTMLEditorKit kit = new HTMLEditorKit();

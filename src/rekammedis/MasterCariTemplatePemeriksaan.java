@@ -1580,7 +1580,7 @@ public final class MasterCariTemplatePemeriksaan extends javax.swing.JDialog {
                             });
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs!=null){
                             rs.close();
@@ -1602,7 +1602,7 @@ public final class MasterCariTemplatePemeriksaan extends javax.swing.JDialog {
                             tabModeProsedur.addRow(new Object[]{rs.getString(1),rs.getString(2),rs.getString(3),rs.getString(4),rs.getString(5)});
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs!=null){
                             rs.close();
@@ -1624,7 +1624,7 @@ public final class MasterCariTemplatePemeriksaan extends javax.swing.JDialog {
                             tabModeRadiologi.addRow(new Object[]{rs.getString("kd_jenis_prw"),rs.getString("nm_perawatan")});
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs!=null){
                             rs.close();
@@ -1673,7 +1673,7 @@ public final class MasterCariTemplatePemeriksaan extends javax.swing.JDialog {
                                     });
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rs2!=null){
                                     rs2.close();
@@ -1684,7 +1684,7 @@ public final class MasterCariTemplatePemeriksaan extends javax.swing.JDialog {
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs!=null){
                             rs.close();
@@ -1706,7 +1706,7 @@ public final class MasterCariTemplatePemeriksaan extends javax.swing.JDialog {
                             tabModePA.addRow(new Object[]{rs.getString("kd_jenis_prw"),rs.getString("nm_perawatan")});
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs!=null){
                             rs.close();
@@ -1755,7 +1755,7 @@ public final class MasterCariTemplatePemeriksaan extends javax.swing.JDialog {
                                     });
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rs2!=null){
                                     rs2.close();
@@ -1766,7 +1766,7 @@ public final class MasterCariTemplatePemeriksaan extends javax.swing.JDialog {
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs!=null){
                             rs.close();
@@ -1790,7 +1790,7 @@ public final class MasterCariTemplatePemeriksaan extends javax.swing.JDialog {
                             });
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs!=null){
                             rs.close();
@@ -1831,7 +1831,7 @@ public final class MasterCariTemplatePemeriksaan extends javax.swing.JDialog {
                                     });
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rs2!=null){
                                     rs2.close();
@@ -1842,7 +1842,7 @@ public final class MasterCariTemplatePemeriksaan extends javax.swing.JDialog {
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs!=null){
                             rs.close();
@@ -1868,7 +1868,7 @@ public final class MasterCariTemplatePemeriksaan extends javax.swing.JDialog {
                             });
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs!=null){
                             rs.close();
@@ -1878,7 +1878,7 @@ public final class MasterCariTemplatePemeriksaan extends javax.swing.JDialog {
                         }
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 }
             }
         }

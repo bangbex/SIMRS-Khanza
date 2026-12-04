@@ -2844,7 +2844,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                     });
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rs7!=null){
                                     rs7.close();
@@ -2869,7 +2869,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                     }
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rs8!=null){
                                     rs8.close();
@@ -2881,7 +2881,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                             i=rs2.getRow();
                         }
                    } catch (Exception e) {
-                       System.out.println("Notif : "+e);
+                       fungsi.LogManager.logError(e);
                    } finally{
                        if(rs2!=null){
                            rs2.close();
@@ -2915,7 +2915,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                         rs3.last();
                         if(rs3.getRow()>0) a=rs3.getRow();
                    } catch (Exception e) {
-                       System.out.println("Notif : "+e);
+                       fungsi.LogManager.logError(e);
                    } finally{
                        if(rs3!=null){
                            rs3.close();
@@ -2949,7 +2949,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                         rs4.last();       
                         if(rs4.getRow()>0) b=rs4.getRow();
                    } catch (Exception e) {
-                       System.out.println("Notif : "+e);
+                       fungsi.LogManager.logError(e);
                    } finally{
                        if(rs4!=null){
                            rs4.close();
@@ -2983,7 +2983,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                         rs5.last();
                         if(rs5.getRow()>0)  c=rs5.getRow()-a;
                    } catch (Exception e) {
-                       System.out.println("Notif : "+e);
+                       fungsi.LogManager.logError(e);
                    } finally{
                        if(rs5!=null){
                            rs5.close();
@@ -3017,7 +3017,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                         rs6.last();
                         if(rs6.getRow()>0) d=rs6.getRow()-b;
                    } catch (Exception e) {
-                       System.out.println("Notif : "+e);
+                       fungsi.LogManager.logError(e);
                    } finally{
                        if(rs6!=null){
                            rs6.close();
@@ -3030,7 +3030,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                    tabMode.addRow(new Object[]{rs.getString("kd_penyakit"),rs.getString("penyakit"),diagnosa,c,d,a,b,i});                  
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -3106,7 +3106,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                     });
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rs7!=null){
                                     rs7.close();
@@ -3131,7 +3131,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                     }
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rs8!=null){
                                     rs8.close();
@@ -3143,7 +3143,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                             i=rs2.getRow();
                         }
                    } catch (Exception e) {
-                       System.out.println("Notif : "+e);
+                       fungsi.LogManager.logError(e);
                    } finally{
                        if(rs2!=null){
                            rs2.close();
@@ -3177,7 +3177,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                         rs3.last();
                         if(rs3.getRow()>0) a=rs3.getRow();
                    } catch (Exception e) {
-                       System.out.println("Notif : "+e);
+                       fungsi.LogManager.logError(e);
                    } finally{
                        if(rs3!=null){
                            rs3.close();
@@ -3210,7 +3210,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                         rs4.last();       
                         if(rs4.getRow()>0) b=rs4.getRow();
                    } catch (Exception e) {
-                       System.out.println("Notif : "+e);
+                       fungsi.LogManager.logError(e);
                    } finally{
                        if(rs4!=null){
                            rs4.close();
@@ -3243,7 +3243,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                         rs5.last();
                         if(rs5.getRow()>0)  c=rs5.getRow()-a;
                    } catch (Exception e) {
-                       System.out.println("Notif : "+e);
+                       fungsi.LogManager.logError(e);
                    } finally{
                        if(rs5!=null){
                            rs5.close();
@@ -3276,7 +3276,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                         rs6.last();
                         if(rs6.getRow()>0) d=rs6.getRow()-b;
                    } catch (Exception e) {
-                       System.out.println("Notif : "+e);
+                       fungsi.LogManager.logError(e);
                    } finally{
                        if(rs6!=null){
                            rs6.close();
@@ -3289,7 +3289,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                    tabMode2.addRow(new Object[]{rs.getString("kd_penyakit"),rs.getString("penyakit"),diagnosa,c,d,a,b,i});                  
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();

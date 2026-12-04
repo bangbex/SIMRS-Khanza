@@ -375,7 +375,7 @@ public final class BPJSCekReferensiFaskes extends javax.swing.JDialog {
                 System.out.println("Notif Faskes 1 : "+nameNode.path("message").asText());              
             }   
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
             if(ex.toString().contains("UnknownHostException")){
                 JOptionPane.showMessageDialog(rootPane,"Koneksi ke server BPJS terputus...!");
             }
@@ -416,7 +416,7 @@ public final class BPJSCekReferensiFaskes extends javax.swing.JDialog {
                 System.out.println("Notif Faskes 2 : "+nameNode.path("message").asText());              
             }   
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
             if(ex.toString().contains("UnknownHostException")){
                 JOptionPane.showMessageDialog(rootPane,"Koneksi ke server BPJS terputus...!");
             }

@@ -122,7 +122,7 @@ public class Jurnal {
                                  }            
                             } catch (Exception ex) {
                                 sukses=false;
-                                System.out.println("Notifikasi : "+ex);  
+                                fungsi.LogManager.logError(ex);  
                             } 
                         }
                     }else{
@@ -132,7 +132,7 @@ public class Jurnal {
                 }
             } catch (Exception e) {
                 sukses=false;
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rscek!=null){
                     rscek.close();
@@ -143,7 +143,7 @@ public class Jurnal {
             }
         } catch (Exception e) {
             sukses=false;
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
         return sukses;
    }

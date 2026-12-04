@@ -1321,7 +1321,7 @@ public final class RMDataCatatanObservasiRuangOperasi extends javax.swing.JDialo
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1388,7 +1388,7 @@ public final class RMDataCatatanObservasiRuangOperasi extends javax.swing.JDialo
                     TanggalRegistrasi.setText(rs.getString("tgl_registrasi")+" "+rs.getString("jam_reg"));
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1398,7 +1398,7 @@ public final class RMDataCatatanObservasiRuangOperasi extends javax.swing.JDialo
                 }
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
     

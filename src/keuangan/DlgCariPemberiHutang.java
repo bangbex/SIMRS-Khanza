@@ -460,7 +460,7 @@ public final class DlgCariPemberiHutang extends javax.swing.JDialog {
             }
             myObj.close();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         } finally {
             if (myObj != null) try { myObj.close(); } catch (Exception e) {}
             response = null;

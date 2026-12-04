@@ -49,7 +49,7 @@ public class ApiOrthanc {
             encodedBytes = Base64.encodeBase64(auth.getBytes());
             authEncrypt= new String(encodedBytes);
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
     }
     

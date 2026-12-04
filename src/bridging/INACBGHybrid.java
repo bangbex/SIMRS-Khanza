@@ -220,7 +220,7 @@ public class INACBGHybrid extends javax.swing.JDialog {
                                             diagnosa.setVisible(true); 
                                         }
                                     } catch (Exception e) {
-                                        System.out.println("Notif : "+e);
+                                        fungsi.LogManager.logError(e);
                                     } finally{
                                         if(rs!=null){
                                             rs.close();
@@ -264,7 +264,7 @@ public class INACBGHybrid extends javax.swing.JDialog {
                                             corona.setVisible(true); 
                                         }
                                     } catch (Exception e) {
-                                        System.out.println("Notif : "+e);
+                                        fungsi.LogManager.logError(e);
                                     } finally{
                                         if(rs!=null){
                                             rs.close();
@@ -318,7 +318,7 @@ public class INACBGHybrid extends javax.swing.JDialog {
                                             resume.setVisible(true);
                                         }
                                     } catch (Exception e) {
-                                        System.out.println("Notif : "+e);
+                                        fungsi.LogManager.logError(e);
                                     } finally{
                                         if(rs!=null){
                                             rs.close();
@@ -414,7 +414,7 @@ public class INACBGHybrid extends javax.swing.JDialog {
                                             }
                                         }
                                     } catch (Exception e) {
-                                        System.out.println("Notif : "+e);
+                                        fungsi.LogManager.logError(e);
                                     } finally{
                                         if(rs!=null){
                                             rs.close();
@@ -425,7 +425,7 @@ public class INACBGHybrid extends javax.swing.JDialog {
                                     }   
                                 }
                             } catch (Exception ex) {
-                                System.out.println("Notifikasi : "+ex);
+                                fungsi.LogManager.logError(ex);
                             }
                         } 
                     }

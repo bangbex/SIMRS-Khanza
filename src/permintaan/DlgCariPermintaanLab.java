@@ -2273,7 +2273,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     }            
                     
                     Map<String, Object> param = new HashMap<>();
@@ -2386,7 +2386,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     }            
                     
                     Map<String, Object> param = new HashMap<>();
@@ -2681,7 +2681,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                                     }
                                     Permintaan=Permintaan.substring(0,Permintaan.length() - 1);
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs2!=null){
                                         rs2.close();
@@ -2709,7 +2709,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                                     }
                                     Permintaan=Permintaan.substring(0,Permintaan.length() - 1);
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs2!=null){
                                         rs2.close();
@@ -2730,7 +2730,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                             JOptionPane.showMessageDialog(null,"Proses kirim berhasil..!!");
                         } catch (Exception e) {
                             JOptionPane.showMessageDialog(null,"Proses kirim gagal..!!"+e);
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -2740,7 +2740,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     }
                 }
                 TeksKosong();
@@ -2790,7 +2790,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                                     }
                                     Permintaan=Permintaan.substring(0,Permintaan.length() - 1);
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs2!=null){
                                         rs2.close();
@@ -2818,7 +2818,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                                     }
                                     Permintaan=Permintaan.substring(0,Permintaan.length() - 1);
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs2!=null){
                                         rs2.close();
@@ -2839,7 +2839,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                             JOptionPane.showMessageDialog(null,"Proses kirim berhasil..!!");
                         } catch (Exception e) {
                             JOptionPane.showMessageDialog(null,"Proses kirim gagal..!!"+e);
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -2849,7 +2849,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     }
                 }
                 TeksKosong();
@@ -2970,7 +2970,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                                         koneksielims.prepareStatement("insert into detail_permintaan_lab values('"+rs2.getString("noorder")+"','"+rs2.getString("kd_jenis_prw")+"','"+rs2.getString("id_template")+"')").executeUpdate();
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs2!=null){
                                         rs2.close();
@@ -2983,7 +2983,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                             JOptionPane.showMessageDialog(null,"Proses kirim berhasil..!!");
                         } catch (Exception e) {
                             JOptionPane.showMessageDialog(null,"Proses kirim gagal..!!"+e);
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -2993,7 +2993,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     }
                 }
                 TeksKosong();
@@ -3047,7 +3047,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                                         koneksielims.prepareStatement("insert into detail_permintaan_lab values('"+rs2.getString("noorder")+"','"+rs2.getString("kd_jenis_prw")+"','"+rs2.getString("id_template")+"')").executeUpdate();
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs2!=null){
                                         rs2.close();
@@ -3060,7 +3060,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                             JOptionPane.showMessageDialog(null,"Proses kirim berhasil..!!");
                         } catch (Exception e) {
                             JOptionPane.showMessageDialog(null,"Proses kirim gagal..!!"+e);
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -3070,7 +3070,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     }
                 }
                 TeksKosong();
@@ -3390,7 +3390,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                                         i=rs3.getInt("RowID");
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs3!=null){
                                         rs3.close();
@@ -3404,7 +3404,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                                         koneksismartlab.prepareStatement("insert HisToLisDetail values('0','"+i+"', '"+rs2.getString("id_template")+"','N','"+rs.getString("tgl_permintaan")+"','0')").executeUpdate();
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs2!=null){
                                         rs2.close();
@@ -3417,7 +3417,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                             JOptionPane.showMessageDialog(null,"Proses kirim berhasil..!!");
                         } catch (Exception e) {
                             JOptionPane.showMessageDialog(null,"Proses kirim gagal..!!"+e);
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -3427,7 +3427,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     }
                 }
                 TeksKosong();
@@ -3480,7 +3480,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                                         i=rs3.getInt("RowID");
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs3!=null){
                                         rs3.close();
@@ -3494,7 +3494,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                                         koneksismartlab.prepareStatement("insert HisToLisDetail values('0','"+i+"', '"+rs2.getString("id_template")+"','N','"+rs.getString("tgl_permintaan")+"','0')").executeUpdate();
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs2!=null){
                                         rs2.close();
@@ -3507,7 +3507,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                             JOptionPane.showMessageDialog(null,"Proses kirim berhasil..!!");
                         } catch (Exception e) {
                             JOptionPane.showMessageDialog(null,"Proses kirim gagal..!!"+e);
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -3517,7 +3517,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     }
                 }
                 TeksKosong();
@@ -3668,7 +3668,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                                         koneksivanslab.prepareStatement("insert into detail_permintaan_lab values('"+rs2.getString("noorder")+"','"+rs2.getString("kd_jenis_prw")+"','"+rs2.getString("id_template")+"')").executeUpdate();
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs2!=null){
                                         rs2.close();
@@ -3681,7 +3681,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                             JOptionPane.showMessageDialog(null,"Proses kirim berhasil..!!");
                         } catch (Exception e) {
                             JOptionPane.showMessageDialog(null,"Proses kirim gagal..!!"+e);
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -3691,7 +3691,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     }
                 }
                 TeksKosong();
@@ -3745,7 +3745,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                                         koneksivanslab.prepareStatement("insert into detail_permintaan_lab values('"+rs2.getString("noorder")+"','"+rs2.getString("kd_jenis_prw")+"','"+rs2.getString("id_template")+"')").executeUpdate();
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs2!=null){
                                         rs2.close();
@@ -3758,7 +3758,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                             JOptionPane.showMessageDialog(null,"Proses kirim berhasil..!!");
                         } catch (Exception e) {
                             JOptionPane.showMessageDialog(null,"Proses kirim gagal..!!"+e);
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -3768,7 +3768,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     }
                 }
                 TeksKosong();
@@ -3889,7 +3889,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                                         koneksislims.prepareStatement("insert into detail_permintaan_lab values('"+rs2.getString("noorder")+"','"+rs2.getString("kd_jenis_prw")+"','"+rs2.getString("id_template")+"')").executeUpdate();
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs2!=null){
                                         rs2.close();
@@ -3902,7 +3902,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                             JOptionPane.showMessageDialog(null,"Proses kirim berhasil..!!");
                         } catch (Exception e) {
                             JOptionPane.showMessageDialog(null,"Proses kirim gagal..!!"+e);
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -3912,7 +3912,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     }
                 }
                 TeksKosong();
@@ -3966,7 +3966,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                                         koneksislims.prepareStatement("insert into detail_permintaan_lab values('"+rs2.getString("noorder")+"','"+rs2.getString("kd_jenis_prw")+"','"+rs2.getString("id_template")+"')").executeUpdate();
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs2!=null){
                                         rs2.close();
@@ -3979,7 +3979,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                             JOptionPane.showMessageDialog(null,"Proses kirim berhasil..!!");
                         } catch (Exception e) {
                             JOptionPane.showMessageDialog(null,"Proses kirim gagal..!!"+e);
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -3989,7 +3989,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     }
                 }
                 TeksKosong();
@@ -4315,7 +4315,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                 }
                 LCount.setText(""+i);
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -4325,7 +4325,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                 }
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }        
     }
     
@@ -4399,7 +4399,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -4410,7 +4410,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
             }
             LCount.setText(""+tabMode2.getRowCount());
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }            
     }
     
@@ -4643,7 +4643,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                 }
                 LCount.setText(""+i);
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -4653,7 +4653,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                 }
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }        
     }
  
@@ -4771,7 +4771,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -4782,7 +4782,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
             }
             LCount.setText(""+tabMode4.getRowCount());
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }            
     }
     
@@ -4926,7 +4926,7 @@ private void tbLabRalanKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:even
                                     }
                                 }
                             } catch (Exception ex) {
-                                System.out.println("Notifikasi : "+ex);
+                                fungsi.LogManager.logError(ex);
                             }
                         }
                     }

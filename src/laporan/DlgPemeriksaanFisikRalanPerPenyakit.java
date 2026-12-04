@@ -420,7 +420,7 @@ private void btnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_b
                     htmlContent.append("<tr class='isi'><td align='left'>").append(rs.getString("nm_pasien")).append("</td><td align='center'>").append(rs.getString("no_ktp")).append("</td><td align='center'>").append(kdpenyakit.getText()).append("</td><td align='center'>").append(rs.getString("tinggi")).append("</td><td align='center'>").append(rs.getString("berat")).append("</td><td align='center'>").append(rs.getString("lingkar_perut")).append("</td><td align='center'>").append(rs.getString("tensi")).append("</td><td align='center'>").append(rs.getString("tmp_lahir")).append("</td><td align='center'>").append(rs.getString("tgl_lahir")).append("</td><td align='center'>").append(rs.getString("pekerjaan")).append("</td><td align='left'>").append(rs.getString("alamat")).append("</td><td align='center'>").append(rs.getString("no_rkm_medis")).append("</td><td align='center'>").append(rs.getString("tgl_registrasi")).append("</td></tr>"); 
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -437,7 +437,7 @@ private void btnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_b
                     "</html>");
             htmlContent=null;
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         } 
     }
     

@@ -50,7 +50,7 @@ public class koneksiDB {
                         "  Bagi yang ingin berdonasi untuk pengembangan aplikasi ini bisa ke BSI 1015369872 atas nama Windiarto\n"+
                         "                                                                           ");
             }catch(Exception e){
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
                 try {
                     if(connection.isClosed()){
                         prop.loadFromXML(new FileInputStream("setting/database.xml"));

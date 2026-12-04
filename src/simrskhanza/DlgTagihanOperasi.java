@@ -2897,7 +2897,7 @@ private void ChkInputActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
             JOptionPane.showMessageDialog(null,"Maaf, silahkan pilih operasi...!!!!");
             TCari.requestFocus();
         }else if(tgl.getSelectedItem().toString().equals(tgl2.getSelectedItem().toString())){
-            JOptionPane.showMessageDialog(rootPane,"Kamu operasi apa bersin..? Cepat sekali...!!");
+            JOptionPane.showMessageDialog(rootPane,"Waktu mulai  dan waktu selesai tercatat nilainya sama. Tolong masukkan waktu mulai dan waktu selesai yang akurat sesuai yang terjadi di lapangan. Data pencatatan waktu ini termasuk data yang penting untuk menghitung durasi tindakan. Mohon jangan diabaikan ");
         }else{            
             if(Sequel.cariRegistrasi(TNoRw.getText())>0){
                 JOptionPane.showMessageDialog(rootPane,"Data billing sudah terverifikasi, data tidak boleh dihapus.\nSilahkan hubungi bagian kasir/keuangan ..!!");

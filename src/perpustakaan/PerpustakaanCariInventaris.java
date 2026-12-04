@@ -402,7 +402,7 @@ public final class PerpustakaanCariInventaris extends javax.swing.JDialog {
             }
             LCount.setText(tabMode.getRowCount()+"");
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }        
     }
     

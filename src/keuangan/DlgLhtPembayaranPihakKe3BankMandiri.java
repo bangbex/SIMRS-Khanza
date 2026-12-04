@@ -431,7 +431,7 @@ private void BtnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_B
                     JOptionPane.showMessageDialog(null,"Proses eksekusi file MT940 sudah selesai, silahkan cek kembali daftar transaksi..");
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             }
             this.setCursor(Cursor.getDefaultCursor());
         }

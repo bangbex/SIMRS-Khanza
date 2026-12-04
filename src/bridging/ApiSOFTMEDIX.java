@@ -56,7 +56,7 @@ public class ApiSOFTMEDIX {
             USERIDSOFTMEDIX = koneksiDB.USERIDSOFTMEDIX();
             KEYSOFTMEDIX = koneksiDB.KEYSOFTMEDIX();
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
     
@@ -155,7 +155,7 @@ public class ApiSOFTMEDIX {
                     JOptionPane.showMessageDialog(null,stringbalik);
                 }
              } catch (Exception e) {
-                 System.out.println("Notif : "+e);
+                 fungsi.LogManager.logError(e);
                  if(e.toString().contains("UnknownHostException")||e.toString().contains("404")){
                     JOptionPane.showMessageDialog(null,"Koneksi ke server SOFTMEDIX terputus...!");
                  }
@@ -168,7 +168,7 @@ public class ApiSOFTMEDIX {
                  }
              }
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
             if(ex.toString().contains("UnknownHostException")||ex.toString().contains("404")){
                 JOptionPane.showMessageDialog(null,"Koneksi ke server SOFTMEDIX terputus...!");
             }
@@ -272,7 +272,7 @@ public class ApiSOFTMEDIX {
                     JOptionPane.showMessageDialog(null,stringbalik);
                 }
              } catch (Exception e) {
-                 System.out.println("Notif : "+e);
+                 fungsi.LogManager.logError(e);
                  if(e.toString().contains("UnknownHostException")||e.toString().contains("404")){
                     JOptionPane.showMessageDialog(null,"Koneksi ke server SOFTMEDIX terputus...!");
                  }
@@ -285,7 +285,7 @@ public class ApiSOFTMEDIX {
                  }
              }
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
             if(ex.toString().contains("UnknownHostException")||ex.toString().contains("404")){
                 JOptionPane.showMessageDialog(null,"Koneksi ke server SOFTMEDIX terputus...!");
             }
@@ -320,7 +320,7 @@ public class ApiSOFTMEDIX {
                 }
             }
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
             if(ex.toString().contains("UnknownHostException")||ex.toString().contains("404")){
                 JOptionPane.showMessageDialog(null,"Koneksi ke server SOFTMEDIX terputus...!");
             }

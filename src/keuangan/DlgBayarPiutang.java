@@ -1308,7 +1308,7 @@ private void BtnSeekActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST
                     Piutang_Tidak_Terbayar=rs.getString("Piutang_Tidak_Terbayar");
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1318,7 +1318,7 @@ private void BtnSeekActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST
                 }
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
         try {
             if(Valid.daysOld("./cache/akunbayar.iyem")<8){
@@ -1670,7 +1670,7 @@ private void BtnSeekActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST
             if(ex.toString().contains("java.io.FileNotFoundException")){
                 tampilAkunBayar();
             }else{
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
             }
         }finally {
             if (myObj != null) try { myObj.close(); } catch (Exception e) {}

@@ -5652,7 +5652,7 @@ public final class RMPenilaianAwalKeperawatanKebidananRanap extends javax.swing.
                             break; 
                     }           
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -5812,7 +5812,7 @@ public final class RMPenilaianAwalKeperawatanKebidananRanap extends javax.swing.
                         i++;
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -5822,7 +5822,7 @@ public final class RMPenilaianAwalKeperawatanKebidananRanap extends javax.swing.
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             }
             Valid.MyReportqry("rptCetakPenilaianAwalKebidananRanap.jasper","report","::[ Pengkajian Awal Keperawatan Rawat Inap Kebidanan & Kandungan ]::",
                     "select reg_periksa.no_rawat,pasien.no_rkm_medis,pasien.nm_pasien,if(pasien.jk='L','Laki-Laki','Perempuan') as jk,pasien.tgl_lahir,pasien.agama,bahasa_pasien.nama_bahasa,cacat_fisik.nama_cacat,penilaian_awal_keperawatan_kebidanan_ranap.tanggal,penilaian_awal_keperawatan_kebidanan_ranap.informasi," +
@@ -7353,7 +7353,7 @@ public final class RMPenilaianAwalKeperawatanKebidananRanap extends javax.swing.
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -7745,7 +7745,7 @@ public final class RMPenilaianAwalKeperawatanKebidananRanap extends javax.swing.
                     TanggalRegistrasi.setText(rs.getString("tgl_registrasi")+" "+rs.getString("jam_reg"));
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -7755,7 +7755,7 @@ public final class RMPenilaianAwalKeperawatanKebidananRanap extends javax.swing.
                 }
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
     
@@ -7835,7 +7835,7 @@ public final class RMPenilaianAwalKeperawatanKebidananRanap extends javax.swing.
                         i++;
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -7845,7 +7845,7 @@ public final class RMPenilaianAwalKeperawatanKebidananRanap extends javax.swing.
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             }
         }
     }
@@ -7903,7 +7903,7 @@ public final class RMPenilaianAwalKeperawatanKebidananRanap extends javax.swing.
                     i++;
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -7913,7 +7913,7 @@ public final class RMPenilaianAwalKeperawatanKebidananRanap extends javax.swing.
                 }
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
 

@@ -42,7 +42,7 @@ public class ApiPcare {
             Key = koneksiDB.SECRETKEYAPIPCARE();
             Consid = koneksiDB.CONSIDAPIPCARE();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }        
     }
     

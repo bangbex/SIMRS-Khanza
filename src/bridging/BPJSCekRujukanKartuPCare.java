@@ -399,28 +399,28 @@ public final class BPJSCekRujukanKartuPCare extends javax.swing.JDialog {
         try {
             link=koneksiDB.URLAPIBPJS(); 
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
         
         try {          
             URUTNOREG=koneksiDB.URUTNOREG();
         } catch (Exception e) {
             URUTNOREG="";
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
         
         try {
             BASENOREG=koneksiDB.BASENOREG();
         } catch (Exception e) {
             BASENOREG="";
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
         
         try {
             ADDANTRIANAPIMOBILEJKN=koneksiDB.ADDANTRIANAPIMOBILEJKN();
         } catch (Exception e) {
             ADDANTRIANAPIMOBILEJKN="";
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
         
         if(tampilkantni.equals("Yes")){
@@ -6795,7 +6795,7 @@ public final class BPJSCekRujukanKartuPCare extends javax.swing.JDialog {
                         TDokter.setText(rs.getString("nm_dokter_bpjs"));
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -7762,7 +7762,7 @@ public final class BPJSCekRujukanKartuPCare extends javax.swing.JDialog {
                     }
                 } catch (Exception e) {
                     statusantrean=false;
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -7876,7 +7876,7 @@ public final class BPJSCekRujukanKartuPCare extends javax.swing.JDialog {
                 }
             } catch (Exception e) {
                 statusantrean=false;
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             }
         }
         return statusantrean;

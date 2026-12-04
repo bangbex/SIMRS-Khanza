@@ -35,7 +35,7 @@ public class SPDGTApi {
             pass = koneksiDB.PASSSPDGT();
             user = koneksiDB.USERSPDGT();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
     }
     
@@ -47,7 +47,7 @@ public class SPDGTApi {
             root = mapper.readTree(getRest().exchange(url+"/Api/login", HttpMethod.POST, requestEntity, String.class).getBody());
             token=root.path("token").asText();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
         return token;
     }

@@ -2969,7 +2969,7 @@ public class DlgPengaturanRekening extends javax.swing.JDialog {
                             nama_utang_menejemen=rs2.getString("nama_utang_menejemen");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -3079,7 +3079,7 @@ public class DlgPengaturanRekening extends javax.swing.JDialog {
                             nama_utang_menejemen=rs2.getString("nama_utang_menejemen");
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();

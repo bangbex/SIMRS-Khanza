@@ -155,7 +155,7 @@ public class OrthancDICOM extends javax.swing.JDialog {
                                     setCursor(Cursor.getDefaultCursor());
                                 }
                             } catch (Exception ex) {
-                                System.out.println("Notifikasi : "+ex);
+                                fungsi.LogManager.logError(ex);
                             }
                         } 
                     }

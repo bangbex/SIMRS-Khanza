@@ -460,7 +460,7 @@ public final class DlgCariBangsal extends javax.swing.JDialog {
             if(ex.toString().contains("java.io.FileNotFoundException")){
                 tampil();
             }else{
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
             }
         } finally {
             if (myObj != null) try { myObj.close(); } catch (Exception e) {}
@@ -496,7 +496,7 @@ public final class DlgCariBangsal extends javax.swing.JDialog {
             }
             myObj.close();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         } finally {
             if (myObj != null) try { myObj.close(); } catch (Exception e) {}
             response = null;

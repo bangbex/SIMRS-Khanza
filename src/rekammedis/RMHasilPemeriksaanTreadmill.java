@@ -1552,7 +1552,7 @@ public final class RMHasilPemeriksaanTreadmill extends javax.swing.JDialog {
                 try {
                     orthan.loadURL(koneksiDB.URLORTHANC()+":"+koneksiDB.PORTORTHANC()+"/web-viewer/app/viewer.html?series="+tbListDicom.getValueAt(tbListDicom.getSelectedRow(),2).toString());
                 } catch (Exception ex) {
-                    System.out.println("Notifikasi : "+ex);
+                    fungsi.LogManager.logError(ex);
                 }
                 orthan.setSize(internalFrame1.getWidth()-20,internalFrame1.getHeight()-20);
                 orthan.setLocationRelativeTo(internalFrame1);
@@ -1823,7 +1823,7 @@ public final class RMHasilPemeriksaanTreadmill extends javax.swing.JDialog {
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1896,7 +1896,7 @@ public final class RMHasilPemeriksaanTreadmill extends javax.swing.JDialog {
                     TanggalRegistrasi.setText(rs.getString("tgl_registrasi")+" "+rs.getString("jam_reg"));
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1906,7 +1906,7 @@ public final class RMHasilPemeriksaanTreadmill extends javax.swing.JDialog {
                 }
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
  
@@ -2022,7 +2022,7 @@ public final class RMHasilPemeriksaanTreadmill extends javax.swing.JDialog {
                         LoadHTML2.setText("<html><body><center><br><br><font face='tahoma' size='2' color='#434343'>Kosong</font></center></body></html>");
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -2032,7 +2032,7 @@ public final class RMHasilPemeriksaanTreadmill extends javax.swing.JDialog {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             }
         }
     }
@@ -2053,7 +2053,7 @@ public final class RMHasilPemeriksaanTreadmill extends javax.swing.JDialog {
                              }        
                          }
                      } catch (Exception e) {
-                         System.out.println("Notif : "+e);
+                         fungsi.LogManager.logError(e);
                      }
                  }
             }

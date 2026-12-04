@@ -50,7 +50,7 @@ public class ApiMEDQLAB {
             Consid = koneksiDB.CONSIDAPIMEDQLAB();    
             URL = koneksiDB.URLAPIMEDQLAB();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
     }
     public String getSignature() {        
@@ -197,7 +197,7 @@ public class ApiMEDQLAB {
                     }
                 }
              } catch (Exception e) {
-                 System.out.println("Notif : "+e);
+                 fungsi.LogManager.logError(e);
                  if(e.toString().contains("UnknownHostException")||e.toString().contains("404")){
                     JOptionPane.showMessageDialog(null,"Koneksi ke server MEDQLAB terputus...!");
                  }else{
@@ -212,7 +212,7 @@ public class ApiMEDQLAB {
                  }
              }
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
             if(ex.toString().contains("UnknownHostException")||ex.toString().contains("404")){
                 JOptionPane.showMessageDialog(null,"Koneksi ke server MEDQLAB terputus...!");
             }
@@ -333,7 +333,7 @@ public class ApiMEDQLAB {
                     }
                 }
              } catch (Exception e) {
-                 System.out.println("Notif : "+e);
+                 fungsi.LogManager.logError(e);
                  if(e.toString().contains("UnknownHostException")||e.toString().contains("404")){
                     JOptionPane.showMessageDialog(null,"Koneksi ke server MEDQLAB terputus...!");
                  }else{
@@ -348,7 +348,7 @@ public class ApiMEDQLAB {
                  }
              }
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
             if(ex.toString().contains("UnknownHostException")||ex.toString().contains("404")){
                 JOptionPane.showMessageDialog(null,"Koneksi ke server MEDQLAB terputus...!");
             }
@@ -460,7 +460,7 @@ public class ApiMEDQLAB {
                 JOptionPane.showMessageDialog(null,root.path("metaData").path("message").asText());  
             }
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
             if(ex.toString().contains("UnknownHostException")||ex.toString().contains("404")){
                 JOptionPane.showMessageDialog(null,"Koneksi ke server MEDQLAB terputus...!");
             }

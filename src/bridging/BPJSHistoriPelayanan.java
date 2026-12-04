@@ -450,7 +450,7 @@ public final class BPJSHistoriPelayanan extends javax.swing.JDialog {
                     
                 }
             }catch(Exception e){
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             }
         } 
     }//GEN-LAST:event_BtnRegistActionPerformed

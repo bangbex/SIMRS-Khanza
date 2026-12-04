@@ -825,10 +825,27 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
             if (reply == JOptionPane.YES_OPTION) {
                 Sequel.AutoComitFalse();
                 sukses=true;
-                if(Sequel.menyimpantf2("pemesanan","?,?,?,?,?,?,?,?,?,?,?,?,?,?,?","No.Faktur",15,new String[]{
-                    NoFaktur.getText(),NoOrder.getText(),kdsup.getText(),kdptg.getText(),Valid.SetTgl(TglPesan.getSelectedItem()+""),
-                    Valid.SetTgl(TglFaktur.getSelectedItem()+""),Valid.SetTgl(TglTempo.getSelectedItem()+""),""+sbttl,""+ttldisk,""+ttl,
-                    ""+ppn,""+meterai,""+(ttl+ppn+meterai),kdgudang.getText(),"Belum Dibayar"
+                if(Sequel.menyimpantf2(
+                        "pemesanan",
+                        "?,?,?,?,?,?,?,?,?,?,?,?,?,?,?",
+                        "No.Faktur",
+                        15,
+                        new String[]{
+                            NoFaktur.getText(),
+                            NoOrder.getText(),
+                            kdsup.getText(),
+                            kdptg.getText(),
+                            Valid.SetTgl(TglPesan.getSelectedItem()+""),
+                            Valid.SetTgl(TglFaktur.getSelectedItem()+""),
+                            Valid.SetTgl(TglTempo.getSelectedItem()+""),
+                            ""+sbttl,
+                            ""+ttldisk,
+                            ""+ttl,
+                            ""+ppn,
+                            ""+meterai,
+                            ""+(ttl+ppn+meterai),
+                            kdgudang.getText(),
+                            "Belum Dibayar"
                 })==true){
                     jml=tbDokter.getRowCount();
                     for(i=0;i<jml;i++){

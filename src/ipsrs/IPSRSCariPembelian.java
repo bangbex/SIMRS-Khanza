@@ -680,7 +680,7 @@ private void ppHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST
                               });
                           }
                       } catch (Exception e) {
-                          System.out.println("Notif : "+e);
+                          fungsi.LogManager.logError(e);
                       } finally{
                           if(rs2!=null){
                               rs2.close();
@@ -729,7 +729,7 @@ private void ppHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST
                       }
                   }   
                } catch (Exception e) {
-                   System.out.println("Notif : "+e);
+                   fungsi.LogManager.logError(e);
                } finally{
                    if(rs!=null){
                        rs.close();
@@ -1108,7 +1108,7 @@ private void ppHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST
                         tabMode.addRow(new Object[]{"","","","","","Tagihan",":","","","","",Valid.SetAngka(rs.getDouble("tagihan"))});
                         tagihan=tagihan+rs.getDouble("tagihan");
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -1120,7 +1120,7 @@ private void ppHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST
                 }                
                 LTotal.setText(Valid.SetAngka(tagihan));
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();

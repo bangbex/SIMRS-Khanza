@@ -467,7 +467,7 @@ public final class validasi {
             workbook1.write();
             workbook1.close();
         } catch (IOException | WriteException ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
     }
 
@@ -889,7 +889,7 @@ public final class validasi {
                 jasperViewer.setVisible(true);
                 //JasperViewer.viewReport(JasperFillManager.fillReport(JasperCompileManager.compileReport("./report/"+reportName),parameters,connect),false);
         } catch (Exception ex) {
-           System.out.println("Notifikasi : "+ex);
+           fungsi.LogManager.logError(ex);
         } 
     }
 

@@ -6091,7 +6091,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                         tbKamIn.requestFocus();
                                     }
                                 } catch(Exception ex){
-                                    System.out.println("Notifikasi : "+ex);
+                                    fungsi.LogManager.logError(ex);
                                 }finally{
                                       if(rs2 != null){
                                           rs2.close();
@@ -6198,7 +6198,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                         tbKamIn.requestFocus();
                                     }
                                 } catch(Exception ex){
-                                    System.out.println("Notifikasi : "+ex);
+                                    fungsi.LogManager.logError(ex);
                                 }finally{
                                       if(rs2 != null){
                                           rs2.close();
@@ -6371,7 +6371,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                       tbKamIn.requestFocus();
                                 }
                           } catch(Exception ex){
-                                System.out.println("Notifikasi : "+ex);
+                                fungsi.LogManager.logError(ex);
                           }finally{
                                 if(rs2 != null){
                                     rs2.close();
@@ -6483,7 +6483,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -6560,7 +6560,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -6636,7 +6636,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                               }
                           } catch(Exception ex){
-                              System.out.println("Notifikasi : "+ex);
+                              fungsi.LogManager.logError(ex);
                           }finally{
                                 if(rs2 != null){
                                     rs2.close();
@@ -6837,7 +6837,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -6903,7 +6903,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                       tbKamIn.requestFocus();
                                 }
                             } catch(Exception ex){
-                                System.out.println("Notifikasi : "+ex);
+                                fungsi.LogManager.logError(ex);
                             }finally{
                                   if(rs2 != null){
                                       rs2.close();
@@ -6959,7 +6959,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                       tbKamIn.requestFocus();
                                 }
                             } catch(Exception ex){
-                                System.out.println("Notifikasi : "+ex);
+                                fungsi.LogManager.logError(ex);
                             }finally{
                                   if(rs2 != null){
                                       rs2.close();
@@ -7010,7 +7010,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                           }
                       } catch(Exception ex){
-                          System.out.println("Notifikasi : "+ex);
+                          fungsi.LogManager.logError(ex);
                       } finally{
                             if(rs2 != null){
                                 rs2.close();
@@ -7062,7 +7062,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                           }
                       } catch(Exception ex){
-                          System.out.println("Notifikasi : "+ex);
+                          fungsi.LogManager.logError(ex);
                       }finally{
                             if(rs2 != null){
                                 rs2.close();
@@ -7121,7 +7121,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         }catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                             if(rs2 != null){
                                 rs2.close();
@@ -7533,7 +7533,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         }catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -7902,7 +7902,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         }catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                             if(rs2 != null){
                                 rs2.close();
@@ -7965,7 +7965,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         }catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                             if(rs2 != null){
                                 rs2.close();
@@ -8147,7 +8147,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                       tbKamIn.requestFocus();
                                 }
                             }catch(Exception ex){
-                                System.out.println("Notifikasi : "+ex);
+                                fungsi.LogManager.logError(ex);
                             }finally{
                                   if(rs2 != null){
                                       rs2.close();
@@ -8221,7 +8221,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                       tbKamIn.requestFocus();
                                 }
                             }catch(Exception ex){
-                                System.out.println("Notifikasi : "+ex);
+                                fungsi.LogManager.logError(ex);
                             }finally{
                                   if(rs2 != null){
                                       rs2.close();
@@ -8289,7 +8289,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 key=rs.getString(1)+", "+key;
                             }
                         }catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                             if(rs != null){
                                 rs.close();
@@ -8403,7 +8403,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                         }                            
                     }
                 } catch(Exception ex){
-                    System.out.println("Notifikasi : "+ex);
+                    fungsi.LogManager.logError(ex);
                 }finally{
                     if(rs != null){
                         rs.close();
@@ -8569,7 +8569,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                                     key=rs.getString(1)+", "+key;
                                                 }
                                             }catch(Exception ex){
-                                                System.out.println("Notifikasi : "+ex);
+                                                fungsi.LogManager.logError(ex);
                                             }finally{
                                                 if(rs != null){
                                                     rs.close();
@@ -8623,7 +8623,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         }catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -8654,7 +8654,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                         key=rs.getString(1)+", "+key;
                                     }
                                 }catch(Exception ex){
-                                    System.out.println("Notifikasi : "+ex);
+                                    fungsi.LogManager.logError(ex);
                                 }finally{
                                     if(rs != null){
                                         rs.close();
@@ -8754,7 +8754,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         }catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -8846,7 +8846,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                       tbKamIn.requestFocus();
                                 }
                             }catch(Exception ex){
-                                System.out.println("Notifikasi : "+ex);
+                                fungsi.LogManager.logError(ex);
                             }finally{
                                   if(rs2 != null){
                                       rs2.close();
@@ -8988,7 +8988,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                             }
                         }catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -9116,7 +9116,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                             if(rs2 != null){
                                 rs2.close();
@@ -9212,7 +9212,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                             if(rs2 != null){
                                 rs2.close();
@@ -9335,7 +9335,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                             }
                         }catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -9420,7 +9420,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                         berkas.loadURL("http://"+koneksiDB.HOSTHYBRIDWEB()+":"+koneksiDB.PORTWEB()+"/"+koneksiDB.HYBRIDWEB()+"/"+"berkasrawat/login2nonhapus.php?act=login&usere="+koneksiDB.USERHYBRIDWEB()+"&passwordte="+koneksiDB.PASHYBRIDWEB()+"&no_rawat="+rs2.getString("no_rawat2"));
                                     }   
                                 } catch (Exception ex) {
-                                    System.out.println("Notifikasi : "+ex);
+                                    fungsi.LogManager.logError(ex);
                                 }
 
                                 berkas.setSize(internalFrame1.getWidth()-20,internalFrame1.getHeight()-20);
@@ -9432,7 +9432,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -9456,7 +9456,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                             berkas.loadURL("http://"+koneksiDB.HOSTHYBRIDWEB()+":"+koneksiDB.PORTWEB()+"/"+koneksiDB.HYBRIDWEB()+"/"+"berkasrawat/login2nonhapus.php?act=login&usere="+koneksiDB.USERHYBRIDWEB()+"&passwordte="+koneksiDB.PASHYBRIDWEB()+"&no_rawat="+norawat.getText());
                         }   
                     } catch (Exception ex) {
-                        System.out.println("Notifikasi : "+ex);
+                        fungsi.LogManager.logError(ex);
                     }
                     berkas.setSize(internalFrame1.getWidth()-20,internalFrame1.getHeight()-20);
                     berkas.setLocationRelativeTo(internalFrame1);
@@ -9505,7 +9505,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                         tbKamIn.requestFocus();
                                     }
                               } catch(Exception ex){
-                                    System.out.println("Notifikasi : "+ex); 
+                                    fungsi.LogManager.logError(ex); 
                               }finally{
                                     if(rs2 != null){
                                         rs2.close();  
@@ -9683,7 +9683,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                             }
                         }catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -9752,7 +9752,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -9810,7 +9810,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                               }
                         } catch(Exception ex){
-                              System.out.println("Notifikasi : "+ex);
+                              fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -9865,7 +9865,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                               }
                         } catch(Exception ex){
-                              System.out.println("Notifikasi : "+ex);
+                              fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -9926,7 +9926,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                               }
                         } catch(Exception ex){
-                              System.out.println("Notifikasi : "+ex);
+                              fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -9992,7 +9992,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                               }
                         } catch(Exception ex){
-                              System.out.println("Notifikasi : "+ex);
+                              fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -10063,7 +10063,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                               }
                         } catch(Exception ex){
-                              System.out.println("Notifikasi : "+ex);
+                              fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -10135,7 +10135,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                               }
                         } catch(Exception ex){
-                              System.out.println("Notifikasi : "+ex);
+                              fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -10205,7 +10205,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                               }
                         } catch(Exception ex){
-                              System.out.println("Notifikasi : "+ex);
+                              fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -10521,7 +10521,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                               }
                         } catch(Exception ex){
-                              System.out.println("Notifikasi : "+ex);
+                              fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -10574,7 +10574,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                               }
                         } catch(Exception ex){
-                              System.out.println("Notifikasi : "+ex);
+                              fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -10629,7 +10629,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                               }
                         } catch(Exception ex){
-                              System.out.println("Notifikasi : "+ex);
+                              fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -10699,7 +10699,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                               tbKamIn.requestFocus();
                           }
                     } catch(Exception ex){
-                          System.out.println("Notifikasi : "+ex);
+                          fungsi.LogManager.logError(ex);
                     }finally{
                           if(rs2 != null){
                               rs2.close();
@@ -10773,7 +10773,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                               }
                         } catch(Exception ex){
-                              System.out.println("Notifikasi : "+ex);
+                              fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -10843,7 +10843,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                             }
                         }catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -10974,7 +10974,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -11044,7 +11044,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                             }
                         }catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -11127,7 +11127,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -11192,7 +11192,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -11257,7 +11257,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                             if(rs2 != null){
                                 rs2.close();
@@ -11315,7 +11315,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                     tbKamIn.requestFocus();
                               }
                           } catch(Exception ex){
-                              System.out.println("Notifikasi : "+ex);
+                              fungsi.LogManager.logError(ex);
                           }finally{
                                 if(rs2 != null){
                                     rs2.close();
@@ -11559,7 +11559,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                               tbKamIn.requestFocus();
                           }
                     } catch(Exception ex){
-                          System.out.println("Notifikasi : "+ex);
+                          fungsi.LogManager.logError(ex);
                     }finally{
                           if(rs2 != null){
                               rs2.close();
@@ -11637,7 +11637,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -11703,7 +11703,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -11767,7 +11767,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                       tbKamIn.requestFocus();
                                 }
                             } catch(Exception ex){
-                                System.out.println("Notifikasi : "+ex);
+                                fungsi.LogManager.logError(ex);
                             }finally{
                                   if(rs2 != null){
                                       rs2.close();
@@ -11910,7 +11910,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                         TCari.requestFocus();
                                     }
                                 } catch (Exception e) {
-                                    System.out.println("Notif : "+e);
+                                    fungsi.LogManager.logError(e);
                                 } finally{
                                     if(rs!=null){
                                         rs.close();
@@ -11924,7 +11924,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -11955,7 +11955,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 TCari.requestFocus();
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -11965,7 +11965,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     }
                 }   
             }
@@ -11998,7 +11998,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                               }
                         } catch(Exception ex){
-                              System.out.println("Notifikasi : "+ex);
+                              fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -12051,7 +12051,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs!=null){
                             rs.close();
@@ -12061,7 +12061,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                         }
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 }
             }
         }
@@ -12273,7 +12273,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                             }
                         }catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -12375,7 +12375,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                             TCari.requestFocus();
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs!=null){
                             rs.close();
@@ -12385,7 +12385,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                         }
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 }
             }
         }
@@ -12418,7 +12418,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                             TCari.requestFocus();
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs!=null){
                             rs.close();
@@ -12428,7 +12428,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                         }
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 }
             }
         }
@@ -12477,7 +12477,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                               tbKamIn.requestFocus();
                           }
                     } catch(Exception ex){
-                          System.out.println("Notifikasi : "+ex);
+                          fungsi.LogManager.logError(ex);
                     }finally{
                           if(rs2 != null){
                               rs2.close();
@@ -12554,7 +12554,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -12720,7 +12720,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                               }
                         } catch(Exception ex){
-                              System.out.println("Notifikasi : "+ex);
+                              fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -12784,7 +12784,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -12843,7 +12843,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -12912,7 +12912,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -12976,7 +12976,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                       tbKamIn.requestFocus();
                                 }
                             } catch(Exception ex){
-                                System.out.println("Notifikasi : "+ex);
+                                fungsi.LogManager.logError(ex);
                             }finally{
                                   if(rs2 != null){
                                       rs2.close();
@@ -13036,7 +13036,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -13101,7 +13101,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -13161,7 +13161,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                               }
                         } catch(Exception ex){
-                              System.out.println("Notifikasi : "+ex);
+                              fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -13222,7 +13222,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -13339,7 +13339,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -13505,7 +13505,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -13565,7 +13565,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                               }
                         } catch(Exception ex){
-                              System.out.println("Notifikasi : "+ex);
+                              fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -13625,7 +13625,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -13686,7 +13686,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                               }
                         } catch(Exception ex){
-                              System.out.println("Notifikasi : "+ex);
+                              fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -13741,7 +13741,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                               }
                         } catch(Exception ex){
-                              System.out.println("Notifikasi : "+ex);
+                              fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -13802,7 +13802,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -13868,7 +13868,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -13933,7 +13933,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -13998,7 +13998,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -14064,7 +14064,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -14130,7 +14130,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -14195,7 +14195,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -14255,7 +14255,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -14315,7 +14315,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -14380,7 +14380,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -14445,7 +14445,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -14536,7 +14536,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -14602,7 +14602,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -14765,7 +14765,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                               }
                         } catch(Exception ex){
-                              System.out.println("Notifikasi : "+ex);
+                              fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -14854,7 +14854,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                             if(rs2 != null){
                                 rs2.close();
@@ -14921,7 +14921,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -14988,7 +14988,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -15054,7 +15054,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -15120,7 +15120,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                               }
                         } catch(Exception ex){
-                              System.out.println("Notifikasi : "+ex);
+                              fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -15187,7 +15187,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                   tbKamIn.requestFocus();
                               }
                         } catch(Exception ex){
-                              System.out.println("Notifikasi : "+ex);
+                              fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -15254,7 +15254,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -15321,7 +15321,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -15387,7 +15387,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -15453,7 +15453,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -15545,7 +15545,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -15636,7 +15636,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -15752,7 +15752,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -15818,7 +15818,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -15909,7 +15909,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -15976,7 +15976,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -16043,7 +16043,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -16110,7 +16110,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -16177,7 +16177,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -16244,7 +16244,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -16311,7 +16311,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -16388,7 +16388,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -16455,7 +16455,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -16522,7 +16522,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -16589,7 +16589,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -16656,7 +16656,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -16751,7 +16751,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -16817,7 +16817,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -16918,7 +16918,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -16979,7 +16979,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -17046,7 +17046,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -17114,7 +17114,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -17181,7 +17181,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -17248,7 +17248,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -17315,7 +17315,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -17407,7 +17407,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -17474,7 +17474,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -17541,7 +17541,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -17608,7 +17608,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -17675,7 +17675,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -17743,7 +17743,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -17811,7 +17811,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -17879,7 +17879,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -17946,7 +17946,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -18012,7 +18012,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -18078,7 +18078,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -18144,7 +18144,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -18211,7 +18211,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -18296,7 +18296,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -18362,7 +18362,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -18431,7 +18431,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -18525,7 +18525,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -18594,7 +18594,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -18687,7 +18687,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -18754,7 +18754,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -18845,7 +18845,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -18905,7 +18905,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -19018,7 +19018,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -19073,7 +19073,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -19128,7 +19128,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -19183,7 +19183,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -19238,7 +19238,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -19293,7 +19293,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -19348,7 +19348,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -19404,7 +19404,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                 tbKamIn.requestFocus();
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         }finally{
                               if(rs2 != null){
                                   rs2.close();
@@ -19909,7 +19909,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                                         });
                                     }
                                 }catch(Exception ex){
-                                    System.out.println("Notifikasi : "+ex);
+                                    fungsi.LogManager.logError(ex);
                                 }finally{
                                       if(rs2 != null){
                                           rs2.close();
@@ -20021,7 +20021,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                         hargakamar=rs.getDouble("trf_kamar");
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -20070,7 +20070,7 @@ public class DlgKamarInap extends javax.swing.JDialog {
                         hargakamar=rs.getDouble("trf_kamar");
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();

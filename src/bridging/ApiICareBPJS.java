@@ -43,7 +43,7 @@ public class ApiICareBPJS {
             Key = koneksiDB.SECRETKEYAPIICARE();
             Consid = koneksiDB.CONSIDAPIICARE();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
     }
 

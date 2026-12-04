@@ -704,7 +704,8 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                                                                     tabMode.addRow(new Object[]{"","            "+rs13.getString(1)+" "+rs13.getString(2),"  "+df2.format(saldoakhir)}); 
                                                                                                                 }
                                                                                                             } catch (Exception e) {
-                                                                                                                System.out.println("Notif Pendapatan 13 : "+e);
+                                                                                                                System.out.println("Notif Pendapatan 13 : ");
+                                                                                                                fungsi.LogManager.logError(e);
                                                                                                             } finally{
                                                                                                                 if(rs13!=null){
                                                                                                                     rs13.close();
@@ -712,7 +713,8 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                                                             }
                                                                                                         }
                                                                                                     } catch (Exception e) {
-                                                                                                        System.out.println("Notif Pendapatan 12 : "+e);
+                                                                                                        System.out.println("Notif Pendapatan 12 : ");
+                                                                                                        fungsi.LogManager.logError(e);
                                                                                                     } finally{
                                                                                                         if(rs12!=null){
                                                                                                             rs12.close();
@@ -721,6 +723,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                                                 }
                                                                                             } catch (Exception e) {
                                                                                                 System.out.println("Notif Pendapatan 11 : "+e);
+                                                                                                fungsi.LogManager.logError(e);
                                                                                             } finally{
                                                                                                 if(rs11!=null){
                                                                                                     rs11.close();
@@ -729,6 +732,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                                         }
                                                                                     } catch (Exception e) {
                                                                                         System.out.println("Notif Pendapatan 10 : "+e);
+                                                                                        fungsi.LogManager.logError(e);
                                                                                     } finally{
                                                                                         if(rs10!=null){
                                                                                             rs10.close();
@@ -737,6 +741,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                                 }
                                                                             } catch (Exception e) {
                                                                                 System.out.println("Notif Pendapatan 9 : "+e);
+                                                                                fungsi.LogManager.logError(e);
                                                                             } finally{
                                                                                 if(rs9!=null){
                                                                                     rs9.close();
@@ -745,6 +750,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                         }
                                                                     } catch (Exception e) {
                                                                         System.out.println("Notif Pendapatan 8 : "+e);
+                                                                        fungsi.LogManager.logError(e);
                                                                     } finally{
                                                                         if(rs8!=null){
                                                                             rs8.close();
@@ -753,6 +759,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                 }
                                                             } catch (Exception e) {
                                                                 System.out.println("Notif Pendapatan 7 : "+e);
+                                                                fungsi.LogManager.logError(e);
                                                             } finally{
                                                                 if(rs7!=null){
                                                                     rs7.close();
@@ -761,6 +768,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                         }
                                                     } catch (Exception e) {
                                                         System.out.println("Notif Pendapatan 6 : "+e);
+                                                        fungsi.LogManager.logError(e);
                                                     } finally{
                                                         if(rs6!=null){
                                                             rs6.close();
@@ -769,6 +777,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                 }
                                             } catch (Exception e) {
                                                 System.out.println("Notif Pendapatan 5 : "+e);
+                                                fungsi.LogManager.logError(e);
                                             } finally{
                                                 if(rs5!=null){
                                                     rs5.close();
@@ -777,6 +786,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                         }
                                     } catch (Exception e) {
                                         System.out.println("Notif Pendapatan 4 : "+e);
+                                        fungsi.LogManager.logError(e);
                                     } finally{
                                         if(rs4!=null){
                                             rs4.close();
@@ -785,6 +795,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                 }
                             } catch (Exception e) {
                                 System.out.println("Notif Pendapatan 3 : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rs3!=null){
                                     rs3.close();
@@ -793,6 +804,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                         }
                     } catch (Exception e) {
                         System.out.println("Notif Pendapatan 2 : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -803,6 +815,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                 tabMode.addRow(data);
             } catch (Exception e) {
                 System.out.println("Notif Pendapatan 1 : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1046,6 +1059,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                                                                 }
                                                                                                             } catch (Exception e) {
                                                                                                                 System.out.println("Notif Biaya 13 : "+e);
+                                                                                                                fungsi.LogManager.logError(e);
                                                                                                             } finally{
                                                                                                                 if(rs13!=null){
                                                                                                                     rs13.close();
@@ -1054,6 +1068,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                                                         }
                                                                                                     } catch (Exception e) {
                                                                                                         System.out.println("Notif Biaya 12 : "+e);
+                                                                                                        fungsi.LogManager.logError(e);
                                                                                                     } finally{
                                                                                                         if(rs12!=null){
                                                                                                             rs12.close();
@@ -1062,6 +1077,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                                                 }
                                                                                             } catch (Exception e) {
                                                                                                 System.out.println("Notif Biaya 11 : "+e);
+                                                                                                fungsi.LogManager.logError(e);
                                                                                             } finally{
                                                                                                 if(rs11!=null){
                                                                                                     rs11.close();
@@ -1070,6 +1086,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                                         }
                                                                                     } catch (Exception e) {
                                                                                         System.out.println("Notif Biaya 10 : "+e);
+                                                                                        fungsi.LogManager.logError(e);
                                                                                     } finally{
                                                                                         if(rs10!=null){
                                                                                             rs10.close();
@@ -1078,6 +1095,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                                 }
                                                                             } catch (Exception e) {
                                                                                 System.out.println("Notif Biaya 9 : "+e);
+                                                                                fungsi.LogManager.logError(e);
                                                                             } finally{
                                                                                 if(rs9!=null){
                                                                                     rs9.close();
@@ -1086,6 +1104,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                         }
                                                                     } catch (Exception e) {
                                                                         System.out.println("Notif Biaya 8 : "+e);
+                                                                        fungsi.LogManager.logError(e);
                                                                     } finally{
                                                                         if(rs8!=null){
                                                                             rs8.close();
@@ -1094,6 +1113,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                 }
                                                             } catch (Exception e) {
                                                                 System.out.println("Notif Biaya 7 : "+e);
+                                                                fungsi.LogManager.logError(e);
                                                             } finally{
                                                                 if(rs7!=null){
                                                                     rs7.close();
@@ -1102,6 +1122,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                         }
                                                     } catch (Exception e) {
                                                         System.out.println("Notif Biaya 6 : "+e);
+                                                        fungsi.LogManager.logError(e);
                                                     } finally{
                                                         if(rs6!=null){
                                                             rs6.close();
@@ -1110,6 +1131,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                 }
                                             } catch (Exception e) {
                                                 System.out.println("Notif Biaya 5 : "+e);
+                                                fungsi.LogManager.logError(e);
                                             } finally{
                                                 if(rs5!=null){
                                                     rs5.close();
@@ -1118,6 +1140,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                         }
                                     } catch (Exception e) {
                                         System.out.println("Notif Biaya 4 : "+e);
+                                        fungsi.LogManager.logError(e);
                                     } finally{
                                         if(rs4!=null){
                                             rs4.close();
@@ -1126,6 +1149,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                 }
                             } catch (Exception e) {
                                 System.out.println("Notif Biaya 3 : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rs3!=null){
                                     rs3.close();
@@ -1134,6 +1158,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                         }
                     } catch (Exception e) {
                         System.out.println("Notif Biaya 2 : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -1144,6 +1169,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                 tabMode.addRow(data);
             } catch (Exception e) {
                 System.out.println("Notif Biaya 1 : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1391,6 +1417,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                                                                 }
                                                                                                             } catch (Exception e) {
                                                                                                                 System.out.println("Notif Modal Awal 13 : "+e);
+                                                                                                                fungsi.LogManager.logError(e);
                                                                                                             } finally{
                                                                                                                 if(rs13!=null){
                                                                                                                     rs13.close();
@@ -1399,6 +1426,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                                                         }
                                                                                                     } catch (Exception e) {
                                                                                                         System.out.println("Notif Modal Awal 12 : "+e);
+                                                                                                        fungsi.LogManager.logError(e);
                                                                                                     } finally{
                                                                                                         if(rs12!=null){
                                                                                                             rs12.close();
@@ -1407,6 +1435,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                                                 }
                                                                                             } catch (Exception e) {
                                                                                                 System.out.println("Notif Modal Awal 11 : "+e);
+                                                                                                fungsi.LogManager.logError(e);
                                                                                             } finally{
                                                                                                 if(rs11!=null){
                                                                                                     rs11.close();
@@ -1415,6 +1444,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                                         }
                                                                                     } catch (Exception e) {
                                                                                         System.out.println("Notif Modal Awal 10 : "+e);
+                                                                                        fungsi.LogManager.logError(e);
                                                                                     } finally{
                                                                                         if(rs10!=null){
                                                                                             rs10.close();
@@ -1423,6 +1453,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                                 }
                                                                             } catch (Exception e) {
                                                                                 System.out.println("Notif Modal Awal 9 : "+e);
+                                                                                fungsi.LogManager.logError(e);
                                                                             } finally{
                                                                                 if(rs9!=null){
                                                                                     rs9.close();
@@ -1431,6 +1462,8 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                         }
                                                                     } catch (Exception e) {
                                                                         System.out.println("Notif Modal Awal 8 : "+e);
+                                                                        fungsi.LogManager.logError(e);
+                                                                        
                                                                     } finally{
                                                                         if(rs8!=null){
                                                                             rs8.close();
@@ -1439,6 +1472,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                 }
                                                             } catch (Exception e) {
                                                                 System.out.println("Notif Modal Awal 7 : "+e);
+                                                                fungsi.LogManager.logError(e);
                                                             } finally{
                                                                 if(rs7!=null){
                                                                     rs7.close();
@@ -1447,6 +1481,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                         }
                                                     } catch (Exception e) {
                                                         System.out.println("Notif Modal Awal 6 : "+e);
+                                                        fungsi.LogManager.logError(e);
                                                     } finally{
                                                         if(rs6!=null){
                                                             rs6.close();
@@ -1455,6 +1490,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                 }
                                             } catch (Exception e) {
                                                 System.out.println("Notif Modal Awal 5 : "+e);
+                                                fungsi.LogManager.logError(e);
                                             } finally{
                                                 if(rs5!=null){
                                                     rs5.close();
@@ -1463,6 +1499,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                         }
                                     } catch (Exception e) {
                                         System.out.println("Notif Modal Awal 4 : "+e);
+                                        fungsi.LogManager.logError(e);
                                     } finally{
                                         if(rs4!=null){
                                             rs4.close();
@@ -1471,6 +1508,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                 }
                             } catch (Exception e) {
                                 System.out.println("Notif Modal Awal 3 : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rs3!=null){
                                     rs3.close();
@@ -1479,6 +1517,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                         }
                     } catch (Exception e) {
                         System.out.println("Notif Modal Awal 2 : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -1489,6 +1528,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                 tabMode2.addRow(data);                
             } catch (Exception e) {
                 System.out.println("Notif Modal Awal 1 : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1737,6 +1777,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                                                                 }
                                                                                                             } catch (Exception e) {
                                                                                                                 System.out.println("Notif Aktiva 13 : "+e);
+                                                                                                                fungsi.LogManager.logError(e);
                                                                                                             } finally{
                                                                                                                 if(rs13!=null){
                                                                                                                     rs13.close();
@@ -1745,6 +1786,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                                                         }
                                                                                                     } catch (Exception e) {
                                                                                                         System.out.println("Notif Aktiva 12 : "+e);
+                                                                                                        fungsi.LogManager.logError(e);
                                                                                                     } finally{
                                                                                                         if(rs12!=null){
                                                                                                             rs12.close();
@@ -1753,6 +1795,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                                                 }
                                                                                             } catch (Exception e) {
                                                                                                 System.out.println("Notif Aktiva 11 : "+e);
+                                                                                                fungsi.LogManager.logError(e);
                                                                                             } finally{
                                                                                                 if(rs11!=null){
                                                                                                     rs11.close();
@@ -1761,6 +1804,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                                         }
                                                                                     } catch (Exception e) {
                                                                                         System.out.println("Notif Aktiva 10 : "+e);
+                                                                                        fungsi.LogManager.logError(e);
                                                                                     } finally{
                                                                                         if(rs10!=null){
                                                                                             rs10.close();
@@ -1769,6 +1813,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                                 }
                                                                             } catch (Exception e) {
                                                                                 System.out.println("Notif Aktiva 9 : "+e);
+                                                                                fungsi.LogManager.logError(e);
                                                                             } finally{
                                                                                 if(rs9!=null){
                                                                                     rs9.close();
@@ -1777,6 +1822,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                         }
                                                                     } catch (Exception e) {
                                                                         System.out.println("Notif Aktiva 8 : "+e);
+                                                                        fungsi.LogManager.logError(e);
                                                                     } finally{
                                                                         if(rs8!=null){
                                                                             rs8.close();
@@ -1785,6 +1831,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                 }
                                                             } catch (Exception e) {
                                                                 System.out.println("Notif Aktiva 7 : "+e);
+                                                                fungsi.LogManager.logError(e);
                                                             } finally{
                                                                 if(rs7!=null){
                                                                     rs7.close();
@@ -1793,6 +1840,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                         }
                                                     } catch (Exception e) {
                                                         System.out.println("Notif Aktiva 6 : "+e);
+                                                        fungsi.LogManager.logError(e);
                                                     } finally{
                                                         if(rs6!=null){
                                                             rs6.close();
@@ -1801,6 +1849,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                 }
                                             } catch (Exception e) {
                                                 System.out.println("Notif Aktiva 5 : "+e);
+                                                fungsi.LogManager.logError(e);
                                             } finally{
                                                 if(rs5!=null){
                                                     rs5.close();
@@ -1809,6 +1858,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                         }
                                     } catch (Exception e) {
                                         System.out.println("Notif Aktiva 4 : "+e);
+                                        fungsi.LogManager.logError(e);
                                     } finally{
                                         if(rs4!=null){
                                             rs4.close();
@@ -1817,6 +1867,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                 }
                             } catch (Exception e) {
                                 System.out.println("Notif Aktiva 3 : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rs3!=null){
                                     rs3.close();
@@ -1825,6 +1876,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                         }
                     } catch (Exception e) {
                         System.out.println("Notif Aktiva 2 : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -1835,6 +1887,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                 tabMode3.addRow(data); 
             } catch (Exception e) {
                 System.out.println("Notifikasi Aktiva 1 : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -2078,6 +2131,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                                                                 }
                                                                                                             } catch (Exception e) {
                                                                                                                 System.out.println("Notif Pasiva 13 : "+e);
+                                                                                                                fungsi.LogManager.logError(e);
                                                                                                             } finally{
                                                                                                                 if(rs13!=null){
                                                                                                                     rs13.close();
@@ -2086,6 +2140,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                                                         }
                                                                                                     } catch (Exception e) {
                                                                                                         System.out.println("Notif Pasiva 12 : "+e);
+                                                                                                        fungsi.LogManager.logError(e);
                                                                                                     } finally{
                                                                                                         if(rs12!=null){
                                                                                                             rs12.close();
@@ -2094,6 +2149,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                                                 }
                                                                                             } catch (Exception e) {
                                                                                                 System.out.println("Notif Pasiva 11 : "+e);
+                                                                                                fungsi.LogManager.logError(e);
                                                                                             } finally{
                                                                                                 if(rs11!=null){
                                                                                                     rs11.close();
@@ -2102,6 +2158,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                                         }
                                                                                     } catch (Exception e) {
                                                                                         System.out.println("Notif Pasiva 10 : "+e);
+                                                                                        fungsi.LogManager.logError(e);
                                                                                     } finally{
                                                                                         if(rs10!=null){
                                                                                             rs10.close();
@@ -2110,6 +2167,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                                 }
                                                                             } catch (Exception e) {
                                                                                 System.out.println("Notif Pasiva 9 : "+e);
+                                                                                fungsi.LogManager.logError(e);
                                                                             } finally{
                                                                                 if(rs9!=null){
                                                                                     rs9.close();
@@ -2118,6 +2176,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                         }
                                                                     } catch (Exception e) {
                                                                         System.out.println("Notif Pasiva 8 : "+e);
+                                                                        fungsi.LogManager.logError(e);
                                                                     } finally{
                                                                         if(rs8!=null){
                                                                             rs8.close();
@@ -2126,6 +2185,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                                 }
                                                             } catch (Exception e) {
                                                                 System.out.println("Notif Pasiva 7 : "+e);
+                                                                fungsi.LogManager.logError(e);
                                                             } finally{
                                                                 if(rs7!=null){
                                                                     rs7.close();
@@ -2134,6 +2194,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                         }
                                                     } catch (Exception e) {
                                                         System.out.println("Notif Pasiva 6 : "+e);
+                                                        fungsi.LogManager.logError(e);
                                                     } finally{
                                                         if(rs6!=null){
                                                             rs6.close();
@@ -2142,6 +2203,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                                 }
                                             } catch (Exception e) {
                                                 System.out.println("Notif Pasiva 5 : "+e);
+                                                fungsi.LogManager.logError(e);
                                             } finally{
                                                 if(rs5!=null){
                                                     rs5.close();
@@ -2150,6 +2212,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                         }
                                     } catch (Exception e) {
                                         System.out.println("Notif Pasiva 4 : "+e);
+                                        fungsi.LogManager.logError(e);
                                     } finally{
                                         if(rs4!=null){
                                             rs4.close();
@@ -2158,6 +2221,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                 }
                             } catch (Exception e) {
                                 System.out.println("Notif Pasiva 3 : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rs3!=null){
                                     rs3.close();
@@ -2166,6 +2230,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                         }
                     } catch (Exception e) {
                         System.out.println("Notif Pasiva 2 : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -2176,6 +2241,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                 tabMode3.addRow(data);    
             } catch (Exception e) {
                 System.out.println("Notifikasi Pasiva 1: "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -2184,6 +2250,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
             
         } catch (Exception e) {
             System.out.println("Notifikasi : "+e);
+            fungsi.LogManager.logError(e);
         }        
     }
     

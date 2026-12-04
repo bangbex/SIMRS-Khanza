@@ -527,7 +527,7 @@ public class DlgKecamatan extends javax.swing.JDialog {
                     iyembuilder.append("{\"NamaKec\":\"").append(rs.getString(1)).append("\",\"KodeKec\":\"").append(rs.getString(2)).append("\"},");
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -597,7 +597,7 @@ public class DlgKecamatan extends javax.swing.JDialog {
                 }
             }
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         } finally {
             if (myObj != null) try { myObj.close(); } catch (Exception e) {}
             response = null;
@@ -632,7 +632,7 @@ public class DlgKecamatan extends javax.swing.JDialog {
             }
             myObj.close();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         } finally {
             if (myObj != null) try { myObj.close(); } catch (Exception e) {}
             response = null;

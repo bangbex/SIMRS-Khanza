@@ -21,7 +21,7 @@ public class ApiKemenkesSITT {
         try {            
             pass = koneksiDB.PASSSITT();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
     }
     
@@ -36,7 +36,7 @@ public class ApiKemenkesSITT {
             }
             Key=sb.toString();            
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
 	return Key;
     }

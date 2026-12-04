@@ -186,7 +186,7 @@ public class frmSmsView extends javax.swing.JFrame {
             panelStatus1.setStatusKoneksi(PanelStatus.TERSAMBUNG,"Service tersedia");
         } catch (Exception ex) {
             panelStatus1.setStatusKoneksi(PanelStatus.TERSAMBUNG,"Catatan saat mulai Service");
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
 
     }//GEN-LAST:event_BtnServiceActionPerformed

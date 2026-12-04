@@ -43,7 +43,7 @@ public class ApiApotekBPJS {
             Key = koneksiDB.SECRETKEYAPIAPOTEKBPJS();
             Consid = koneksiDB.CONSIDAPIAPOTEKBPJS();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
     }
 

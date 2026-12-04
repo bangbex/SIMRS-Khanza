@@ -48,7 +48,7 @@ public class ApiCareStream {
         try {
             URL = koneksiDB.URLCARESTREAM();
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
     
@@ -111,7 +111,7 @@ public class ApiCareStream {
                     JOptionPane.showMessageDialog(null,stringbalik);
                 }
              } catch (Exception e) {
-                 System.out.println("Notif : "+e);
+                 fungsi.LogManager.logError(e);
                  if(e.toString().contains("UnknownHostException")||e.toString().contains("404")){
                     JOptionPane.showMessageDialog(null,"Koneksi ke server Care Stream terputus...!");
                  }
@@ -124,7 +124,7 @@ public class ApiCareStream {
                  }
              }
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
             if(ex.toString().contains("UnknownHostException")||ex.toString().contains("404")){
                 JOptionPane.showMessageDialog(null,"Koneksi ke server Care Stream terputus...!");
             }
@@ -192,7 +192,7 @@ public class ApiCareStream {
                     JOptionPane.showMessageDialog(null,stringbalik);
                 }
              } catch (Exception e) {
-                 System.out.println("Notif : "+e);
+                 fungsi.LogManager.logError(e);
                  if(e.toString().contains("UnknownHostException")||e.toString().contains("404")){
                     JOptionPane.showMessageDialog(null,"Koneksi ke server Care Stream terputus...!");
                  }
@@ -205,7 +205,7 @@ public class ApiCareStream {
                  }
              }
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
             if(ex.toString().contains("UnknownHostException")||ex.toString().contains("404")){
                 JOptionPane.showMessageDialog(null,"Koneksi ke server Care Stream terputus...!");
             }

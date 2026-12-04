@@ -2523,7 +2523,7 @@ public final class DlgDataTB extends javax.swing.JDialog {
                 }
                 myObj.close();
             } catch (Exception ex) {
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
             }finally {
                 if (myObj != null) try { myObj.close(); } catch (Exception e) {}
                 response = null;
@@ -2563,7 +2563,7 @@ public final class DlgDataTB extends javax.swing.JDialog {
                     }
                     myObj.close();
                 } catch (Exception ex) {
-                    System.out.println("Notifikasi : "+ex);
+                    fungsi.LogManager.logError(ex);
                 }
             }
         }
@@ -2608,7 +2608,7 @@ public final class DlgDataTB extends javax.swing.JDialog {
                     }
                     myObj.close();
                 } catch (Exception ex) {
-                    System.out.println("Notifikasi : "+ex);
+                    fungsi.LogManager.logError(ex);
                 }
             }
         }
@@ -2641,7 +2641,7 @@ public final class DlgDataTB extends javax.swing.JDialog {
                     }
                     myObj.close();
                 } catch (Exception ex) {
-                    System.out.println("Notifikasi : "+ex);
+                    fungsi.LogManager.logError(ex);
                 }
             }
         }
@@ -3290,7 +3290,7 @@ public final class DlgDataTB extends javax.swing.JDialog {
                     Propinsi.setText(rs.getString("nm_prop"));    
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -3300,7 +3300,7 @@ public final class DlgDataTB extends javax.swing.JDialog {
                 }
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
 

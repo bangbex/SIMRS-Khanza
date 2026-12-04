@@ -354,7 +354,7 @@ public final class PCareClubProlanis extends javax.swing.JDialog {
                 JOptionPane.showMessageDialog(null,nameNode.path("message").asText());                
             }  
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
             if(ex.toString().contains("UnknownHostException")){
                 JOptionPane.showMessageDialog(null,"Koneksi ke server PCare terputus...!");
             }else if(ex.toString().contains("500")){

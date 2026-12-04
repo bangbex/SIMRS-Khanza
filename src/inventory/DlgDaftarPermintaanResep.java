@@ -3520,7 +3520,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     }
 
                     Map<String, Object> param = new HashMap<>();  
@@ -3636,7 +3636,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     }
 
                     Map<String, Object> param = new HashMap<>();  
@@ -4335,7 +4335,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                             }
                             LCount.setText(""+i);
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -4662,7 +4662,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                 } 
                             }               
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -4753,7 +4753,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                 }
                             }   
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -5001,7 +5001,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                     
                 LCount.setText(""+i++);
             } catch(Exception ex){
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -5226,7 +5226,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                     
                 LCount.setText(""+i++);
             } catch(Exception ex){
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -5323,7 +5323,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                 }
                             }               
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -5408,7 +5408,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                 }
                             }      
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -5629,7 +5629,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                     
                 LCount.setText(""+i++);
             } catch(Exception ex){
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -5826,7 +5826,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                     
                 LCount.setText(""+i++);
             } catch(Exception ex){
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -5923,7 +5923,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                 } 
                             }               
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -6008,7 +6008,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                                 } 
                             }
                         } catch(Exception ex){
-                            System.out.println("Notifikasi : "+ex);
+                            fungsi.LogManager.logError(ex);
                         } finally{
                             if(rs!=null){
                                 rs.close();
@@ -6163,7 +6163,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                     
                 LCount.setText(""+i++);
             } catch(Exception ex){
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -6294,7 +6294,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                     
                 LCount.setText(""+i++);
             } catch(Exception ex){
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
             } finally{
                 if(rs!=null){
                     rs.close();

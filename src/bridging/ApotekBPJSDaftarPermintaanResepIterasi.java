@@ -846,7 +846,7 @@ public final class ApotekBPJSDaftarPermintaanResepIterasi extends javax.swing.JD
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -878,7 +878,7 @@ public final class ApotekBPJSDaftarPermintaanResepIterasi extends javax.swing.JD
                         LoadHTMLPhoto.setText("<html><body><center><br><br><font face='tahoma' size='2' color='#434343'>Kosong</font></center></body></html>");
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -888,7 +888,7 @@ public final class ApotekBPJSDaftarPermintaanResepIterasi extends javax.swing.JD
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } 
         }
     }

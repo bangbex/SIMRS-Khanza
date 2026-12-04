@@ -558,7 +558,7 @@ public class DlgPengeluaranApotek extends javax.swing.JDialog {
                                     tbDokter.setValueAt(rsstok.getDouble("dasar"), tbDokter.getSelectedRow(),6);
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rsstok!=null){
                                     rsstok.close();
@@ -569,7 +569,7 @@ public class DlgPengeluaranApotek extends javax.swing.JDialog {
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     }
                 }
                 try {                                     

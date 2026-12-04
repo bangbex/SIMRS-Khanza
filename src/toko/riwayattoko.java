@@ -74,7 +74,7 @@ public class riwayattoko {
                 }
             }          
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);  
+            fungsi.LogManager.logError(ex);  
         }            
    }
 }

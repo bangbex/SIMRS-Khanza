@@ -1541,7 +1541,7 @@ public class frmUtama extends javax.swing.JFrame {
                 TerapiObat.setText(terapiobat.equals("")?"Tidak Ada":terapiobat);
                 BMHP.setText(bmhp.equals("")?"Tidak Ada":bmhp);
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rscari!=null){
                     rscari.close();

@@ -1374,7 +1374,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                     kelas_lab="Yes";
                 } 
             } catch (Exception e) {
-                System.out.println(e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rsset_tarif!=null){
                     rsset_tarif.close();
@@ -1384,7 +1384,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                 }
             } 
         } catch (Exception e) {
-            System.out.println(e);
+            fungsi.LogManager.logError(e);
         } 
         
         if(koneksiDB.CARICEPAT().equals("aktif")){
@@ -1592,7 +1592,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                                 });
                             }
                         } catch (Exception e) {
-                            System.out.println("Notifikasi : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rstampil!=null){
                                 rstampil.close();
@@ -1621,7 +1621,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                                 });
                             }
                         } catch (Exception e) {
-                            System.out.println("Notifikasi : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rstampil!=null){
                                 rstampil.close();
@@ -1650,7 +1650,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                                 });
                             }
                         } catch (Exception e) {
-                            System.out.println("Notifikasi : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rstampil!=null){
                                 rstampil.close();
@@ -1679,7 +1679,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                                 });
                             }
                         } catch (Exception e) {
-                            System.out.println("Notifikasi : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rstampil!=null){
                                 rstampil.close();
@@ -1692,7 +1692,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                 }
             }
         } catch (Exception e) {
-            System.out.println("Error Detail : "+e);
+            fungsi.LogManager.logError(e);
         }
         
     }
@@ -1732,7 +1732,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                                 });
                             }
                         } catch (Exception e) {
-                            System.out.println("Notifikasi : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rstampil!=null){
                                 rstampil.close();
@@ -1770,7 +1770,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                                 });
                             }
                         } catch (Exception e) {
-                            System.out.println("Notifikasi : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rstampil!=null){
                                 rstampil.close();
@@ -1808,7 +1808,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                                 });
                             }
                         } catch (Exception e) {
-                            System.out.println("Notifikasi : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rstampil!=null){
                                 rstampil.close();
@@ -1846,7 +1846,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                                 });
                             }
                         } catch (Exception e) {
-                            System.out.println("Notifikasi : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rstampil!=null){
                                 rstampil.close();
@@ -1859,7 +1859,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                 }
             }
         } catch (Exception e) {
-            System.out.println("Error Detail : "+e);
+            fungsi.LogManager.logError(e);
         }
         
     }
@@ -1923,7 +1923,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                                     }   
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rstindakan!=null){
                                     rstindakan.close();
@@ -1934,7 +1934,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notifikasi : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rstampil!=null){
                             rstampil.close();
@@ -1946,7 +1946,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                 }
             }
         } catch (Exception e) {
-            System.out.println("Error Detail : "+e);
+            fungsi.LogManager.logError(e);
         }
         
     }
@@ -1992,7 +1992,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                                         
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rstindakan!=null){
                                     rstindakan.close();
@@ -2003,7 +2003,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notifikasi : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rstampil!=null){
                             rstampil.close();
@@ -2015,7 +2015,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                 }
             }
         } catch (Exception e) {
-            System.out.println("Error Detail : "+e);
+            fungsi.LogManager.logError(e);
         }
         
     }
@@ -2061,7 +2061,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                                         
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rstindakan!=null){
                                     rstindakan.close();
@@ -2072,7 +2072,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notifikasi : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rstampil!=null){
                             rstampil.close();
@@ -2084,7 +2084,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                 }
             }
         } catch (Exception e) {
-            System.out.println("Error Detail : "+e);
+            fungsi.LogManager.logError(e);
         }
         
     }
@@ -2130,7 +2130,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                                         
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rstindakan!=null){
                                     rstindakan.close();
@@ -2141,7 +2141,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                             }
                         }
                     } catch (Exception e) {
-                        System.out.println("Notifikasi : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rstampil!=null){
                             rstampil.close();
@@ -2153,7 +2153,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                 }
             }
         } catch (Exception e) {
-            System.out.println("Error Detail : "+e);
+            fungsi.LogManager.logError(e);
         }
         
     }
@@ -2191,7 +2191,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                                     keterangan=rslica.getString("temp6");
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rslica!=null){
                                     rslica.close();
@@ -2209,7 +2209,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                             });
                         }
                     } catch (Exception e) {
-                        System.out.println("Notifikasi : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rstampil!=null){
                             rstampil.close();
@@ -2221,7 +2221,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                 }
             }
         } catch (Exception e) {
-            System.out.println("Error Detail : "+e);
+                fungsi.LogManager.logError(e);
         }
         
     }
@@ -2269,7 +2269,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                                     keterangan=rslica.getString("temp6");
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             } finally{
                                 if(rslica!=null){
                                     rslica.close();
@@ -2288,7 +2288,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                             });
                         }
                     } catch (Exception e) {
-                        System.out.println("Notifikasi : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rstampil!=null){
                             rstampil.close();
@@ -2300,7 +2300,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                 }
             }
         } catch (Exception e) {
-            System.out.println("Error Detail : "+e);
+               fungsi.LogManager.logError(e);
         }
         
     }
@@ -2338,7 +2338,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                             tabMode.addRow(new Object[]{false,rslica.getString("temp2"),"","","","","",0,0,0,0,0,0,0,0,""});
                         }
                     } catch (Exception e) {
-                        System.out.println("Notifikasi : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rstampil!=null){
                             rstampil.close();
@@ -2349,7 +2349,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                     }  
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rslica!=null){
                     rslica.close();
@@ -2359,7 +2359,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                 }
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
         
     }
@@ -2431,7 +2431,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                     Alamat.setText(rstindakan.getString("alamat"));
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rstindakan!=null){
                     rstindakan.close();
@@ -2441,7 +2441,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                 }
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
         TUmur.setText(Umur.getText());
     }
@@ -2523,7 +2523,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                     NmDokterPj.setText(Sequel.CariDokter(rssetpj.getString(1)));
                 }
             } catch (Exception e) {
-                System.out.println(e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rssetpj!=null){
                     rssetpj.close();
@@ -2533,7 +2533,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                 }
             }              
         } catch (Exception e) {
-            System.out.println(e);
+            fungsi.LogManager.logError(e);
         }
 
         if(noorder.equals("")){
@@ -2693,7 +2693,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                     tabMode2.addRow(new Object[]{false,rstindakan.getString(1),rstindakan.getString(2),rstindakan.getDouble(3),rstindakan.getDouble(4),rstindakan.getDouble(5),rstindakan.getDouble(6),rstindakan.getDouble(7),rstindakan.getDouble(8),rstindakan.getDouble(9),rstindakan.getDouble(10)});
                 }
             } catch (Exception e) {
-                System.out.println("Notifikasi : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rstindakan!=null){
                     rstindakan.close();
@@ -2703,7 +2703,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                 }
             }
         }catch(Exception e){
-            System.out.println("Notifikasi : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
     
@@ -2725,7 +2725,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                     tabMode2.addRow(new Object[]{true,rstindakan.getString(1),rstindakan.getString(2),rstindakan.getDouble(3),rstindakan.getDouble(4),rstindakan.getDouble(5),rstindakan.getDouble(6),rstindakan.getDouble(7),rstindakan.getDouble(8),rstindakan.getDouble(9),rstindakan.getDouble(10)});
                 }
             } catch (Exception e) {
-                System.out.println("Notifikasi : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rstindakan!=null){
                     rstindakan.close();
@@ -2735,7 +2735,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                 }                
             }
         }catch(Exception e){
-            System.out.println("Notifikasi : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
 
@@ -2758,7 +2758,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                     NmDokterPj.setText(Sequel.CariDokter(rssetpj.getString(1)));
                 }
             } catch (Exception e) {
-                System.out.println(e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rssetpj!=null){
                     rssetpj.close();
@@ -2768,7 +2768,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                 }
             }              
         } catch (Exception e) {
-            System.out.println(e);
+            fungsi.LogManager.logError(e);
         }
         isPsien();
         runBackground(() ->tampilkanOrder(order));
@@ -2793,7 +2793,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                     NmDokterPj.setText(Sequel.CariDokter(rssetpj.getString(1)));
                 }
             } catch (Exception e) {
-                System.out.println(e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rssetpj!=null){
                     rssetpj.close();
@@ -2803,7 +2803,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                 }
             }              
         } catch (Exception e) {
-            System.out.println(e);
+            fungsi.LogManager.logError(e);
         }
         isPsien();
         tampiltarif(order);
@@ -2824,7 +2824,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                     NmDokterPj.setText(Sequel.CariDokter(rssetpj.getString(1)));
                 }
             } catch (Exception e) {
-                System.out.println(e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rssetpj!=null){
                     rssetpj.close();
@@ -2834,7 +2834,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                 }
             }              
         } catch (Exception e) {
-            System.out.println(e);
+            fungsi.LogManager.logError(e);
         }
         isPsien();
         tampiltarif(order);
@@ -2855,7 +2855,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                     NmDokterPj.setText(Sequel.CariDokter(rssetpj.getString(1)));
                 }
             } catch (Exception e) {
-                System.out.println(e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rssetpj!=null){
                     rssetpj.close();
@@ -2865,7 +2865,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                 }
             }              
         } catch (Exception e) {
-            System.out.println(e);
+            fungsi.LogManager.logError(e);
         }
         isPsien();
         tampiltarif(order);
@@ -2886,7 +2886,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                     NmDokterPj.setText(Sequel.CariDokter(rssetpj.getString(1)));
                 }
             } catch (Exception e) {
-                System.out.println(e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rssetpj!=null){
                     rssetpj.close();
@@ -2896,7 +2896,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                 }
             }              
         } catch (Exception e) {
-            System.out.println(e);
+            fungsi.LogManager.logError(e);
         }
         isPsien();
         tampiltarif(order);
@@ -2917,7 +2917,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                     NmDokterPj.setText(Sequel.CariDokter(rssetpj.getString(1)));
                 }
             } catch (Exception e) {
-                System.out.println(e);
+               fungsi.LogManager.logError(e);
             } finally{
                 if(rssetpj!=null){
                     rssetpj.close();
@@ -2927,7 +2927,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                 }
             }              
         } catch (Exception e) {
-            System.out.println(e);
+            fungsi.LogManager.logError(e);
         }
         isPsien();
         tampiltarif(order);
@@ -2948,7 +2948,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                     NmDokterPj.setText(Sequel.CariDokter(rssetpj.getString(1)));
                 }
             } catch (Exception e) {
-                System.out.println(e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rssetpj!=null){
                     rssetpj.close();
@@ -2958,7 +2958,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                 }
             }              
         } catch (Exception e) {
-            System.out.println(e);
+            fungsi.LogManager.logError(e);
         }
         isPsien();
         tampiltarif(order);
@@ -2979,7 +2979,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                     NmDokterPj.setText(Sequel.CariDokter(rssetpj.getString(1)));
                 }
             } catch (Exception e) {
-                System.out.println(e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rssetpj!=null){
                     rssetpj.close();
@@ -2989,7 +2989,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                 }
             }              
         } catch (Exception e) {
-            System.out.println(e);
+            fungsi.LogManager.logError(e);
         }
         isPsien();
         tampiltarif(order);
@@ -3096,7 +3096,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                             }                           
                         } catch (Exception e) {
                             sukses=false;
-                            System.out.println("Notifikasi 2 : "+e);
+                            fungsi.LogManager.logError(e);
                         } 
                     }                        
                 }
@@ -3118,10 +3118,10 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
                     if(ttlpendapatan>0){
                         if(Sequel.menyimpantf("tampjurnal","'"+akuntindakanlaborat.getSuspen_Piutang_Laborat_Ranap()+"','Suspen Piutang Laborat Ranap','"+ttlpendapatan+"','0'","debet=debet+'"+(ttlpendapatan)+"'","kd_rek='"+akuntindakanlaborat.getSuspen_Piutang_Laborat_Ranap()+"'")==false){
                             sukses=false;
-                        }    
+                        }   
                         if(Sequel.menyimpantf("tampjurnal","'"+akuntindakanlaborat.getLaborat_Ranap()+"','Pendapatan Laborat Rawat Inap','0','"+ttlpendapatan+"'","kredit=kredit+'"+(ttlpendapatan)+"'","kd_rek='"+akuntindakanlaborat.getLaborat_Ranap()+"'")==false){
                             sukses=false;
-                        }                                 
+                        }  
                     }
                     if(ttljmdokter>0){
                         if(Sequel.menyimpantf("tampjurnal","'"+akuntindakanlaborat.getBeban_Jasa_Medik_Dokter_Laborat_Ranap()+"','Beban Jasa Medik Dokter Laborat Ranap','"+ttljmdokter+"','0'","debet=debet+'"+(ttljmdokter)+"'","kd_rek='"+akuntindakanlaborat.getBeban_Jasa_Medik_Dokter_Laborat_Ranap()+"'")==false){
@@ -3264,7 +3264,7 @@ private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRS
             }
             Sequel.AutoComitTrue();  
         } catch (Exception e) {
-            System.out.println(e);
+            fungsi.LogManager.logError(e);
         }    
         ChkJln.setSelected(true);
     }

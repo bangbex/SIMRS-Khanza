@@ -765,7 +765,7 @@ private void ppHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST
                       Sequel.AutoComitTrue();
                   }   
                } catch (Exception e) {
-                   System.out.println("Notif : "+e);
+                   fungsi.LogManager.logError(e);
                } finally{
                    if(rs!=null){
                        rs.close();
@@ -978,7 +978,7 @@ private void ppHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST
                         tabMode.addRow(new Object[]{"","Akun Aset :",rs.getString("akun_aset"),"Total :","","",Valid.SetAngka(rs.getDouble("totalhibah"))});
                         totalhibah=totalhibah+rs.getDouble("totalhibah");
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -990,7 +990,7 @@ private void ppHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST
                 }                
                 LTotal.setText(Valid.SetAngka(totalhibah));
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();

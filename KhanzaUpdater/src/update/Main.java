@@ -57,7 +57,7 @@ public static String version,URLSERVER,versionURL;
               propConfig.loadFromXML(new FileInputStream("settingupdate/config.xml"));
             URLSERVER=propConfig.getProperty("URLSERVERUPDATE");
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
         versionURL= "http://"+URLSERVER+"/version.html";
         String data = getData(versionURL);

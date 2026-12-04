@@ -359,7 +359,7 @@ public final class SisruteCekReferensiAlasanRujuk extends javax.swing.JDialog {
                 JOptionPane.showMessageDialog(null,root.path("detail").asText());                 
             }   
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
             if(ex.toString().contains("UnknownHostException")){
                 JOptionPane.showMessageDialog(rootPane,"Koneksi ke server Kemenkes terputus....!");
             }else if(ex.toString().contains("404")){

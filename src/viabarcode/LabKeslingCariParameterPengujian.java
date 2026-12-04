@@ -467,7 +467,7 @@ public final class LabKeslingCariParameterPengujian extends javax.swing.JDialog 
             if(ex.toString().contains("java.io.FileNotFoundException")){
                 runBackground(() ->tampil());
             }else{
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
             }
         } finally {
             if (myObj != null) try { myObj.close(); } catch (Exception e) {}

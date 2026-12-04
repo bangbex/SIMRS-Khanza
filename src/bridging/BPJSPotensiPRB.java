@@ -414,7 +414,7 @@ public final class BPJSPotensiPRB extends javax.swing.JDialog {
                 System.out.println("Notif : "+nameNode.path("message").asText());              
             }   
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
             if(ex.toString().contains("UnknownHostException")){
                 JOptionPane.showMessageDialog(rootPane,"Koneksi ke server BPJS terputus...!");
             }

@@ -83,7 +83,7 @@ public class ApiBRI {
                    urlapi=rs.getString("urlapi");
                }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -93,7 +93,7 @@ public class ApiBRI {
                 }
             }
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
     }
 
@@ -147,7 +147,7 @@ public class ApiBRI {
             root = mapper.readTree(token);
             token=root.path("access_token").asText();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
         return token;
     }
@@ -158,7 +158,7 @@ public class ApiBRI {
             System.out.println("Payload : "+"path="+path+"&verb="+verb+"&token=Bearer "+token+"&timestamp="+timestamp+"&body="+body);
             signature=generateHmacSHA256Signature("path="+path+"&verb="+verb+"&token=Bearer "+token+"&timestamp="+timestamp+"&body="+body,consumer_secret);
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
         return signature;
     }
@@ -217,7 +217,7 @@ public class ApiBRI {
         } catch (Exception ex) {
             status=false;
             JOptionPane.showMessageDialog(null,"Tagihan BRIVA "+norawat+" sebesar "+Valid.SetAngka(Double.parseDouble(bayar))+" gagal dibuat..!");
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
         return status;
     }
@@ -285,7 +285,7 @@ public class ApiBRI {
             json = mapper.readTree(restTemplate.exchange(urlapi+"/v1/briva", HttpMethod.DELETE, requestEntity, String.class).getBody()).toString();
             System.out.println("Respon : "+json);
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
     }
 
@@ -318,7 +318,7 @@ public class ApiBRI {
             status = response.asBoolean();
         } catch (Exception ex) {
             status=false;
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
         return status;
     }
@@ -352,7 +352,7 @@ public class ApiBRI {
             status = response.asBoolean();
         } catch (Exception ex) {
             status=false;
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
         return status;
     }

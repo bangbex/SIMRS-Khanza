@@ -927,7 +927,7 @@ public final class ApotekBPJSInputResepObat extends javax.swing.JDialog {
                                 }
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         }
                         tbObat.setValueAt(sisacari,tbObat.getSelectedRow(),9);
                     }
@@ -970,7 +970,7 @@ public final class ApotekBPJSInputResepObat extends javax.swing.JDialog {
                                     }
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             }
                             tbObat.setValueAt(sisacari,tbObat.getSelectedRow(),9);
                         }
@@ -1455,7 +1455,7 @@ private void BtnSimpanActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
                                     }
                                 }
                             } catch (Exception e) {
-                                System.out.println("Notif : "+e);
+                                fungsi.LogManager.logError(e);
                             }
                             tbDetailObatRacikan.setValueAt(sisacari,tbDetailObatRacikan.getSelectedRow(),10);
                         }
@@ -1504,7 +1504,7 @@ private void BtnSimpanActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
                                 }
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         }
                         tbDetailObatRacikan.setValueAt(sisacari,tbDetailObatRacikan.getSelectedRow(),10);
                     }

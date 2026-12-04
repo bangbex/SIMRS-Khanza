@@ -37,31 +37,31 @@ public class SatuSehatCekNIK {
         try {
             link=koneksiDB.URLFHIRSATUSEHAT();
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }  
         
         try {
             dataPropinsi = new FileReader("./cache/propinsi.iyem");
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         } 
         
         try {
             dataKabupaten = new FileReader("./cache/kabupaten.iyem");
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         } 
         
         try {
             dataKecamatan= new FileReader("./cache/kecamatan.iyem");
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         } 
         
         try {
             dataKelurahan= new FileReader("./cache/kelurahan.iyem");
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         } 
     }
     

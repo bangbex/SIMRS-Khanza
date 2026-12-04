@@ -1180,7 +1180,7 @@ public final class sekuel {
         try {
             connect.rollback();
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
             JOptionPane.showMessageDialog(null,"Gagal melakukan rollback..!");
         }
     }

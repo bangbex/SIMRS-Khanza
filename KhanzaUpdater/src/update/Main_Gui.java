@@ -252,7 +252,7 @@ private final static  Properties propServ = new Properties();
             propServ.loadFromXML(new FileInputStream("settingupdate/config.xml"));
             URLSERVER=propServ.getProperty("URLSERVERUPDATE");
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
         String path = "http://"+URLSERVER+"/url.php";
         URL url = new URL(path);

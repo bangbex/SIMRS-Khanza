@@ -785,7 +785,7 @@ public class frmPengaduan extends javax.swing.JFrame {
                         Email.setText(rs.getString("email"));
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -795,7 +795,7 @@ public class frmPengaduan extends javax.swing.JFrame {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             }
             
             TambahanPesan.setText(tbPengaduan.getValueAt(tbPengaduan.getSelectedRow(),5).toString());

@@ -1327,7 +1327,7 @@ public final class RMSkriningMPPFormA extends javax.swing.JDialog {
                             masalahidentifikasi=rs2.getString("nama_masalah")+", "+masalahidentifikasi;
                         }
                     } catch (Exception e) {
-                        System.out.println("Notif : "+e);
+                        fungsi.LogManager.logError(e);
                     } finally{
                         if(rs2!=null){
                             rs2.close();
@@ -1668,7 +1668,7 @@ public final class RMSkriningMPPFormA extends javax.swing.JDialog {
                         masalahidentifikasi=rs2.getString("nama_masalah")+", "+masalahidentifikasi;
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs2!=null){
                         rs2.close();
@@ -1678,7 +1678,7 @@ public final class RMSkriningMPPFormA extends javax.swing.JDialog {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             }
             param.put("masalah",masalahidentifikasi);  
             Valid.MyReportqry("rptCetakEvaluasiAwalMPP.jasper","report","::[ Laporan Evaluasi Awal Manajer Pelayanan Pasien ]::",
@@ -2011,7 +2011,7 @@ public final class RMSkriningMPPFormA extends javax.swing.JDialog {
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -2079,7 +2079,7 @@ public final class RMSkriningMPPFormA extends javax.swing.JDialog {
                         tabModeMasalah.addRow(new Object[]{true,rs.getString(1),rs.getString(2)});
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -2089,7 +2089,7 @@ public final class RMSkriningMPPFormA extends javax.swing.JDialog {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             }
         }
     }
@@ -2123,7 +2123,7 @@ public final class RMSkriningMPPFormA extends javax.swing.JDialog {
                     Kamar.setText(rs.getString("kamar")+" "+rs.getString("nm_bangsal"));
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -2133,7 +2133,7 @@ public final class RMSkriningMPPFormA extends javax.swing.JDialog {
                 }
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
     
@@ -2177,7 +2177,7 @@ public final class RMSkriningMPPFormA extends javax.swing.JDialog {
                     iyembuilder.append("{\"KodeMasalah\":\""+rs.getString(1)+"\",\"NamaMasalah\":\""+rs.getString(2)+"\"},");
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -2292,7 +2292,7 @@ public final class RMSkriningMPPFormA extends javax.swing.JDialog {
                         tabModeDetailMasalah.addRow(new Object[]{rs.getString(1),rs.getString(2)});
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -2302,7 +2302,7 @@ public final class RMSkriningMPPFormA extends javax.swing.JDialog {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             }
         }
     }

@@ -438,7 +438,7 @@ public final class MandiriCariKodeTransaksiTujuanTransfer extends javax.swing.JD
             if(ex.toString().contains("java.io.FileNotFoundException")){
                 tampil();
             }else{
-                System.out.println("Notifikasi : "+ex);
+                fungsi.LogManager.logError(ex);
             }
         }finally {
             if (myObj != null) try { myObj.close(); } catch (Exception e) {}

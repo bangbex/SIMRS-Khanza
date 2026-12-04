@@ -147,7 +147,7 @@ public final class SatuSehatKirimQRTelaahFarmasi extends javax.swing.JDialog {
         try {
             link=koneksiDB.URLFHIRSATUSEHAT();
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }   
         
         HTMLEditorKit kit = new HTMLEditorKit();
@@ -1084,7 +1084,7 @@ public final class SatuSehatKirimQRTelaahFarmasi extends javax.swing.JDialog {
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();

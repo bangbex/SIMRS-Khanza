@@ -1538,7 +1538,7 @@ private void btnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_b
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1554,7 +1554,7 @@ private void btnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_b
                       "</table>"+
                     "</html>");
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         } 
         this.setCursor(Cursor.getDefaultCursor());
         
@@ -1681,7 +1681,7 @@ private void btnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_b
                     htmlContent.append("<tr class='isi'><td>").append(rs.getString("kd_rek")).append("</td><td>").append(rs.getString("nm_rek")).append("</td><td align='right'>").append(Valid.SetAngka(saldoawaljanuari)).append("</td><td align='right'>").append(Valid.SetAngka(debetjanuari)).append("</td><td align='right'>").append(Valid.SetAngka(kreditjanuari)).append("</td><td align='right'>").append(Valid.SetAngka(saldoakhirjanuari)).append("</td><td align='right'>").append(Valid.SetAngka(saldoakhirjanuari)).append("</td><td align='right'>").append(Valid.SetAngka(debetfebruari)).append("</td><td align='right'>").append(Valid.SetAngka(kreditfebruari)).append("</td><td align='right'>").append(Valid.SetAngka(saldoakhirfebruari)).append("</td><td align='right'>").append(Valid.SetAngka(saldoakhirfebruari)).append("</td><td align='right'>").append(Valid.SetAngka(debetmaret)).append("</td><td align='right'>").append(Valid.SetAngka(kreditmaret)).append("</td><td align='right'>").append(Valid.SetAngka(saldoakhirmaret)).append("</td><td align='right'>").append(Valid.SetAngka(saldoakhirmaret)).append("</td><td align='right'>").append(Valid.SetAngka(debetapril)).append("</td><td align='right'>").append(Valid.SetAngka(kreditapril)).append("</td><td align='right'>").append(Valid.SetAngka(saldoakhirapril)).append("</td><td align='right'>").append(Valid.SetAngka(saldoakhirapril)).append("</td><td align='right'>").append(Valid.SetAngka(debetmei)).append("</td><td align='right'>").append(Valid.SetAngka(kreditmei)).append("</td><td align='right'>").append(Valid.SetAngka(saldoakhirmei)).append("</td><td align='right'>").append(Valid.SetAngka(saldoakhirmei)).append("</td><td align='right'>").append(Valid.SetAngka(debetjuni)).append("</td><td align='right'>").append(Valid.SetAngka(kreditjuni)).append("</td><td align='right'>").append(Valid.SetAngka(saldoakhirjuni)).append("</td><td align='right'>").append(Valid.SetAngka(saldoakhirjuni)).append("</td><td align='right'>").append(Valid.SetAngka(debetjuli)).append("</td><td align='right'>").append(Valid.SetAngka(kreditjuli)).append("</td><td align='right'>").append(Valid.SetAngka(saldoakhirjuli)).append("</td><td align='right'>").append(Valid.SetAngka(saldoakhirjuli)).append("</td><td align='right'>").append(Valid.SetAngka(debetagustus)).append("</td><td align='right'>").append(Valid.SetAngka(kreditagustus)).append("</td><td align='right'>").append(Valid.SetAngka(saldoakhiragustus)).append("</td><td align='right'>").append(Valid.SetAngka(saldoakhiragustus)).append("</td><td align='right'>").append(Valid.SetAngka(debetseptember)).append("</td><td align='right'>").append(Valid.SetAngka(kreditseptember)).append("</td><td align='right'>").append(Valid.SetAngka(saldoakhirseptember)).append("</td><td align='right'>").append(Valid.SetAngka(saldoakhirseptember)).append("</td><td align='right'>").append(Valid.SetAngka(debetoktober)).append("</td><td align='right'>").append(Valid.SetAngka(kreditoktober)).append("</td><td align='right'>").append(Valid.SetAngka(saldoakhiroktober)).append("</td><td align='right'>").append(Valid.SetAngka(saldoakhiroktober)).append("</td><td align='right'>").append(Valid.SetAngka(debetnovember)).append("</td><td align='right'>").append(Valid.SetAngka(kreditnovember)).append("</td><td align='right'>").append(Valid.SetAngka(saldoakhirnovember)).append("</td><td align='right'>").append(Valid.SetAngka(saldoakhirnovember)).append("</td><td align='right'>").append(Valid.SetAngka(debetdesember)).append("</td><td align='right'>").append(Valid.SetAngka(kreditdesember)).append("</td><td align='right'>").append(Valid.SetAngka(saldoakhirdesember)).append("</td></tr>");                    
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -1697,7 +1697,7 @@ private void btnCariKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_b
                       "</table>"+
                     "</html>");
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         } 
         this.setCursor(Cursor.getDefaultCursor());
         

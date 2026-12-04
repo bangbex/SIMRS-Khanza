@@ -51,7 +51,7 @@ public class ApiBPJS {
             Key = koneksiDB.SECRETKEYAPIBPJS();
             Consid = koneksiDB.CONSIDAPIBPJS();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
     }
 
@@ -145,7 +145,7 @@ public class ApiBPJS {
                 JOptionPane.showMessageDialog(null,nameNode.path("message").asText());                
             }   
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
         return poli;
     } 
@@ -182,7 +182,7 @@ public class ApiBPJS {
                 JOptionPane.showMessageDialog(null,nameNode.path("message").asText());                
             }   
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
         return poli;
     }  
@@ -219,7 +219,7 @@ public class ApiBPJS {
                 JOptionPane.showMessageDialog(null,nameNode.path("message").asText());                
             }   
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
         return poli;
     } 

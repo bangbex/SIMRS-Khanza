@@ -2633,7 +2633,7 @@ public final class RMSkriningPneumoniaSeverityIndex extends javax.swing.JDialog 
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -2779,7 +2779,7 @@ public final class RMSkriningPneumoniaSeverityIndex extends javax.swing.JDialog 
                     TanggalRegistrasi.setText(rs.getString("tgl_registrasi")+" "+rs.getString("jam_reg"));
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -2789,7 +2789,7 @@ public final class RMSkriningPneumoniaSeverityIndex extends javax.swing.JDialog 
                 }
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
  
@@ -2869,7 +2869,7 @@ public final class RMSkriningPneumoniaSeverityIndex extends javax.swing.JDialog 
             SkorInterpretasi.setText("Ditentukan Algoritma Awal");
             Mortalitas.setText("<0.4%");
             Rekomendasi.setText("Rawat Jalan");
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
     

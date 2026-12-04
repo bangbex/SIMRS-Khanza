@@ -24,7 +24,7 @@ public class SirsApi {
             prop.loadFromXML(new FileInputStream("setting/database.xml"));   
             pass = koneksiDB.PASSSIRS();
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
     }
     public String getHmac() {        
@@ -38,7 +38,7 @@ public class SirsApi {
             }
             Key=sb.toString();            
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }
 	return Key;
     }

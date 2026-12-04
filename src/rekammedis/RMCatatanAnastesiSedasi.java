@@ -3345,7 +3345,7 @@ public final class RMCatatanAnastesiSedasi extends javax.swing.JDialog {
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -3532,7 +3532,7 @@ public final class RMCatatanAnastesiSedasi extends javax.swing.JDialog {
                     GD.setText(rs.getString("gol_darah"));
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -3542,7 +3542,7 @@ public final class RMCatatanAnastesiSedasi extends javax.swing.JDialog {
                 }
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
  

@@ -163,7 +163,7 @@ public class PerpustakaanEbook extends javax.swing.JDialog {
                                     dispose();
                                 }
                             } catch (Exception ex) {
-                                System.out.println("Notifikasi : "+ex);
+                                fungsi.LogManager.logError(ex);
                             }
                         } 
                     }
@@ -375,7 +375,7 @@ public class PerpustakaanEbook extends javax.swing.JDialog {
                 runBackground(() ->loadURL("http://" +koneksiDB.HOSTHYBRIDWEB()+":"+prop.getProperty("PORTWEB")+"/"+prop.getProperty("HYBRIDWEB")+"/"+"ebook/index.php?act=List&action=TAMBAH&keyword="+TCari.getText().replaceAll(" ","_")));
             }                
         } catch (Exception ex) {
-            System.out.println("Notifikasi : "+ex);
+            fungsi.LogManager.logError(ex);
         }        
     }//GEN-LAST:event_BtnCariActionPerformed
 

@@ -3058,7 +3058,7 @@ public final class RMPenilaianAwalKeperawatanMata extends javax.swing.JDialog {
                                 masalahkeperawatan=rs2.getString("nama_masalah")+", "+masalahkeperawatan;
                             }
                         } catch (Exception e) {
-                            System.out.println("Notif : "+e);
+                            fungsi.LogManager.logError(e);
                         } finally{
                             if(rs2!=null){
                                 rs2.close();
@@ -3433,7 +3433,7 @@ public final class RMPenilaianAwalKeperawatanMata extends javax.swing.JDialog {
                     bw.close();                         
                     Desktop.getDesktop().browse(f.toURI());
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -3880,7 +3880,7 @@ public final class RMPenilaianAwalKeperawatanMata extends javax.swing.JDialog {
                         masalahkeperawatan=rs2.getString("nama_masalah")+", "+masalahkeperawatan;
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs2!=null){
                         rs2.close();
@@ -3890,7 +3890,7 @@ public final class RMPenilaianAwalKeperawatanMata extends javax.swing.JDialog {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             }
             param.put("masalah",masalahkeperawatan);  
             Valid.MyReportqry("rptCetakPenilaianAwalKeperawatanMata.jasper","report","::[ Laporan Pengkajian Awal Keperawatan Mata ]::",
@@ -4435,7 +4435,7 @@ public final class RMPenilaianAwalKeperawatanMata extends javax.swing.JDialog {
                     });
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -4643,7 +4643,7 @@ public final class RMPenilaianAwalKeperawatanMata extends javax.swing.JDialog {
                         tabModeMasalah.addRow(new Object[]{true,rs.getString(1),rs.getString(2)});
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -4653,7 +4653,7 @@ public final class RMPenilaianAwalKeperawatanMata extends javax.swing.JDialog {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             }
         }
     }
@@ -4681,7 +4681,7 @@ public final class RMPenilaianAwalKeperawatanMata extends javax.swing.JDialog {
                     CacatFisik.setText(rs.getString("nama_cacat"));
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -4691,7 +4691,7 @@ public final class RMPenilaianAwalKeperawatanMata extends javax.swing.JDialog {
                 }
             }
         } catch (Exception e) {
-            System.out.println("Notif : "+e);
+            fungsi.LogManager.logError(e);
         }
     }
     
@@ -4767,7 +4767,7 @@ public final class RMPenilaianAwalKeperawatanMata extends javax.swing.JDialog {
                     tabModeMasalah.addRow(new Object[]{false,rs.getString(1),rs.getString(2)});
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             } finally{
                 if(rs!=null){
                     rs.close();
@@ -4815,7 +4815,7 @@ public final class RMPenilaianAwalKeperawatanMata extends javax.swing.JDialog {
                         tabModeDetailMasalah.addRow(new Object[]{rs.getString(1),rs.getString(2)});
                     }
                 } catch (Exception e) {
-                    System.out.println("Notif : "+e);
+                    fungsi.LogManager.logError(e);
                 } finally{
                     if(rs!=null){
                         rs.close();
@@ -4825,7 +4825,7 @@ public final class RMPenilaianAwalKeperawatanMata extends javax.swing.JDialog {
                     }
                 }
             } catch (Exception e) {
-                System.out.println("Notif : "+e);
+                fungsi.LogManager.logError(e);
             }
         }
     }

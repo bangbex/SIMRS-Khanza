@@ -1141,20 +1141,36 @@ private void ppHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST
     private void tampil() {
        Valid.tabelKosong(tabMode);
         try{     
-            ps=koneksi.prepareStatement(
-                    "select pembelian.tgl_beli,pembelian.no_faktur,pembelian.kode_suplier,datasuplier.nama_suplier,pembelian.nip,petugas.nama,bangsal.nm_bangsal,pembelian.total1,"+
-                    "pembelian.potongan,pembelian.total2,pembelian.ppn,pembelian.tagihan from pembelian inner join datasuplier on pembelian.kode_suplier=datasuplier.kode_suplier "+
-                    "inner join petugas on pembelian.nip=petugas.nip inner join bangsal on pembelian.kd_bangsal=bangsal.kd_bangsal inner join detailbeli on pembelian.no_faktur=detailbeli.no_faktur "+
-                    "inner join databarang on detailbeli.kode_brng=databarang.kode_brng inner join kodesatuan on detailbeli.kode_sat=kodesatuan.kode_sat inner join jenis on databarang.kdjns=jenis.kdjns "+
-                    "inner join industrifarmasi on databarang.kode_industri=industrifarmasi.kode_industri where pembelian.tgl_beli between ? and ? "+
-                    (NoFaktur.getText().trim().equals("")?"":"and pembelian.no_faktur=? ")+(nmsup.getText().trim().equals("")?"":"and pembelian.kode_suplier=? ")+
-                    (nmptg.getText().trim().equals("")?"":"and pembelian.nip=? ")+(nmjenis.getText().trim().equals("")?"":"and databarang.kdjns=? ")+
-                    (nmbar.getText().trim().equals("")?"":"and detailbeli.kode_brng=? ")+(NmIF.getText().trim().equals("")?"":"and databarang.kode_industri=? ")+
-                    (TCari.getText().trim().equals("")?"":"and (pembelian.no_faktur like ? or pembelian.kode_suplier like ? or datasuplier.nama_suplier like ? or "+
-                    "pembelian.nip like ? or petugas.nama like ? or bangsal.nm_bangsal like ? or detailbeli.kode_brng like ? or databarang.nama_brng like ? or "+
-                    "detailbeli.kode_sat like ? or detailbeli.no_batch like ? or industrifarmasi.nama_industri like ? or jenis.nama like ?) ")+
-                    "group by pembelian.no_faktur order by pembelian.tgl_beli,pembelian.no_faktur ");
-            try {
+           ps = koneksi.prepareStatement(
+                    "SELECT pembelian.tgl_beli, pembelian.no_faktur, pembelian.kode_suplier, " +
+                    "datasuplier.nama_suplier, pembelian.nip, petugas.nama, bangsal.nm_bangsal, " +
+                    "pembelian.total1, pembelian.potongan, pembelian.total2, pembelian.ppn, pembelian.tagihan " +
+                    "FROM pembelian " +
+                    "INNER JOIN datasuplier ON pembelian.kode_suplier = datasuplier.kode_suplier " +
+                    "INNER JOIN petugas ON pembelian.nip = petugas.nip " +
+                    "INNER JOIN bangsal ON pembelian.kd_bangsal = bangsal.kd_bangsal " +
+                    "LEFT JOIN detailbeli ON pembelian.no_faktur = detailbeli.no_faktur " +
+                    "LEFT JOIN databarang ON detailbeli.kode_brng = databarang.kode_brng " +
+                    "LEFT JOIN kodesatuan ON detailbeli.kode_sat = kodesatuan.kode_sat " +
+                    "LEFT JOIN jenis ON databarang.kdjns = jenis.kdjns " +
+                    "LEFT JOIN industrifarmasi ON databarang.kode_industri = industrifarmasi.kode_industri " +
+                    "WHERE pembelian.tgl_beli BETWEEN ? AND ? " +
+                    (NoFaktur.getText().trim().equals("") ? "" : "AND pembelian.no_faktur=? ") +
+                    (nmsup.getText().trim().equals("") ? "" : "AND pembelian.kode_suplier=? ") +
+                    (nmptg.getText().trim().equals("") ? "" : "AND pembelian.nip=? ") +
+                    (nmjenis.getText().trim().equals("") ? "" : "AND databarang.kdjns=? ") +
+                    (nmbar.getText().trim().equals("") ? "" : "AND detailbeli.kode_brng=? ") +
+                    (NmIF.getText().trim().equals("") ? "" : "AND databarang.kode_industri=? ") +
+                    (TCari.getText().trim().equals("") ? "" : 
+                        "AND (pembelian.no_faktur LIKE ? OR pembelian.kode_suplier LIKE ? OR " +
+                        "datasuplier.nama_suplier LIKE ? OR pembelian.nip LIKE ? OR petugas.nama LIKE ? OR " +
+                        "bangsal.nm_bangsal LIKE ? OR detailbeli.kode_brng LIKE ? OR databarang.nama_brng LIKE ? OR " +
+                        "detailbeli.kode_sat LIKE ? OR detailbeli.no_batch LIKE ? OR " +
+                        "industrifarmasi.nama_industri LIKE ? OR jenis.nama LIKE ?) ") +
+                    "GROUP BY pembelian.no_faktur " +
+                    "ORDER BY pembelian.tgl_beli, pembelian.no_faktur"
+                );
+                try {
                 ps.setString(1,Valid.SetTgl(TglBeli1.getSelectedItem()+""));
                 ps.setString(2,Valid.SetTgl(TglBeli2.getSelectedItem()+""));
                 i=3;
