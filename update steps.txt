@@ -158,4 +158,89 @@ update code:
 			//
 			... rest of the code
 
- 
+ --------
+
+	git config:
+origin  		https://github.com/bangbex/SIMRS-Khanza.git (fetch)
+origin  		https://github.com/bangbex/SIMRS-Khanza.git (push)
+upstream        https://github.com/mas-elkhanza/SIMRS-Khanza.git (fetch)
+upstream        https://github.com/mas-elkhanza/SIMRS-Khanza.git (push)
+
+Solusi yang Benar (Tanpa Menghapus 14 Commit Anda)
+Anda harus resolve conflict secara manual via command line. Berikut langkah-langkahnya:
+
+Langkah 1: Tambahkan remote upstream (jika belum)
+bash
+git remote add upstream https://github.com/mas-elkhanza/SIMRS-Khanza.git
+Langkah 2: Fetch perubahan terbaru dari upstream
+bash
+git fetch upstream
+Langkah 3: Merge upstream/master ke branch Anda (misal: master)
+bash
+git checkout master
+git merge upstream/master
+Langkah 4: Selesaikan konflik
+Setelah perintah di atas, Git akan memberitahu file mana yang konflik.
+Contoh:
+
+text
+Auto-merging file.php
+CONFLICT (content): Merge conflict in file.php
+Cara menyelesaikan:
+
+Buka file yang bermasalah di text editor (VS Code, Sublime, dll).
+
+Cari tanda konflik:
+
+text
+<<<<<< HEAD
+kode versi Anda (14 commit)
+=======
+kode versi upstream (7 commit)
+>>>>>>> upstream/master
+Edit file sehingga menjadi kode final yang Anda inginkan (gabungkan kedua versi atau pilih salah satu).
+
+Hapus tanda <<<<<<<, =======, >>>>>>>.
+
+Langkah 5: Tandai konflik sebagai selesai
+bash
+git add .                    # atau git add nama_file_yang_konflik.php
+git commit -m "Resolve merge conflict with upstream"
+Langkah 6: Push ke fork GitHub Anda
+bash
+git push origin master
+Alternatif: Gunakan GitHub Desktop atau VS Code
+Jika Anda tidak nyaman dengan command line:
+
+VS Code:
+
+Buka folder project di VS Code.
+
+Buka Source Control panel (Ctrl+Shift+G).
+
+Klik ... → Pull, Push → Pull from... → pilih upstream/master.
+
+VS Code akan menandai file konflik. Klik file tersebut, VS Code menyediakan UI untuk memilih perubahan (Accept Current, Accept Incoming, atau gabungkan manual).
+
+Setelah selesai, klik Commit dan Push.
+
+GitHub Desktop:
+
+Buka repo fork Anda.
+
+Klik Fetch upstream.
+
+Klik Pull origin (akan muncul pesan konflik).
+
+Buka file konflik di editor, selesaikan manual.
+
+Kembali ke GitHub Desktop, tulis commit message, klik Commit to master, lalu Push.
+
+Peringatan Penting
+❌ Jangan klik "Discard 14 commits" kecuali Anda rela kehilangan semua perubahan Anda.
+
+✅ Lakukan backup fork Anda sebelum merge (clone ke folder lain atau buat branch backup):
+
+bash
+git checkout -b backup-saya
+git push origin backup-saya
