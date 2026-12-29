@@ -1056,7 +1056,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                     "inner join kategori_barang on databarang.kode_kategori=kategori_barang.kode where "+
                     "jenis.nama like ? and kategori_barang.nama like ? and golongan_barang.nama like ? "+
                     (TCari.getText().trim().equals("")?"":"and (databarang.kode_brng like ? or databarang.nama_brng like ?)")+
-                    "order by databarang.nama_brng");
+                    "and databarang.status = '1' order by databarang.nama_brng");
             try {
                 ps.setString(1,"%"+nmjns.getText().trim()+"%");
                 ps.setString(2,"%"+nmkategori.getText().trim()+"%");
@@ -1572,7 +1572,7 @@ private void KdKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_TKdKey
                     "inner join golongan_barang on databarang.kode_golongan=golongan_barang.kode "+
                     "inner join kategori_barang on databarang.kode_kategori=kategori_barang.kode where "+
                     "jenis.nama like ? and kategori_barang.nama like ? and golongan_barang.nama like ? and "+
-                    "(databarang.kode_brng like ? or databarang.nama_brng like ?) order by databarang.kode_brng");
+                    "(databarang.kode_brng like ? or databarang.nama_brng like ?) and databarang.status = '1' order by databarang.kode_brng");
             try {
                 ps.setString(1,"%"+nmjns.getText().trim()+"%");
                 ps.setString(2,"%"+nmkategori.getText().trim()+"%");
