@@ -76,6 +76,10 @@ public class DlgInputStok extends javax.swing.JDialog {
 
         Object[] row={"Real","Kode Barang","Nama Barang","Jenis","Satuan","Harga","Stok","Selisih","Lebih","Nominal Hilang(Rp)","Nominal Lebih(Rp)","No.Batch","No.Faktur","Kadaluarsa"};
         tabMode=new DefaultTableModel(null,row){
+            @Override public Object getValueAt(int rowIndex, int columnIndex) {
+                if (rowIndex < 0 || rowIndex >= getRowCount()) return null;
+                return super.getValueAt(rowIndex, columnIndex);
+            }
             @Override public boolean isCellEditable(int rowIndex, int colIndex){
                 boolean a = false;
                 if ((colIndex==0)||(colIndex==11)||(colIndex==12)) {
@@ -1333,7 +1337,7 @@ private void BtnGudangActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
         if(kdgudang.getText().equals("")){
             try{  
                 Valid.tabelKosong(tabMode);
-                tbDokter.createDefaultColumnsFromModel();
+                //tbDokter.createDefaultColumnsFromModel();
                 file=new File("./cache/stokopname.iyem");
                 file.createNewFile();
                 fileWriter = new FileWriter(file);
@@ -1384,7 +1388,7 @@ private void BtnGudangActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
         }else{
             try{  
                 Valid.tabelKosong(tabMode);
-                tbDokter.createDefaultColumnsFromModel();
+                //tbDokter.createDefaultColumnsFromModel();
                 file=new File("./cache/stokopname.iyem");
                 file.createNewFile();
                 fileWriter = new FileWriter(file);
@@ -1444,7 +1448,7 @@ private void BtnGudangActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
         if(kdgudang.getText().equals("")){
             try{  
                 Valid.tabelKosong(tabMode);
-                tbDokter.createDefaultColumnsFromModel();
+                //tbDokter.createDefaultColumnsFromModel();
                 file=new File("./cache/stokopname.iyem");
                 file.createNewFile();
                 fileWriter = new FileWriter(file);
@@ -1496,7 +1500,7 @@ private void BtnGudangActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
         }else{
             try{  
                 Valid.tabelKosong(tabMode);
-                tbDokter.createDefaultColumnsFromModel();
+                //tbDokter.createDefaultColumnsFromModel();
                 file=new File("./cache/stokopname.iyem");
                 file.createNewFile();
                 fileWriter = new FileWriter(file);
@@ -1556,7 +1560,7 @@ private void BtnGudangActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
         if(kdgudang.getText().equals("")){
             try{  
                 Valid.tabelKosong(tabMode);
-                tbDokter.createDefaultColumnsFromModel();
+                //tbDokter.createDefaultColumnsFromModel();
                 file=new File("./cache/stokopname.iyem");
                 file.createNewFile();
                 fileWriter = new FileWriter(file);
@@ -1608,7 +1612,7 @@ private void BtnGudangActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
         }else{
             try{  
                 Valid.tabelKosong(tabMode);
-                tbDokter.createDefaultColumnsFromModel();
+                //tbDokter.createDefaultColumnsFromModel();
                 file=new File("./cache/stokopname.iyem");
                 file.createNewFile();
                 fileWriter = new FileWriter(file);
@@ -1668,7 +1672,7 @@ private void BtnGudangActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
         if(kdgudang.getText().equals("")){
             try{  
                 Valid.tabelKosong(tabMode);
-                tbDokter.createDefaultColumnsFromModel();
+                //tbDokter.createDefaultColumnsFromModel();
                 file=new File("./cache/stokopname.iyem");
                 file.createNewFile();
                 fileWriter = new FileWriter(file);
@@ -1720,7 +1724,7 @@ private void BtnGudangActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
         }else{
             try{  
                 Valid.tabelKosong(tabMode);
-                tbDokter.createDefaultColumnsFromModel();
+                //tbDokter.createDefaultColumnsFromModel();
                 file=new File("./cache/stokopname.iyem");
                 file.createNewFile();
                 fileWriter = new FileWriter(file);
@@ -1780,7 +1784,7 @@ private void BtnGudangActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
         if(kdgudang.getText().equals("")){
             try{  
                 Valid.tabelKosong(tabMode);
-                tbDokter.createDefaultColumnsFromModel();
+                //tbDokter.createDefaultColumnsFromModel();
                 file=new File("./cache/stokopname.iyem");
                 file.createNewFile();
                 fileWriter = new FileWriter(file);
@@ -1832,7 +1836,7 @@ private void BtnGudangActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
         }else{
             try{  
                 Valid.tabelKosong(tabMode);
-                tbDokter.createDefaultColumnsFromModel();
+                //tbDokter.createDefaultColumnsFromModel();
                 file=new File("./cache/stokopname.iyem");
                 file.createNewFile();
                 fileWriter = new FileWriter(file);
@@ -1892,7 +1896,7 @@ private void BtnGudangActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
         if(kdgudang.getText().equals("")){
             try{  
                 Valid.tabelKosong(tabMode);
-                tbDokter.createDefaultColumnsFromModel();
+                //tbDokter.createDefaultColumnsFromModel();
                 file=new File("./cache/stokopname.iyem");
                 file.createNewFile();
                 fileWriter = new FileWriter(file);
@@ -1944,7 +1948,7 @@ private void BtnGudangActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
         }else{
             try{  
                 Valid.tabelKosong(tabMode);
-                tbDokter.createDefaultColumnsFromModel();
+                //tbDokter.createDefaultColumnsFromModel();
                 file=new File("./cache/stokopname.iyem");
                 file.createNewFile();
                 fileWriter = new FileWriter(file);
@@ -2094,149 +2098,157 @@ private void BtnGudangActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIR
     // End of variables declaration//GEN-END:variables
 
     private void tampil() {
-        try{  
-            Valid.tabelKosong(tabMode);
-            tbDokter.createDefaultColumnsFromModel();
-            file=new File("./cache/stokopname.iyem");
-            file.createNewFile();
-            fileWriter = new FileWriter(file);
-            StringBuilder iyembuilder = new StringBuilder();
-            pstampil=koneksi.prepareStatement(
-                "select databarang.kode_brng,databarang.nama_brng,jenis.nama,databarang.kode_sat,databarang."+hppfarmasi+" as dasar,"+
-                "if(databarang.expire='0000-00-00','',databarang.expire) as expire from databarang inner join jenis "+
-                "on databarang.kdjns=jenis.kdjns where databarang.status='1' "+order
-            );
-            try {
-                rstampil=pstampil.executeQuery();
-                while(rstampil.next()){                            
-                    tabMode.addRow(new Object[]{
-                        "",rstampil.getString("kode_brng"),rstampil.getString("nama_brng"),rstampil.getString("nama"),rstampil.getString("kode_sat"),rstampil.getDouble("dasar"),0,0,0,0,0,"","",rstampil.getString("expire")
-                    });
-                    iyembuilder.append("{\"KodeBarang\":\"").append(rstampil.getString("kode_brng")).append("\",\"NamaBarang\":\"").append(rstampil.getString("nama_brng").replaceAll("\"","")).append("\",\"Kategori\":\"").append(rstampil.getString("nama")).append("\",\"Satuan\":\"").append(rstampil.getString("kode_sat")).append("\",\"Harga\":\"").append(rstampil.getString("dasar")).append("\",\"NoBatch\":\"\",\"NoFaktur\":\"\",\"Stok\":\"0\",\"Kadaluarsa\":\"").append(rstampil.getString("expire")).append("\"},");
-                }  
-            } catch (Exception e) {
-                fungsi.LogManager.logError(e);
-            } finally{
-                if(rstampil!=null){
-                    rstampil.close();
-                }
-                if(pstampil!=null){
-                    pstampil.close();
-                }
-            }      
-            
-            if (iyembuilder.length() > 0) {
-                iyembuilder.setLength(iyembuilder.length() - 1);
-                fileWriter.write("{\"stokopname\":["+iyembuilder+"]}");
-                fileWriter.flush();
-            }
+        SwingUtilities.invokeLater(() -> {
+            try{  
+                Valid.tabelKosong(tabMode);
+                //tbDokter.createDefaultColumnsFromModel();
+                file=new File("./cache/stokopname.iyem");
+                file.createNewFile();
+                fileWriter = new FileWriter(file);
+                StringBuilder iyembuilder = new StringBuilder();
+                pstampil=koneksi.prepareStatement(
+                    "select databarang.kode_brng,databarang.nama_brng,jenis.nama,databarang.kode_sat,databarang."+hppfarmasi+" as dasar,"+
+                    "if(databarang.expire='0000-00-00','',databarang.expire) as expire from databarang inner join jenis "+
+                    "on databarang.kdjns=jenis.kdjns where databarang.status='1' "+order
+                );
+                try {
+                    rstampil=pstampil.executeQuery();
+                    while(rstampil.next()){                            
+                        tabMode.addRow(new Object[]{
+                            "",rstampil.getString("kode_brng"),rstampil.getString("nama_brng"),rstampil.getString("nama"),rstampil.getString("kode_sat"),rstampil.getDouble("dasar"),0,0,0,0,0,"","",rstampil.getString("expire")
+                        });
+                        iyembuilder.append("{\"KodeBarang\":\"").append(rstampil.getString("kode_brng")).append("\",\"NamaBarang\":\"").append(rstampil.getString("nama_brng").replaceAll("\"","")).append("\",\"Kategori\":\"").append(rstampil.getString("nama")).append("\",\"Satuan\":\"").append(rstampil.getString("kode_sat")).append("\",\"Harga\":\"").append(rstampil.getString("dasar")).append("\",\"NoBatch\":\"\",\"NoFaktur\":\"\",\"Stok\":\"0\",\"Kadaluarsa\":\"").append(rstampil.getString("expire")).append("\"},");
+                    }  
+                } catch (Exception e) {
+                    fungsi.LogManager.logError(e);
+                } finally{
+                    if(rstampil!=null){
+                        rstampil.close();
+                    }
+                    if(pstampil!=null){
+                        pstampil.close();
+                    }
+                }      
 
-            fileWriter.close();
-            iyembuilder=null;
-        }catch(Exception e){
-            System.out.println("Notifikasi : "+e);
-        }finally {
-            if (fileWriter != null) try { fileWriter.close(); } catch (Exception e) {}
-        }
+                if (iyembuilder.length() > 0) {
+                    iyembuilder.setLength(iyembuilder.length() - 1);
+                    fileWriter.write("{\"stokopname\":["+iyembuilder+"]}");
+                    fileWriter.flush();
+                }
+
+                fileWriter.close();
+                iyembuilder=null;
+            }catch(Exception e){
+                System.out.println("Notifikasi : "+e);
+            }finally {
+                if (fileWriter != null) try { fileWriter.close(); } catch (Exception e) {}
+            }
+        });
     }
     
     private void tampil2() {
-        try{  
-            jml=0;
-            for(i=0;i<tbDokter.getRowCount();i++){
-                if(!tbDokter.getValueAt(i,0).toString().equals("")){
-                    jml++;
-                }
-            }
-            real=new String[jml];
-            kodebarang=new String[jml];
-            namabarang=new String[jml];
-            kategori=new String[jml];
-            satuan=new String[jml];
-            hargabeli=new double[jml];
-            stok=new double[jml];
-            selisih=new double[jml];
-            lebih=new double[jml];
-            nomihilang=new double[jml];
-            nomilebih=new double[jml];
-            nobatch=new String[jml];
-            nofaktur=new String[jml];
-            kadaluarsa=new String[jml];
-
-            index=0;        
-            for(i=0;i<tbDokter.getRowCount();i++){
-                if(!tbDokter.getValueAt(i,0).toString().equals("")){
-                    real[index]=tbDokter.getValueAt(i,0).toString();
-                    kodebarang[index]=tbDokter.getValueAt(i,1).toString();
-                    namabarang[index]=tbDokter.getValueAt(i,2).toString();
-                    kategori[index]=tbDokter.getValueAt(i,3).toString();
-                    satuan[index]=tbDokter.getValueAt(i,4).toString();
-                    hargabeli[index]=Double.parseDouble(tbDokter.getValueAt(i,5).toString());
-                    stok[index]=Double.parseDouble(tbDokter.getValueAt(i,6).toString());
-                    selisih[index]=Double.parseDouble(tbDokter.getValueAt(i,7).toString());
-                    lebih[index]=Double.parseDouble(tbDokter.getValueAt(i,8).toString());
-                    nomihilang[index]=Double.parseDouble(tbDokter.getValueAt(i,9).toString());
-                    nomilebih[index]=Double.parseDouble(tbDokter.getValueAt(i,10).toString());
-                    nobatch[index]=tbDokter.getValueAt(i,11).toString();
-                    nofaktur[index]=tbDokter.getValueAt(i,12).toString();
-                    kadaluarsa[index]=tbDokter.getValueAt(i,13).toString();
-                    index++;
-                }
-            }
-
-            Valid.tabelKosong(tabMode);
-            tbDokter.createDefaultColumnsFromModel();
-            for(i=0;i<jml;i++){
-                tabMode.addRow(new Object[]{
-                    real[i],kodebarang[i],namabarang[i],kategori[i],satuan[i],
-                    hargabeli[i],stok[i],selisih[i],lebih[i],nomihilang[i],nomilebih[i],
-                    nobatch[i],nofaktur[i],kadaluarsa[i]
-                });
-            }
-            
-            real=null;
-            kodebarang=null;
-            namabarang=null;
-            kategori=null;
-            satuan=null;
-            hargabeli=null;
-            stok=null;
-            selisih=null;
-            lebih=null;
-            nomihilang=null;
-            nomilebih=null;
-            nobatch=null;
-            nofaktur=null;
-            kadaluarsa=null;
-            
-            myObj = new FileReader("./cache/stokopname.iyem");
-            root = mapper.readTree(myObj);
-            response = root.path("stokopname");
-            if(response.isArray()){
-                if(TCari.getText().trim().equals("")){
-                    for(JsonNode list:response){
-                        tabMode.addRow(new Object[]{
-                            "",list.path("KodeBarang").asText(),list.path("NamaBarang").asText(),list.path("Kategori").asText(),list.path("Satuan").asText(),list.path("Harga").asDouble(),list.path("Stok").asDouble(),0,0,0,0,list.path("NoBatch").asText(),list.path("NoFaktur").asText(),list.path("Kadaluarsa").asText()
-                        });
+        SwingUtilities.invokeLater(() -> {
+            try{  
+                jml=0;
+                for(i=0;i<tbDokter.getRowCount();i++){
+                    if(!tbDokter.getValueAt(i,0).toString().equals("")){
+                        jml++;
                     }
-                }else{
-                    for(JsonNode list:response){
-                        if(list.path("KodeBarang").asText().toLowerCase().contains(TCari.getText().toLowerCase())||list.path("NamaBarang").asText().toLowerCase().contains(TCari.getText().toLowerCase())||list.path("Kategori").asText().toLowerCase().contains(TCari.getText().toLowerCase())){
+                }
+                real=new String[jml];
+                kodebarang=new String[jml];
+                namabarang=new String[jml];
+                kategori=new String[jml];
+                satuan=new String[jml];
+                hargabeli=new double[jml];
+                stok=new double[jml];
+                selisih=new double[jml];
+                lebih=new double[jml];
+                nomihilang=new double[jml];
+                nomilebih=new double[jml];
+                nobatch=new String[jml];
+                nofaktur=new String[jml];
+                kadaluarsa=new String[jml];
+
+                index=0;        
+                for(i=0;i<tbDokter.getRowCount();i++){
+                    if(!tbDokter.getValueAt(i,0).toString().equals("")){
+                        real[index]=tbDokter.getValueAt(i,0).toString();
+                        kodebarang[index]=tbDokter.getValueAt(i,1).toString();
+                        namabarang[index]=tbDokter.getValueAt(i,2).toString();
+                        kategori[index]=tbDokter.getValueAt(i,3).toString();
+                        satuan[index]=tbDokter.getValueAt(i,4).toString();
+                        hargabeli[index]=Double.parseDouble(tbDokter.getValueAt(i,5).toString());
+                        stok[index]=Double.parseDouble(tbDokter.getValueAt(i,6).toString());
+                        selisih[index]=Double.parseDouble(tbDokter.getValueAt(i,7).toString());
+                        lebih[index]=Double.parseDouble(tbDokter.getValueAt(i,8).toString());
+                        nomihilang[index]=Double.parseDouble(tbDokter.getValueAt(i,9).toString());
+                        nomilebih[index]=Double.parseDouble(tbDokter.getValueAt(i,10).toString());
+                        nobatch[index]=tbDokter.getValueAt(i,11).toString();
+                        nofaktur[index]=tbDokter.getValueAt(i,12).toString();
+                        kadaluarsa[index]=tbDokter.getValueAt(i,13).toString();
+                        index++;
+                    }
+                }
+                // Hentikan edit cell jika user sedang mengetik angka stok real sebelum tabel dikosongkan
+                if (tbDokter.isEditing()) {
+                    tbDokter.getCellEditor().stopCellEditing();
+                }
+
+                Valid.tabelKosong(tabMode);
+                //tbDokter.createDefaultColumnsFromModel();
+                for(i=0;i<jml;i++){
+                    tabMode.addRow(new Object[]{
+                        real[i],kodebarang[i],namabarang[i],kategori[i],satuan[i],
+                        hargabeli[i],stok[i],selisih[i],lebih[i],nomihilang[i],nomilebih[i],
+                        nobatch[i],nofaktur[i],kadaluarsa[i]
+                    });
+                }
+
+                real=null;
+                kodebarang=null;
+                namabarang=null;
+                kategori=null;
+                satuan=null;
+                hargabeli=null;
+                stok=null;
+                selisih=null;
+                lebih=null;
+                nomihilang=null;
+                nomilebih=null;
+                nobatch=null;
+                nofaktur=null;
+                kadaluarsa=null;
+
+                myObj = new FileReader("./cache/stokopname.iyem");
+                root = mapper.readTree(myObj);
+                response = root.path("stokopname");
+                if(response.isArray()){
+                    if(TCari.getText().trim().equals("")){
+                        for(JsonNode list:response){
                             tabMode.addRow(new Object[]{
                                 "",list.path("KodeBarang").asText(),list.path("NamaBarang").asText(),list.path("Kategori").asText(),list.path("Satuan").asText(),list.path("Harga").asDouble(),list.path("Stok").asDouble(),0,0,0,0,list.path("NoBatch").asText(),list.path("NoFaktur").asText(),list.path("Kadaluarsa").asText()
                             });
                         }
+                    }else{
+                        for(JsonNode list:response){
+                            if(list.path("KodeBarang").asText().toLowerCase().contains(TCari.getText().toLowerCase())||list.path("NamaBarang").asText().toLowerCase().contains(TCari.getText().toLowerCase())||list.path("Kategori").asText().toLowerCase().contains(TCari.getText().toLowerCase())){
+                                tabMode.addRow(new Object[]{
+                                    "",list.path("KodeBarang").asText(),list.path("NamaBarang").asText(),list.path("Kategori").asText(),list.path("Satuan").asText(),list.path("Harga").asDouble(),list.path("Stok").asDouble(),0,0,0,0,list.path("NoBatch").asText(),list.path("NoFaktur").asText(),list.path("Kadaluarsa").asText()
+                                });
+                            }
+                        }
                     }
                 }
+                myObj.close();
+            }catch(Exception e){
+                System.out.println("Notifikasi : "+e);
+            } finally {
+                if (myObj != null) try { myObj.close(); } catch (Exception e) {}
+                response = null;
+                root = null;
             }
-            myObj.close();
-        }catch(Exception e){
-            System.out.println("Notifikasi : "+e);
-        } finally {
-            if (myObj != null) try { myObj.close(); } catch (Exception e) {}
-            response = null;
-            root = null;
-        }
+        });  
     }
     
     private void LoadData(){
